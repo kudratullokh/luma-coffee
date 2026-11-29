@@ -18,7 +18,7 @@
 // Акциялар: группада /aksiya матн (расм билан — расм изоҳига), ўчириш: /aksiya off.
 
 const TEXTS = {"OZ":{"BTN_PRODUCTS":"Маҳсулотлар","BTN_CATALOG":"Каталог","BTN_DISCOUNT":"Кешбэк билан харид","BTN_ORDER":"Буюртма бериш","BTN_DELIVERY":"Етказиб бериш","BTN_BUSINESS":"Бизнес имконияти","BTN_CONSULTANT":"Консультант","BTN_LANG":"🌐 Тил · Язык","BTN_SEND_PHONE":"Рақамимни юбориш","BTN_SKIP":"Ўтказиб юбориш","BTN_YES":"Ҳа","BTN_NO":"Йўқ","CMD_START":"Бош меню","CMD_LANG":"Тилни ўзгартириш","LANG_SAVED":"Тайёр, энди ўзбекча гаплашамиз.","CATEGORIES":{"health":"Саломатлик","beauty":"Гўзаллик","parfum":"Парфюм","sport":"Спорт","other":"Бошқа"},"WELCOME":"Ассалому алайкум! Мен {name} — Siberian Wellness'нинг мустақил консультантиман.\nМаҳсулот танлашга ёрдам бераман ва кешбэк билан харид қилишни кўрсатаман. Нимадан бошлаймиз?","WELCOME_ANON":"Ассалому алайкум! Мен Siberian Wellness маҳсулотлари бўйича мустақил консультантман.\nМаҳсулот танлашга ёрдам бераман ва кешбэк билан харид қилишни кўрсатаман. Нимадан бошлаймиз?","CHOOSE_CATEGORY":"Қайси бўлим қизиқтиради?","HEALTH_NOTE":"Бу маҳсулотлар дори эмас. Касаллигингиз бўлса, шифокор билан маслаҳатлашинг.","CATEGORY_EMPTY":"Бу бўлимга маҳсулотлар тез орада қўшилади. Саволингиз бўлса, «Консультант» тугмасини босинг.","PRODUCT_CARD":"<b>{name}</b>\n{description}\n\nНарх: {price}\nБалл: {points}","CATEGORY_MORE":"Бу бўлимда яна {count} та маҳсулот бор.","CATEGORY_MORE_APP":"Бу бўлимда яна {count} та маҳсулот бор — ҳаммаси пастдаги «Каталог» тугмасида.","BTN_MORE":"Яна {count} та кўрсатиш","BTN_BUY_WITH_DISCOUNT":"Кешбэк билан олиш","BTN_HELP_CHOOSE":"Менга мосини танланг","CURRENCY":"сўм","HOURS":"соат {start}–{end} оралиғида","HOURS_ANY":"иш вақтида","DISCOUNT_INFO":"Рўйхатдан ўтиш бепул. Ойлик харидингиз 30 баллдан ошса 5%, 50 баллдан — 10%, 100 баллдан — 15% кешбэк оласиз.","DISCOUNT_STEPS":"1) «Рўйхатдан ўтиш» тугмасини босиб, маълумотларингизни киритинг.\n2) Кейин «Рўйхатдан ўтдим» тугмасини босинг.","REF_LINK_MISSING":"Рўйхатдан ўтиш ҳаволаси ҳали қўшилмаган. «Консультант» тугмасини босиб ёзинг — ёрдам берамиз.","BTN_REGISTER":"Рўйхатдан ўтиш","BTN_REGISTERED":"Рўйхатдан ўтдим","REGISTERED":"Табриклайман! Энди Buy Siberian иловасини юклаб, шу логин билан киринг. Иловани App Store ёки Google Play'дан «Buy Siberian» деб топасиз.\nБиринчи буюртмада ёрдам берамиз.","ASK_PHONE":"Консультант сиз билан боғланиши учун телефон рақамингизни юборинг (пастдаги тугма).","ASK_PHONE_AGAIN":"Пастдаги «Рақамимни юбориш» тугмасини босинг ёки рақамни +998... шаклида ёзинг.","THANKS_MENU":"Раҳмат! Бош меню пастда.","ASK_REMINDERS":"Ойида бир марта харид ҳақида эслатиб турайми?","REMINDERS_ON":"Яхши, ойида бир марта эслатаман.","REMINDERS_OFF":"Хўп, эслатма юборилмайди.","DELIVERY":"<b>Етказиб бериш</b>\nТошкент: 300 000 сўмдан бепул, камроқ бўлса 20 000 сўм.\nВилоятлар: 700 000 сўмдан бепул, камроқ бўлса 30 000 сўм.","BUSINESS":"Бизнес-партнёр ўз харидидан ва мижозлари харидидан кешбэк олади, жамоа ўсса — гуруҳ бонуси ҳам.\nДаромад сотув ҳажмига боғлиқ ва кафолатланмайди.","BTN_BIZ_TALK":"Батафсил суҳбат","BTN_BIZ_JOIN":"Партнёр бўламан","BIZ_TALK_ASK":"Исмингиз ва қулай вақтни ёзинг — маркетинг режани батафсил тушунтираман.","BIZ_TALK_DONE":"Раҳмат! Тез орада боғланаман.","BIZ_JOIN":"Бизнес-партнёр бўлиб рўйхатдан ўтиш учун тугмани босинг. Рўйхатдан ўтгач, бошланғич қўлланмани юбораман.","BIZ_JOIN_NO_LINK":"Ҳавола тез орада қўшилади — консультант ўзи боғланади.","BTN_BIZ_REGISTER":"Партнёр бўлиб рўйхатдан ўтиш","CONSULTANT_ASK":"Саволингизни ёзинг, {hours} жавоб берамиз.","ASK_ABOUT_PRODUCT":"«{product}» ҳақида саволингизни ёзинг, {hours} жавоб берамиз.","QUESTION_SENT":"Саволингиз консультантга юборилди. Жавоб шу ерга келади.","TEXT_PLEASE":"Илтимос, матн билан ёзинг.","ORDER_ASK_ITEMS":"Қайси маҳсулотлар ва нечтадан керак? Ёзиб юборинг.","ORDER_ASK_PHONE":"Телефон рақамингизни юборинг (пастдаги тугма).","ORDER_ASK_ADDRESS":"Етказиб бериш манзилини ёзинг: шаҳар ёки туман, кўча, уй.","ORDER_ASK_PAYMENT":"Қандай тўлайсиз?","PAYMENTS":{"click":"Click","payme":"Payme","cash":"Нақд"},"REGIONS":{"tashkent":"Тошкент","region":"вилоят"},"APP_ORDER_SUMMARY":"<b>Буюртмангиз:</b>\n{lines}\n\nМаҳсулотлар: {total} сўм, {points} балл\nЕтказиш ({region}): {delivery}\n<b>Жами: {grand} сўм</b>","APP_ORDER_LINE":"{name} × {qty} — {sum} сўм","APP_DELIVERY_FREE":"бепул","APP_ORDER_EMPTY":"Сават бўш экан. Каталогдан маҳсулот танланг.","ORDER_DONE":"Буюртмангиз қабул қилинди. Менежер тез орада боғланиб, нарх ва етказишни тасдиқлайди.","REMINDER":"Ассалому алайкум! Бу ойги харидингизни қилдингизми? Кетма-кет харидлар совға беради. Ёрдам керак бўлса, пастдаги тугмани босинг.","SOURCE_DIRECT":"тўғридан-тўғри","USER_LINE":"<a href=\"tg://user?id={user_id}\">{name}</a> {username}\nТел: {phone} · Манба: {source}","GROUP_REGISTERED":"<b>Янги мижоз рўйхатдан ўтди</b>\n{user}","GROUP_BIZ_TALK":"<b>Бизнес бўйича суҳбат сўради</b>\n{user}\nХабари: {text}","GROUP_BIZ_JOIN":"<b>Партнёр бўлиш ҳаволасини олди</b>\n{user}","GROUP_QUESTION":"<b>Савол</b>\n{user}","GROUP_ABOUT_PRODUCT":"Маҳсулот: {product}","GROUP_ORDER":"<b>Янги буюртма</b>\n{user}\nМаҳсулотлар:\n{items}\nМанзил: {address}\nТўлов: {payment}","APP_GROUP_TOTAL":"Жами: {grand} сўм ({points} балл), етказиш ({region}): {delivery}","GROUP_REPLY_HINT":"Жавоб бериш учун шу хабарга Reply қилиб ёзинг.","GROUP_LATE":"<i>Группа уланмаган пайтда келган ({when}):</i>","GROUP_QUESTION_TEXT":"Саволи: {text}","SETGROUP_FLUSHED":"Группа уланмаган пайтда келган {count} та ариза шу ерга юборилди.","STATS_PENDING":"<b>Группага етказилмаган: {count} та</b> — группа уланганда юборилади.","GROUP_REPLY_SENT":"Юборилди.","GROUP_USER_BLOCKED":"Юборилмади: мижоз ботни блоклаган.","CHAT_ID":"Бу чатнинг ID рақами: <code>{chat_id}</code>\nМенежерлар группаси бўлса, уни .env даги MANAGERS_CHAT_ID га ёзинг.","SETGROUP_DONE":"Шу группа менежерлар группаси бўлди. Энди буюртма ва саволлар шу ерга келади.\nГруппа ID: <code>{chat_id}</code>","SETGROUP_WRONG":"Код нотўғри.","GROUP_HELLO":"Салом! Буюртма ва саволлар шу группага келиши учун бу ерга /setgroup КОД деб ёзинг.\nЁки менга шахсий чатда /setgroup КОД деб ёзиб, шу группани танланг — бу доим ишлайди.","GROUP_ADMIN_OK":"Раҳмат, энди мен админман. Бу группани менежерлар группаси қилиш учун /setgroup КОД деб ёзинг.","SETGROUP_PRIVATE":"Группани улаш учун шу ерга /setgroup КОД деб ёзинг (КОД — созлашдаги SETUP_CODE).","SETGROUP_PICK":"Код тўғри. Энди пастдаги «👥 Группани танлаш» тугмасини босиб, буюртма ва саволлар келадиган группани танланг. Рўйхатда фақат бот қўшилган группалар чиқади.","SETGROUP_BTN_PICK":"👥 Группани танлаш","SETGROUP_LINKED":"Тайёр: «{title}» менежерлар группаси бўлди. Энди буюртма ва саволлар ўша ерга келади.\nГруппа ID: <code>{chat_id}</code>","SETGROUP_CANT_POST":"«{title}» группасига ёза олмадим. Ботни шу группага қўшинг ва яна /setgroup КОД деб ёзинг.","SETGROUP_AGAIN":"Группани улаш учун аввал /setgroup КОД деб ёзинг.","SETGROUP_LIMIT":"Код кўп марта нотўғри ёзилди. Бир соатдан кейин қайта уриниб кўринг.","STATS_TOTAL":"<b>Ботга кирганлар: {users} киши</b>\nБугун: {today} · Охирги 7 кунда: {week}\n«Рўйхатдан ўтдим» деганлар: {registered} · Буюртма: {orders} · Бизнес: {business} · Савол: {questions}","STATS_SINCE":"<i>Ҳисоб {since} дан бери юритиляпти.</i>","STATS_TITLE":"Манба бўйича (қаердан келгани)","STATS_PRIVATE_HINT":"Статистика менежерлар группасида: /stats деб ёзинг.\nШу ерда кўриш учун: /stats КОД (КОД — группани улашда ёзилган рақам).","STATS_LINE":"{source} — {users} киши: {registered} рўйхат, {orders} буюртма, {business} бизнес, {questions} савол","STATS_EMPTY":"Ҳали ҳеч ким келмаган.","REMINDERS_SENT":"Эслатма юборилди: {sent} та ({total} тадан).","PRODUCTS_RELOADED":"Маҳсулотлар янгиланди: {count} та.","PRODUCTS_ERROR":"products.json да хато бор, эски рўйхат қолди: {error}"},"RU":{"BTN_PRODUCTS":"Продукция","BTN_CATALOG":"Каталог","BTN_DISCOUNT":"Покупка с кэшбэком","BTN_ORDER":"Оформить заказ","BTN_DELIVERY":"Доставка","BTN_BUSINESS":"Бизнес-возможность","BTN_CONSULTANT":"Консультант","BTN_LANG":"🌐 Язык · Til","BTN_SEND_PHONE":"Отправить мой номер","BTN_SKIP":"Пропустить","BTN_YES":"Да","BTN_NO":"Нет","CMD_START":"Главное меню","CMD_LANG":"Сменить язык","LANG_SAVED":"Готово, теперь общаемся на русском.","CATEGORIES":{"health":"Здоровье","beauty":"Красота","parfum":"Парфюмерия","sport":"Спорт","other":"Другое"},"WELCOME":"Здравствуйте! Я {name} — независимый консультант Siberian Wellness.\nПомогу выбрать продукцию и покажу, как покупать с кэшбэком. С чего начнём?","WELCOME_ANON":"Здравствуйте! Я независимый консультант по продукции Siberian Wellness.\nПомогу выбрать продукцию и покажу, как покупать с кэшбэком. С чего начнём?","CHOOSE_CATEGORY":"Какой раздел вас интересует?","HEALTH_NOTE":"Эта продукция не является лекарством. Если у вас есть заболевание, посоветуйтесь с врачом.","CATEGORY_EMPTY":"Товары в этот раздел скоро добавим. Если есть вопрос, нажмите «Консультант».","PRODUCT_CARD":"<b>{name}</b>\n{description}\n\nЦена: {price}\nБаллы: {points}","CATEGORY_MORE":"В этом разделе есть ещё товары: {count}.","CATEGORY_MORE_APP":"В этом разделе есть ещё товары: {count}. Все они — в кнопке «Каталог» внизу.","BTN_MORE":"Показать ещё {count}","BTN_BUY_WITH_DISCOUNT":"Купить с кэшбэком","BTN_HELP_CHOOSE":"Подберите мне","CURRENCY":"сум","HOURS":"с {start} до {end}","HOURS_ANY":"в рабочее время","DISCOUNT_INFO":"Регистрация бесплатная. Если покупки за месяц превысят 30 баллов, вы получаете кэшбэк 5%, от 50 баллов — 10%, от 100 баллов — 15%.","DISCOUNT_STEPS":"1) Нажмите «Зарегистрироваться» и заполните данные.\n2) Затем нажмите «Я зарегистрировался».","REF_LINK_MISSING":"Ссылку для регистрации ещё не добавили. Нажмите «Консультант» и напишите — поможем.","BTN_REGISTER":"Зарегистрироваться","BTN_REGISTERED":"Я зарегистрировался","REGISTERED":"Поздравляю! Теперь скачайте приложение Buy Siberian и войдите с этим логином. Оно есть в App Store и Google Play по запросу «Buy Siberian».\nС первым заказом поможем.","ASK_PHONE":"Отправьте номер телефона, чтобы консультант мог с вами связаться (кнопка внизу).","ASK_PHONE_AGAIN":"Нажмите кнопку «Отправить мой номер» внизу или напишите номер в формате +998...","THANKS_MENU":"Спасибо! Главное меню — внизу.","ASK_REMINDERS":"Напоминать раз в месяц о покупке?","REMINDERS_ON":"Хорошо, буду напоминать раз в месяц.","REMINDERS_OFF":"Хорошо, напоминаний не будет.","DELIVERY":"<b>Доставка</b>\nТашкент: бесплатно от 300 000 сум, при меньшей сумме — 20 000 сум.\nРегионы: бесплатно от 700 000 сум, при меньшей сумме — 30 000 сум.","BUSINESS":"Бизнес-партнёр получает кэшбэк со своих покупок и с покупок своих клиентов, а когда команда растёт — ещё и групповой бонус.\nДоход зависит от объёма продаж и не гарантируется.","BTN_BIZ_TALK":"Подробная беседа","BTN_BIZ_JOIN":"Стать партнёром","BIZ_TALK_ASK":"Напишите ваше имя и удобное время — подробно расскажу о маркетинг-плане.","BIZ_TALK_DONE":"Спасибо! Скоро свяжусь с вами.","BIZ_JOIN":"Чтобы зарегистрироваться бизнес-партнёром, нажмите кнопку. После регистрации пришлю стартовое руководство.","BIZ_JOIN_NO_LINK":"Ссылку скоро добавим — консультант свяжется с вами сам.","BTN_BIZ_REGISTER":"Зарегистрироваться партнёром","CONSULTANT_ASK":"Напишите ваш вопрос, ответим {hours}.","ASK_ABOUT_PRODUCT":"Напишите ваш вопрос о «{product}», ответим {hours}.","QUESTION_SENT":"Ваш вопрос отправлен консультанту. Ответ придёт сюда.","TEXT_PLEASE":"Пожалуйста, напишите текстом.","ORDER_ASK_ITEMS":"Какие товары и сколько нужно? Напишите.","ORDER_ASK_PHONE":"Отправьте номер телефона (кнопка внизу).","ORDER_ASK_ADDRESS":"Напишите адрес доставки: город или район, улица, дом.","ORDER_ASK_PAYMENT":"Как будете оплачивать?","PAYMENTS":{"click":"Click","payme":"Payme","cash":"Наличными"},"REGIONS":{"tashkent":"Ташкент","region":"регион"},"APP_ORDER_SUMMARY":"<b>Ваш заказ:</b>\n{lines}\n\nТовары: {total} сум, баллы: {points}\nДоставка ({region}): {delivery}\n<b>Итого: {grand} сум</b>","APP_ORDER_LINE":"{name} × {qty} — {sum} сум","APP_DELIVERY_FREE":"бесплатно","APP_ORDER_EMPTY":"Корзина пуста. Выберите товары в каталоге.","ORDER_DONE":"Ваш заказ принят. Менеджер скоро свяжется с вами, чтобы подтвердить цену и доставку.","REMINDER":"Здравствуйте! Вы уже сделали покупку в этом месяце? Покупки месяц за месяцем приносят подарки. Если нужна помощь, нажмите кнопку ниже."}};
-const VERSION = "202611291118";
+const VERSION = "202611291620";
 
 const EXTRA_OZ = {
   REMINDERS_SENT_MORE: "Ҳаммасига бирданига юбориб бўлмайди: давом эттириш учун яна /eslatma деб ёзинг.",
@@ -49,6 +49,44 @@ const EXTRA_OZ = {
   GROUP_PROMO_HELP: "Акция қўйиш: <code>/aksiya</code> ва матни.\nРасм билан: расм юбориб, изоҳига <code>/aksiya</code> ва матнни ёзинг.\nЎчириш: <code>/aksiya off</code>",
   GROUP_PROMO_NOW: "<b>Ҳозирги акция:</b>",
   STATS_REPEAT: "🔁 Қайта харид эслатмалари: {pending} та кутмоқда, {sent} та юборилган.",
+  // буюртма ҳолати, манзил, маҳсулот танлаш тести
+  BTN_MY_ORDERS: "📦 Буюртмаларим",
+  BTN_QUIZ: "🎯 Маҳсулот танлаш",
+  ORDER_NO: "Буюртма рақами: №{id}. Ҳолатини «📦 Буюртмаларим» тугмасида кўрасиз.",
+  ORDER_ST_ACCEPTED: "✅ Буюртмангиз №{id} қабул қилинди. Тез орада йўлга чиқади.",
+  ORDER_ST_SHIPPED: "🚚 Буюртмангиз №{id} йўлда. Курьер сиз билан боғланади.",
+  ORDER_ST_DELIVERED: "📦 Буюртмангиз №{id} етказилди. Харидингиз учун раҳмат!",
+  ORDER_ST_CANCELLED: "❌ Буюртмангиз №{id} бекор қилинди. Саволингиз бўлса, консультантга ёзинг.",
+  ST_NEW: "🕐 Қабул қилинмоқда",
+  ST_ACCEPTED: "✅ Қабул қилинди",
+  ST_SHIPPED: "🚚 Йўлда",
+  ST_DELIVERED: "📦 Етказилди",
+  ST_CANCELLED: "❌ Бекор қилинган",
+  MY_ORDERS_EMPTY: "Сизда ҳали буюртма йўқ. «Буюртма бериш» тугмасини босинг.",
+  MY_ORDERS_TITLE: "<b>Сўнгги буюртмаларингиз:</b>",
+  MY_ORDER_LINE: "🧾 <b>№{id}</b>, {date}\nҲолати: {status}\n{items}",
+  BTN_REPEAT_ORDER: "🔁 №{id} ни такрорлаш",
+  ORDER_ADDRESS_SAVED: "Олдинги манзилингиз: <b>{address}</b>",
+  BTN_SAME_ADDRESS: "📍 Шу манзилга юборинг",
+  QUIZ_WHO: "🎯 Сизга мос маҳсулотни танлаймиз. 3 та савол.\n\n<b>1. Кимга?</b>",
+  QUIZ_NEED: "<b>2. Нима керак?</b>",
+  QUIZ_BUDGET: "<b>3. Бюджет қанча?</b>",
+  QUIZ_W: "👩 Аёлга", QUIZ_M: "👨 Эркакка", QUIZ_K: "🧒 Болага", QUIZ_F: "👪 Оилага",
+  QUIZ_SKIN: "✨ Тери ва юз", QUIZ_HAIR: "💇 Соч", QUIZ_PARF: "🌸 Атир", QUIZ_IMM: "🛡 Иммунитет",
+  QUIZ_ENERGY: "⚡ Энергия, стресс, уйқу", QUIZ_JOINT: "🦴 Бўғим ва суяк", QUIZ_DIGEST: "🍃 Ҳазм ва детокс", QUIZ_WEIGHT: "⚖️ Вазн",
+  QUIZ_B1: "300 минггача", QUIZ_B2: "300–600 минг", QUIZ_B3: "600 мингдан юқори", QUIZ_B0: "Фарқи йўқ",
+  QUIZ_CHOSEN: "🎯 Танловингиз: {who}, {need}, {budget}.",
+  QUIZ_AFTER: "Ёққанини битта тугма билан буюртма қилинг. Маҳсулот ҳақида саволингиз бўлса, шу ерга ёзинг, AI жавоб беради.",
+  QUIZ_EMPTY: "Бу танлов бўйича мос маҳсулот топилмади. Каталогни очинг ёки консультантга ёзинг.",
+  BTN_QUIZ_AGAIN: "🔄 Қайтадан танлаш",
+  GROUP_ORDER_NO: "🧾 <b>Буюртма №{id}</b>",
+  GROUP_ST_ACCEPTED: "✅ Қабул қилинди",
+  GROUP_ST_SHIPPED: "🚚 Йўлда",
+  GROUP_ST_DELIVERED: "📦 Етказилди",
+  GROUP_ST_CANCELLED: "❌ Бекор",
+  GROUP_ST_SENT: "Ҳолат сақланди, мижозга хабар юборилди",
+  GROUP_ST_NOT_SENT: "Ҳолат сақланди, лекин мижозга хабар бормади (ботни блоклаган бўлиши мумкин)",
+  GROUP_ST_SAME: "Бу ҳолат аллақачон белгиланган",
 };
 const EXTRA_RU = {
   AI_NOTE: "🤖 Ответ подготовил AI-помощник. Если нужно уточнить, поможет наш консультант.",
@@ -64,6 +102,35 @@ const EXTRA_RU = {
   BTN_REORDER: "🛒 Заказать снова",
   BTN_REPEAT_OFF: "🔕 Не напоминать",
   REPEAT_OFF_DONE: "Хорошо, больше не буду напоминать о повторной покупке.",
+  BTN_MY_ORDERS: "📦 Мои заказы",
+  BTN_QUIZ: "🎯 Подобрать товар",
+  ORDER_NO: "Номер заказа: №{id}. Статус можно посмотреть в «📦 Мои заказы».",
+  ORDER_ST_ACCEPTED: "✅ Ваш заказ №{id} принят. Скоро отправим.",
+  ORDER_ST_SHIPPED: "🚚 Ваш заказ №{id} в пути. Курьер свяжется с вами.",
+  ORDER_ST_DELIVERED: "📦 Ваш заказ №{id} доставлен. Спасибо за покупку!",
+  ORDER_ST_CANCELLED: "❌ Ваш заказ №{id} отменён. Если есть вопросы, напишите консультанту.",
+  ST_NEW: "🕐 Принимается",
+  ST_ACCEPTED: "✅ Принят",
+  ST_SHIPPED: "🚚 В пути",
+  ST_DELIVERED: "📦 Доставлен",
+  ST_CANCELLED: "❌ Отменён",
+  MY_ORDERS_EMPTY: "У вас пока нет заказов. Нажмите «Сделать заказ».",
+  MY_ORDERS_TITLE: "<b>Ваши последние заказы:</b>",
+  MY_ORDER_LINE: "🧾 <b>№{id}</b>, {date}\nСтатус: {status}\n{items}",
+  BTN_REPEAT_ORDER: "🔁 Повторить №{id}",
+  ORDER_ADDRESS_SAVED: "Ваш прошлый адрес: <b>{address}</b>",
+  BTN_SAME_ADDRESS: "📍 На этот адрес",
+  QUIZ_WHO: "🎯 Подберём подходящий товар. 3 вопроса.\n\n<b>1. Для кого?</b>",
+  QUIZ_NEED: "<b>2. Что нужно?</b>",
+  QUIZ_BUDGET: "<b>3. Какой бюджет?</b>",
+  QUIZ_W: "👩 Женщине", QUIZ_M: "👨 Мужчине", QUIZ_K: "🧒 Ребёнку", QUIZ_F: "👪 Всей семье",
+  QUIZ_SKIN: "✨ Кожа и лицо", QUIZ_HAIR: "💇 Волосы", QUIZ_PARF: "🌸 Парфюм", QUIZ_IMM: "🛡 Иммунитет",
+  QUIZ_ENERGY: "⚡ Энергия, стресс, сон", QUIZ_JOINT: "🦴 Суставы и кости", QUIZ_DIGEST: "🍃 Пищеварение и детокс", QUIZ_WEIGHT: "⚖️ Вес",
+  QUIZ_B1: "до 300 тыс.", QUIZ_B2: "300–600 тыс.", QUIZ_B3: "от 600 тыс.", QUIZ_B0: "Неважно",
+  QUIZ_CHOSEN: "🎯 Ваш выбор: {who}, {need}, {budget}.",
+  QUIZ_AFTER: "Закажите понравившийся товар одной кнопкой. Если есть вопрос о товаре, напишите сюда, AI-помощник ответит.",
+  QUIZ_EMPTY: "По этому выбору подходящих товаров не нашлось. Откройте каталог или напишите консультанту.",
+  BTN_QUIZ_AGAIN: "🔄 Подобрать заново",
 };
 const OZ = Object.assign({}, TEXTS.OZ, EXTRA_OZ);
 const RU = Object.assign({}, TEXTS.RU, EXTRA_RU);
@@ -276,6 +343,11 @@ const SCHEMA = [
     due_at TEXT NOT NULL, sent INTEGER NOT NULL DEFAULT 0, created_at TEXT NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS repeat_due ON repeat (sent, due_at)`,
   `CREATE TABLE IF NOT EXISTS repeat_off (user_id INTEGER PRIMARY KEY)`,
+  `CREATE TABLE IF NOT EXISTS orders (id INTEGER PRIMARY KEY AUTOINCREMENT, user_id INTEGER NOT NULL, items TEXT NOT NULL,
+    address TEXT, payment TEXT, status TEXT NOT NULL DEFAULT 'new', group_msg INTEGER, created_at TEXT NOT NULL,
+    updated_at TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS orders_user ON orders (user_id, id)`,
+  `CREATE TABLE IF NOT EXISTS addresses (user_id INTEGER PRIMARY KEY, address TEXT NOT NULL, updated_at TEXT NOT NULL)`,
 ];
 let schemaReady = false;
 
@@ -417,10 +489,10 @@ class Bot {
   }
 
   mainMenu() {
-    const rows = [[{ text: this.T("BTN_CATALOG"), web_app: { url: this.catalogUrl() } }, { text: this.T("BTN_DISCOUNT") }]];
-    rows.push(this.cfg.enableOrders ? [{ text: this.T("BTN_ORDER") }, { text: this.T("BTN_DELIVERY") }]
-      : [{ text: this.T("BTN_DELIVERY") }]);
-    rows.push([{ text: this.T("BTN_PROMO") }, { text: this.T("BTN_BUSINESS") }]);
+    const rows = [[{ text: this.T("BTN_CATALOG"), web_app: { url: this.catalogUrl() } }, { text: this.T("BTN_QUIZ") }]];
+    if (this.cfg.enableOrders) rows.push([{ text: this.T("BTN_ORDER") }, { text: this.T("BTN_MY_ORDERS") }]);
+    rows.push([{ text: this.T("BTN_DISCOUNT") }, { text: this.T("BTN_PROMO") }]);
+    rows.push([{ text: this.T("BTN_DELIVERY") }, { text: this.T("BTN_BUSINESS") }]);
     rows.push([{ text: this.T("BTN_CONSULTANT") }, { text: this.T("BTN_LANG") }]);
     return { keyboard: rows, resize_keyboard: true };
   }
@@ -467,14 +539,14 @@ class Bot {
     }
   }
 
-  async notifyManagers(userId, body, queuedText = null) {
+  async notifyManagers(userId, body, queuedText = null, extra = {}) {
     if (!(await this.managers())) {
       await this.run("INSERT INTO outbox (user_id, text, created_at) VALUES (?, ?, ?)", userId, queuedText || body, nowIso());
       return false;
     }
     let sent;
     try {
-      sent = await this.toManagers((chat) => this.send(chat, `${body}\n\n<i>${this.UZ("GROUP_REPLY_HINT")}</i>`));
+      sent = await this.toManagers((chat) => this.send(chat, `${body}\n\n<i>${this.UZ("GROUP_REPLY_HINT")}</i>`, extra));
     } catch (error) {
       console.error("Группага юбориб бўлмади:", error.message);
       await this.run("INSERT INTO outbox (user_id, text, created_at) VALUES (?, ?, ?)", userId, queuedText || body, nowIso());
@@ -482,7 +554,7 @@ class Bot {
     }
     await this.saveRelay(sent.message_id, userId);
     await this.flushOutbox();
-    return true;
+    return sent;
   }
 
   async flushOutbox() {
@@ -527,6 +599,203 @@ async function sendDiscount(b, chatId) {
   } else {
     await b.send(chatId, `${b.T("DISCOUNT_INFO")}\n\n${b.T("REF_LINK_MISSING")}`);
   }
+}
+
+// --- Манзилни эслаб қолиш, буюртма ҳолати, «Буюртмаларим» ----------------------------------------
+
+async function askAddress(b, chatId, userId, data) {  // олдинги манзил бўлса — битта тугма билан танлаш
+  await b.setState(chatId, "order_address", data);
+  const saved = await b.one("SELECT address FROM addresses WHERE user_id = ?", userId);
+  if (saved && saved.address) {
+    await b.send(chatId, `${b.T("ORDER_ASK_ADDRESS")}\n\n${b.T("ORDER_ADDRESS_SAVED", { address: esc(saved.address) })}`,
+      { reply_markup: { inline_keyboard: [[{ text: b.T("BTN_SAME_ADDRESS"), callback_data: "addr:same" }]] } });
+  } else {
+    await b.send(chatId, b.T("ORDER_ASK_ADDRESS"), { reply_markup: b.mainMenu() });
+  }
+}
+
+async function beginOrder(b, user, data) {  // маҳсулотлар маълум: телефон бўлса — манзил, бўлмаса — телефон
+  await b.touchUser(user);
+  const known = await b.getUser(user.id);
+  if (known && known.phone) {
+    await askAddress(b, user.id, user.id, data);
+  } else {
+    await b.setState(user.id, "order_phone", data);
+    await b.send(user.id, b.T("ORDER_ASK_PHONE"), { reply_markup: b.phoneKeyboard(false) });
+  }
+}
+
+const ORDER_STATUSES = ["accepted", "shipped", "delivered", "cancelled"];
+
+function orderStatusKeyboard(b, id, current = "new") {
+  const button = (status) => ({ text: `${current === status ? "• " : ""}${b.UZ(`GROUP_ST_${status.toUpperCase()}`)}`,
+    callback_data: `st:${id}:${status}` });
+  return { inline_keyboard: [[button("accepted"), button("shipped")], [button("delivered"), button("cancelled")]] };
+}
+
+async function setOrderStatus(b, query, id, status) {  // группадаги тугма → база, тугмалар, мижозга хабар
+  const toast = (text) => b.api("answerCallbackQuery", { callback_query_id: query.id, text }).catch(() => {});
+  const chatId = query.message && query.message.chat ? query.message.chat.id : null;
+  if (!ORDER_STATUSES.includes(status) || !chatId || Number(chatId) !== Number(await b.managers())) return toast("");
+  const order = await b.one("SELECT * FROM orders WHERE id = ?", id);
+  if (!order) return toast("");
+  if (order.status === status) return toast(b.UZ("GROUP_ST_SAME"));
+  await b.run("UPDATE orders SET status = ?, updated_at = ? WHERE id = ?", status, nowIso(), id);
+  try {
+    await b.api("editMessageReplyMarkup", { chat_id: chatId, message_id: query.message.message_id,
+      reply_markup: orderStatusKeyboard(b, id, status) });
+  } catch { /* тугмалар ўзгармаса ҳам ҳолат сақланди */ }
+  const customer = await b.getUser(order.user_id);
+  const ownLang = b.lang;
+  b.lang = customer && LANGS.includes(customer.lang) ? customer.lang : DEFAULT_LANG;  // мижозга ўз тилида
+  let delivered = true;
+  try {
+    await b.send(order.user_id, b.T(`ORDER_ST_${status.toUpperCase()}`, { id }));
+  } catch (error) {
+    delivered = false;
+    console.error("Мижозга ҳолатни юбориб бўлмади:", error.message);
+  }
+  b.lang = ownLang;
+  return toast(b.UZ(delivered ? "GROUP_ST_SENT" : "GROUP_ST_NOT_SENT"));
+}
+
+async function showMyOrders(b, user) {
+  const rows = await b.all("SELECT * FROM orders WHERE user_id = ? ORDER BY id DESC LIMIT 5", user.id);
+  if (!rows.length) {
+    await b.send(user.id, b.T("MY_ORDERS_EMPTY"), { reply_markup: b.mainMenu() });
+    return;
+  }
+  const blocks = rows.map((row) => {
+    const when = tashkentParts(row.created_at);
+    const status = ["new", ...ORDER_STATUSES].includes(row.status) ? row.status : "new";
+    return b.T("MY_ORDER_LINE", { id: row.id, date: `${when.day}.${when.month}.${when.year}`,
+      status: b.T(`ST_${status.toUpperCase()}`), items: esc(clip(row.items, 400)) });
+  });
+  const extra = b.cfg.enableOrders ? { reply_markup: { inline_keyboard: [[
+    { text: b.T("BTN_REPEAT_ORDER", { id: rows[0].id }), callback_data: `again:${rows[0].id}` }]] } } : {};
+  await b.send(user.id, `${b.T("MY_ORDERS_TITLE")}\n\n${blocks.join("\n\n")}`, extra);
+}
+
+// --- Маҳсулот танлаш тести: 3 та савол → 3 та маҳсулот расми билан ---------------------------------
+
+const QUIZ_WHO = { w: "ayol", m: "erkak", k: "bola", f: "" };
+const QUIZ_NEEDS = {
+  skin: { key: "QUIZ_SKIN", q: "yuz krem uxod namlash", cat: "beauty" },
+  hair: { key: "QUIZ_HAIR", q: "soch shampun balzam", cat: "beauty" },
+  parf: { key: "QUIZ_PARF", q: "atir parfyum", cat: "parfum" },
+  imm: { key: "QUIZ_IMM", q: "immunitet vitamin", cat: "health" },
+  energy: { key: "QUIZ_ENERGY", q: "energiya stress asab uyqu", cat: "health" },
+  joint: { key: "QUIZ_JOINT", q: "bogim suyak", cat: "health" },
+  digest: { key: "QUIZ_DIGEST", q: "oshqozon ichak tozalash detoks", cat: "health" },
+  weight: { key: "QUIZ_WEIGHT", q: "vazn ozish", cat: "health" },
+};
+const QUIZ_BUDGETS = { 1: [0, 300_000], 2: [300_000, 600_000], 3: [600_000, Infinity], 0: [0, Infinity] };
+const SAMPLE_RE = /1[,.]5\s*мл|пробник|tester/i;
+const KIDS_RE = /(^| )(detsk|detey|detyam|deti|kids|junior|baby|malish|vitamama)/;
+
+function quizPick(products, who, need, budget) {
+  const spec = QUIZ_NEEDS[need];
+  if (!spec) return [];
+  const topic = new Map(), bonus = new Map(), unused = new Set();
+  aiStems(spec.q, topic, unused, 1);
+  if (QUIZ_WHO[who]) aiStems(QUIZ_WHO[who], bonus, unused, 1);
+  const fits = (words, stem) => words.some((word) => word.startsWith(stem) || (word.length >= 5 && stem.startsWith(word)));
+  const score = (inCategory) => {
+    const found = [];
+    for (const item of products.values()) {
+      const title = String(item.name || "");
+      if (!item.photo || SAMPLE_RE.test(title) || (inCategory && item.category !== spec.cat)) continue;
+      const words = aiWordsOf(item);
+      let hits = 0;
+      for (const stem of topic.keys()) if (fits(words, stem)) hits += 1;
+      if (!hits) continue;  // мавзуга мос сўз бўлиши шарт (бўлимнинг ўзи етарли эмас)
+      let extra = 0;
+      for (const stem of bonus.keys()) if (fits(words, stem)) extra += 1;
+      found.push({ item, rank: hits * 2 + extra });
+    }
+    return found;
+  };
+  let found = score(true);
+  if (!found.length) found = score(false);
+  found.sort((a, c) => c.rank - a.rank);
+  let items = found.map((entry) => entry.item);
+  const name = (item) => normText(item.name);
+  if (who === "w") items = items.filter((item) => !name(item).includes("dlya mujchin"));
+  if (who === "m") items = items.filter((item) => !name(item).includes("dlya jenshin"));
+  if (who === "k") {
+    const kids = items.filter((item) => KIDS_RE.test(name(item)));
+    if (kids.length) items = kids;
+  }
+  const [low, high] = QUIZ_BUDGETS[budget] || QUIZ_BUDGETS[0];
+  const inBudget = items.filter((item) => Number(item.price) >= low && Number(item.price) < high);
+  const middle = Number.isFinite(high) ? (low + high) / 2 : low;
+  const rest = items.filter((item) => !inBudget.includes(item))
+    .sort((a, c) => Math.abs(Number(a.price) - middle) - Math.abs(Number(c.price) - middle));
+  const chosen = [];
+  const bases = new Set();
+  for (const item of [...inBudget, ...rest]) {  // ҳар хил маҳсулот (бир атирнинг икки ҳажми эмас)
+    const base = normText(baseName(item));
+    if (bases.has(base)) continue;
+    bases.add(base);
+    chosen.push(item);
+    if (chosen.length >= 3) break;
+  }
+  return chosen;
+}
+
+function quizButtons(b, rows) {
+  return { inline_keyboard: rows.map((row) => row.map(([key, data]) => ({ text: b.T(key), callback_data: data }))) };
+}
+
+async function startQuiz(b, chatId, query = null) {
+  const markup = quizButtons(b, [[["QUIZ_W", "qz1:w"], ["QUIZ_M", "qz1:m"]], [["QUIZ_K", "qz1:k"], ["QUIZ_F", "qz1:f"]]]);
+  if (query && query.message) {
+    try {
+      await b.api("editMessageText", { chat_id: chatId, message_id: query.message.message_id, text: b.T("QUIZ_WHO"),
+        parse_mode: "HTML", reply_markup: markup });
+      return;
+    } catch { /* эски хабар — янгисини юборамиз */ }
+  }
+  await b.send(chatId, b.T("QUIZ_WHO"), { reply_markup: markup });
+}
+
+async function quizStep(b, query, data) {  // qz1:who → 2-савол, qz2:who:need → 3-савол, qz3:who:need:budget → натижа
+  const chatId = query.from.id;
+  const parts = data.split(":");
+  const edit = (text, markup) => b.api("editMessageText", { chat_id: chatId, message_id: query.message.message_id, text,
+    parse_mode: "HTML", ...(markup ? { reply_markup: markup } : {}) }).catch(() => b.send(chatId, text, markup ? { reply_markup: markup } : {}));
+  const who = QUIZ_WHO[parts[1]] !== undefined ? parts[1] : "f";
+  if (parts[0] === "qz1") {
+    const needs = Object.entries(QUIZ_NEEDS).map(([code, spec]) => [spec.key, `qz2:${who}:${code}`]);
+    await edit(b.T("QUIZ_NEED"), quizButtons(b, [needs.slice(0, 2), needs.slice(2, 4), needs.slice(4, 6), needs.slice(6, 8)]));
+    return;
+  }
+  const need = QUIZ_NEEDS[parts[2]] ? parts[2] : "skin";
+  if (parts[0] === "qz2") {
+    await edit(b.T("QUIZ_BUDGET"), quizButtons(b, [[["QUIZ_B1", `qz3:${who}:${need}:1`], ["QUIZ_B2", `qz3:${who}:${need}:2`]],
+      [["QUIZ_B3", `qz3:${who}:${need}:3`], ["QUIZ_B0", `qz3:${who}:${need}:0`]]]));
+    return;
+  }
+  const budget = QUIZ_BUDGETS[parts[3]] ? parts[3] : "0";
+  await edit(esc(b.T("QUIZ_CHOSEN", { who: b.T(`QUIZ_${who.toUpperCase()}`), need: b.T(QUIZ_NEEDS[need].key),
+    budget: b.T(`QUIZ_B${budget}`) })));
+  let chosen = [];
+  try {
+    chosen = quizPick(await loadProducts(b.cfg), who, need, budget);
+  } catch (error) {
+    console.error("Каталогни юклаб бўлмади:", error.message);
+  }
+  if (!chosen.length) {
+    await b.send(chatId, b.T("QUIZ_EMPTY"), { reply_markup: { inline_keyboard: [
+      [{ text: b.T("BTN_CONSULTANT"), callback_data: "consult" }], [{ text: b.T("BTN_QUIZ_AGAIN"), callback_data: "qz" }]] } });
+    return;
+  }
+  await sendProductPhotos(b, chatId, chosen);
+  const rows = b.cfg.enableOrders
+    ? chosen.map((item) => [{ text: `🛒 ${clip(baseName(item), 40)}`, callback_data: `buy:${item.id}` }]) : [];
+  rows.push([{ text: b.T("BTN_QUIZ_AGAIN"), callback_data: "qz" }]);
+  await b.send(chatId, b.T("QUIZ_AFTER"), { reply_markup: { inline_keyboard: rows } });
+  await b.addLead(query.from.id, "quiz", `${who} ${need} ${budget}`);
 }
 
 async function startOrder(b, chatId) {
@@ -632,7 +901,7 @@ const AI_WORDS = [
   ["kosmet", [], "beauty"], ["gozal", [], "beauty"], ["makiyaj", ["makiyaj", "pomad", "tush"], "beauty"],
   ["atir", ["parfyum", "tualetn", "duxi", "aromat"], "parfum"], ["parf", ["parfyum"], "parfum"],
   ["duxi", ["parfyum", "duxi"], "parfum"], ["hid", ["aromat", "parfyum"], "parfum"],
-  ["bola", ["det", "rebenk", "kids"], ""], ["chaqaloq", ["det", "malish"], ""], ["erkak", ["mujsk", "mujch"], ""],
+  ["bola", ["detsk", "detey", "detyam", "rebenk", "kids", "vitamama"], ""], ["chaqaloq", ["detsk", "detey", "malish"], ""], ["erkak", ["mujsk", "mujch"], ""],
   ["ayol", ["jensk", "jenshin"], ""], ["suyak", ["kost", "kalsiy", "bone"], "health"],
   ["bogim", ["sustav", "flex", "glyukozamin", "joint"], "health"], ["oshqozon", ["pishevar", "jeludk"], "health"],
   ["meda", ["pishevar", "jeludk"], "health"], ["ichak", ["kishech", "pishevar"], "health"],
@@ -656,7 +925,7 @@ const AI_WORDS = [
   ["perfum", ["parfyum", "tualetn"], "parfum"], ["fragran", ["parfyum", "aromat"], "parfum"], ["cream", ["krem"], "beauty"],
   ["skin", ["koj"], "beauty"], ["face", ["lisa", "liso"], "beauty"], ["hair", ["volos", "shampun"], "beauty"],
   ["shampoo", ["shampun"], "beauty"], ["teeth", ["zub"], "beauty"], ["tooth", ["zub"], "beauty"], ["hand", ["ruk"], "beauty"],
-  ["women", ["jensk", "jenshin"], ""], ["child", ["det"], ""], ["kids", ["det"], ""], ["baby", ["det"], ""],
+  ["women", ["jensk", "jenshin"], ""], ["child", ["detsk", "detey"], ""], ["kids", ["detsk", "detey", "kids"], ""], ["baby", ["detsk", "malish"], ""],
   ["liver", ["pechen"], "health"], ["joint", ["sustav", "flex"], "health"], ["bone", ["kost", "bone"], "health"],
   ["sleep", ["melaton", "valerian", "relax"], "health"], ["stomach", ["pishevar", "jeludk"], "health"],
   ["heart", ["serd", "kardio"], "health"], ["sugar", ["saxar", "gluko"], "health"], ["weight", ["ves", "poxud"], "health"],
@@ -1671,6 +1940,16 @@ async function onMessage(b, message) {
       await showPromo(b, chat.id);
       return;
     }
+    if (variants("BTN_MY_ORDERS").has(body)) {
+      await b.clearState(chat.id);
+      await showMyOrders(b, user);
+      return;
+    }
+    if (variants("BTN_QUIZ").has(body)) {
+      await b.clearState(chat.id);
+      await startQuiz(b, chat.id);
+      return;
+    }
     if (variants("BTN_BUSINESS").has(body)) {
       await b.clearState(chat.id);
       await b.send(chat.id, b.T("BUSINESS"), { reply_markup: { inline_keyboard: [
@@ -1740,16 +2019,7 @@ async function onMessage(b, message) {
       await b.send(chat.id, b.T("TEXT_PLEASE"));
       return;
     }
-    await b.touchUser(user);
-    const row = await b.getUser(user.id);
-    const next = { ...data, items: body.slice(0, 1000) };
-    if (row && row.phone) {
-      await b.setState(chat.id, "order_address", next);
-      await b.send(chat.id, b.T("ORDER_ASK_ADDRESS"));
-    } else {
-      await b.setState(chat.id, "order_phone", next);
-      await b.send(chat.id, b.T("ORDER_ASK_PHONE"), { reply_markup: b.phoneKeyboard(false) });
-    }
+    await beginOrder(b, user, { ...data, items: body.slice(0, 1000) });
     return;
   }
   if (state === "order_phone") {
@@ -1759,8 +2029,7 @@ async function onMessage(b, message) {
     }
     await b.touchUser(user);
     await b.setPhone(user.id, phone);
-    await b.setState(chat.id, "order_address", data);
-    await b.send(chat.id, b.T("ORDER_ASK_ADDRESS"), { reply_markup: b.mainMenu() });
+    await askAddress(b, chat.id, user.id, data);
     return;
   }
   if (state === "order_address") {
@@ -1849,15 +2118,7 @@ async function fromCatalog(b, message) {
   const deliveryText = delivery ? `${money(delivery)} ${b.UZ("CURRENCY")}` : b.UZ("APP_DELIVERY_FREE");
   const itemsHtml = groupLines.join("\n") + "\n" + b.UZ("APP_GROUP_TOTAL", {
     grand: money(total + delivery), points: pointsText(points), region: b.UZ("REGIONS")[region], delivery: deliveryText });
-  const row = await b.getUser(user.id);
-  const saved = { items_html: itemsHtml, items_plain: plainLines.join("\n") };
-  if (row && row.phone) {
-    await b.setState(chat.id, "order_address", saved);
-    await b.send(chat.id, b.T("ORDER_ASK_ADDRESS"), { reply_markup: b.mainMenu() });
-  } else {
-    await b.setState(chat.id, "order_phone", saved);
-    await b.send(chat.id, b.T("ORDER_ASK_PHONE"), { reply_markup: b.phoneKeyboard(false) });
-  }
+  await beginOrder(b, user, { items_html: itemsHtml, items_plain: plainLines.join("\n") });
 }
 
 async function onCallback(b, query) {
@@ -1968,10 +2229,18 @@ async function onCallback(b, query) {
     const address = saved.address || "";
     await b.addLead(user.id, "order", `${items || "каталогдан"} | ${address} | ${method}`);
     await b.dropButtons(query);
-    await b.notifyManagers(user.id, b.UZ("GROUP_ORDER", {
+    const created = nowIso();
+    const inserted = await b.run("INSERT INTO orders (user_id, items, address, payment, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?)",
+      user.id, clip(String(saved.items_plain || items || "—"), 1500), address, method, created, created);
+    const orderId = inserted && inserted.meta ? inserted.meta.last_row_id : 0;
+    if (address) {  // кейинги буюртмада «Шу манзилга юборинг» тугмаси учун
+      await b.run("INSERT OR REPLACE INTO addresses (user_id, address, updated_at) VALUES (?, ?, ?)", user.id, address, created);
+    }
+    const sent = await b.notifyManagers(user.id, (orderId ? `${b.UZ("GROUP_ORDER_NO", { id: orderId })}\n` : "") + b.UZ("GROUP_ORDER", {
       user: await b.describeUser(user), items: saved.items_html || esc(items),
-      address: esc(address), payment: esc(method) }));
-    await b.send(user.id, b.T("ORDER_DONE"), { reply_markup: b.mainMenu() });
+      address: esc(address), payment: esc(method) }), null, orderId ? { reply_markup: orderStatusKeyboard(b, orderId) } : {});
+    if (orderId && sent && sent.message_id) await b.run("UPDATE orders SET group_msg = ? WHERE id = ?", sent.message_id, orderId);
+    await b.send(user.id, b.T("ORDER_DONE") + (orderId ? `\n\n${b.T("ORDER_NO", { id: orderId })}` : ""), { reply_markup: b.mainMenu() });
     try {
       await scheduleRepeat(b, user.id, saved.items_plain || items);
     } catch (error) {
@@ -1985,15 +2254,52 @@ async function onCallback(b, query) {
     const row = await b.one("SELECT items FROM repeat WHERE id = ? AND user_id = ?", Number(data.slice(8)) || 0, user.id);
     if (!row) return;
     await b.dropButtons(query);
-    await b.touchUser(user);
-    const known = await b.getUser(user.id);
-    if (known && known.phone) {
-      await b.setState(user.id, "order_address", { items: row.items });
-      await b.send(user.id, b.T("ORDER_ASK_ADDRESS"), { reply_markup: b.mainMenu() });
-    } else {
-      await b.setState(user.id, "order_phone", { items: row.items });
-      await b.send(user.id, b.T("ORDER_ASK_PHONE"), { reply_markup: b.phoneKeyboard(false) });
-    }
+    await beginOrder(b, user, { items: row.items });
+    return;
+  }
+  if (data.startsWith("again:")) {  // «Буюртмаларим» → олдинги буюртмани такрорлаш
+    await answer();
+    if (!b.cfg.enableOrders) return;
+    const row = await b.one("SELECT items FROM orders WHERE id = ? AND user_id = ?", Number(data.slice(6)) || 0, user.id);
+    if (!row) return;
+    await beginOrder(b, user, { items: row.items });
+    return;
+  }
+  if (data.startsWith("buy:")) {  // тестдан кейин битта маҳсулотни буюртма қилиш
+    await answer();
+    if (!b.cfg.enableOrders) return;
+    let item = null;
+    try {
+      item = (await loadProducts(b.cfg)).get(data.slice(4));
+    } catch { /* каталог очилмади */ }
+    if (!item) return;
+    const line = `• ${String(item.name || "")} × 1`;
+    await beginOrder(b, user, { items: line, items_plain: line });
+    return;
+  }
+  if (data === "addr:same") {  // олдинги манзилга
+    await answer();
+    const { state, data: saved } = await b.getState(user.id);
+    const row = await b.one("SELECT address FROM addresses WHERE user_id = ?", user.id);
+    if (state !== "order_address" || !row) return;
+    await b.dropButtons(query);
+    await b.setState(user.id, "order_payment", { ...saved, address: row.address });
+    await b.send(user.id, `📍 ${esc(row.address)}\n\n${b.T("ORDER_ASK_PAYMENT")}`, { reply_markup: paymentKeyboard(b) });
+    return;
+  }
+  if (data.startsWith("st:")) {  // группада буюртма ҳолати
+    const [, rawId, status] = data.split(":");
+    await setOrderStatus(b, query, Number(rawId) || 0, status);
+    return;
+  }
+  if (data === "qz") {
+    await answer();
+    await startQuiz(b, user.id, query);
+    return;
+  }
+  if (/^qz[123]:/.test(data)) {
+    await answer();
+    if (query.message) await quizStep(b, query, data);
     return;
   }
   if (data === "repeat_off") {
