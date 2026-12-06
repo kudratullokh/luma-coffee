@@ -30,7 +30,7 @@
 //   Instagram ҳаволалари: ?start=biz_… — тўғри бизнесга, ?start=shop_… — тўғри харидга. Тақдимот: группада /biznes.
 
 const TEXTS = {"OZ":{"BTN_PRODUCTS":"Маҳсулотлар","BTN_CATALOG":"Каталог","BTN_DISCOUNT":"Кешбэк билан харид","BTN_ORDER":"Буюртма бериш","BTN_DELIVERY":"Етказиб бериш","BTN_BUSINESS":"Бизнес имконияти","BTN_CONSULTANT":"Консультант","BTN_LANG":"🌐 Тил · Язык","BTN_SEND_PHONE":"Рақамимни юбориш","BTN_SKIP":"Ўтказиб юбориш","BTN_YES":"Ҳа","BTN_NO":"Йўқ","CMD_START":"Бош меню","CMD_LANG":"Тилни ўзгартириш","LANG_SAVED":"Тайёр, энди ўзбекча гаплашамиз.","CATEGORIES":{"health":"Саломатлик","beauty":"Гўзаллик","parfum":"Парфюм","sport":"Спорт","other":"Бошқа"},"WELCOME":"Ассалому алайкум! Мен {name} — Siberian Wellness'нинг мустақил консультантиман.\nМаҳсулот танлашга ёрдам бераман ва кешбэк билан харид қилишни кўрсатаман. Нимадан бошлаймиз?","WELCOME_ANON":"Ассалому алайкум! Мен Siberian Wellness маҳсулотлари бўйича мустақил консультантман.\nМаҳсулот танлашга ёрдам бераман ва кешбэк билан харид қилишни кўрсатаман. Нимадан бошлаймиз?","CHOOSE_CATEGORY":"Қайси бўлим қизиқтиради?","HEALTH_NOTE":"Бу маҳсулотлар дори эмас. Касаллигингиз бўлса, шифокор билан маслаҳатлашинг.","CATEGORY_EMPTY":"Бу бўлимга маҳсулотлар тез орада қўшилади. Саволингиз бўлса, «Консультант» тугмасини босинг.","PRODUCT_CARD":"<b>{name}</b>\n{description}\n\nНарх: {price}\nБалл: {points}","CATEGORY_MORE":"Бу бўлимда яна {count} та маҳсулот бор.","CATEGORY_MORE_APP":"Бу бўлимда яна {count} та маҳсулот бор — ҳаммаси пастдаги «Каталог» тугмасида.","BTN_MORE":"Яна {count} та кўрсатиш","BTN_BUY_WITH_DISCOUNT":"Кешбэк билан олиш","BTN_HELP_CHOOSE":"Менга мосини танланг","CURRENCY":"сўм","HOURS":"соат {start}–{end} оралиғида","HOURS_ANY":"иш вақтида","DISCOUNT_INFO":"Рўйхатдан ўтиш бепул. Ойлик харидингиз 30 баллдан ошса 5%, 50 баллдан — 10%, 100 баллдан — 15% кешбэк оласиз.","DISCOUNT_STEPS":"1) «Рўйхатдан ўтиш» тугмасини босиб, маълумотларингизни киритинг.\n2) Кейин «Рўйхатдан ўтдим» тугмасини босинг.","REF_LINK_MISSING":"Рўйхатдан ўтиш ҳаволаси ҳали қўшилмаган. «Консультант» тугмасини босиб ёзинг — ёрдам берамиз.","BTN_REGISTER":"Рўйхатдан ўтиш","BTN_REGISTERED":"Рўйхатдан ўтдим","REGISTERED":"Табриклайман! Энди Buy Siberian иловасини юклаб, шу логин билан киринг. Иловани App Store ёки Google Play'дан «Buy Siberian» деб топасиз.\nБиринчи буюртмада ёрдам берамиз.","ASK_PHONE":"Консультант сиз билан боғланиши учун телефон рақамингизни юборинг (пастдаги тугма).","ASK_PHONE_AGAIN":"Пастдаги «Рақамимни юбориш» тугмасини босинг ёки рақамни +998... шаклида ёзинг.","THANKS_MENU":"Раҳмат! Бош меню пастда.","ASK_REMINDERS":"Ойида бир марта харид ҳақида эслатиб турайми?","REMINDERS_ON":"Яхши, ойида бир марта эслатаман.","REMINDERS_OFF":"Хўп, эслатма юборилмайди.","DELIVERY":"<b>Етказиб бериш</b>\nТошкент: 300 000 сўмдан бепул, камроқ бўлса 20 000 сўм.\nВилоятлар: 700 000 сўмдан бепул, камроқ бўлса 30 000 сўм.","BUSINESS":"Бизнес-партнёр ўз харидидан ва мижозлари харидидан кешбэк олади, жамоа ўсса — гуруҳ бонуси ҳам.\nДаромад сотув ҳажмига боғлиқ ва кафолатланмайди.","BTN_BIZ_TALK":"Батафсил суҳбат","BTN_BIZ_JOIN":"Партнёр бўламан","BIZ_TALK_ASK":"Исмингиз ва қулай вақтни ёзинг — маркетинг режани батафсил тушунтираман.","BIZ_TALK_DONE":"Раҳмат! Тез орада боғланаман.","BIZ_JOIN":"Бизнес-партнёр бўлиб рўйхатдан ўтиш учун тугмани босинг. Рўйхатдан ўтгач, бошланғич қўлланмани юбораман.","BIZ_JOIN_NO_LINK":"Ҳавола тез орада қўшилади — консультант ўзи боғланади.","BTN_BIZ_REGISTER":"Партнёр бўлиб рўйхатдан ўтиш","CONSULTANT_ASK":"Саволингизни ёзинг, {hours} жавоб берамиз.","ASK_ABOUT_PRODUCT":"«{product}» ҳақида саволингизни ёзинг, {hours} жавоб берамиз.","QUESTION_SENT":"Саволингиз консультантга юборилди. Жавоб шу ерга келади.","TEXT_PLEASE":"Илтимос, матн билан ёзинг.","ORDER_ASK_ITEMS":"Қайси маҳсулотлар ва нечтадан керак? Ёзиб юборинг.","ORDER_ASK_PHONE":"Телефон рақамингизни юборинг (пастдаги тугма).","ORDER_ASK_ADDRESS":"Етказиб бериш манзилини ёзинг: шаҳар ёки туман, кўча, уй.","ORDER_ASK_PAYMENT":"Қандай тўлайсиз?","PAYMENTS":{"click":"Click","payme":"Payme","cash":"Нақд"},"REGIONS":{"tashkent":"Тошкент","region":"вилоят"},"APP_ORDER_SUMMARY":"<b>Буюртмангиз:</b>\n{lines}\n\nМаҳсулотлар: {total} сўм, {points} балл\nЕтказиш ({region}): {delivery}\n<b>Жами: {grand} сўм</b>","APP_ORDER_LINE":"{name} × {qty} — {sum} сўм","APP_DELIVERY_FREE":"бепул","APP_ORDER_EMPTY":"Сават бўш экан. Каталогдан маҳсулот танланг.","ORDER_DONE":"Буюртмангиз қабул қилинди. Менежер тез орада боғланиб, нарх ва етказишни тасдиқлайди.","REMINDER":"Ассалому алайкум! Бу ойги харидингизни қилдингизми? Кетма-кет харидлар совға беради. Ёрдам керак бўлса, пастдаги тугмани босинг.","SOURCE_DIRECT":"тўғридан-тўғри","USER_LINE":"<a href=\"tg://user?id={user_id}\">{name}</a> {username}\nТел: {phone} · Манба: {source}","GROUP_REGISTERED":"<b>Янги мижоз рўйхатдан ўтди</b>\n{user}","GROUP_BIZ_TALK":"<b>Бизнес бўйича суҳбат сўради</b>\n{user}\nХабари: {text}","GROUP_BIZ_JOIN":"<b>Партнёр бўлиш ҳаволасини олди</b>\n{user}","GROUP_QUESTION":"<b>Савол</b>\n{user}","GROUP_ABOUT_PRODUCT":"Маҳсулот: {product}","GROUP_ORDER":"<b>Янги буюртма</b>\n{user}\nМаҳсулотлар:\n{items}\nМанзил: {address}\nТўлов: {payment}","APP_GROUP_TOTAL":"Жами: {grand} сўм ({points} балл), етказиш ({region}): {delivery}","GROUP_REPLY_HINT":"Жавоб бериш учун шу хабарга Reply қилиб ёзинг.","GROUP_LATE":"<i>Группа уланмаган пайтда келган ({when}):</i>","GROUP_QUESTION_TEXT":"Саволи: {text}","SETGROUP_FLUSHED":"Группа уланмаган пайтда келган {count} та ариза шу ерга юборилди.","STATS_PENDING":"<b>Группага етказилмаган: {count} та</b> — группа уланганда юборилади.","GROUP_REPLY_SENT":"Юборилди.","GROUP_USER_BLOCKED":"Юборилмади: мижоз ботни блоклаган.","CHAT_ID":"Бу чатнинг ID рақами: <code>{chat_id}</code>\nМенежерлар группаси бўлса, уни .env даги MANAGERS_CHAT_ID га ёзинг.","SETGROUP_DONE":"Шу группа менежерлар группаси бўлди. Энди буюртма ва саволлар шу ерга келади.\nГруппа ID: <code>{chat_id}</code>","SETGROUP_WRONG":"Код нотўғри.","GROUP_HELLO":"Салом! Буюртма ва саволлар шу группага келиши учун бу ерга /setgroup КОД деб ёзинг.\nЁки менга шахсий чатда /setgroup КОД деб ёзиб, шу группани танланг — бу доим ишлайди.","GROUP_ADMIN_OK":"Раҳмат, энди мен админман. Бу группани менежерлар группаси қилиш учун /setgroup КОД деб ёзинг.","SETGROUP_PRIVATE":"Группани улаш учун шу ерга /setgroup КОД деб ёзинг (КОД — созлашдаги SETUP_CODE).","SETGROUP_PICK":"Код тўғри. Энди пастдаги «👥 Группани танлаш» тугмасини босиб, буюртма ва саволлар келадиган группани танланг. Рўйхатда фақат бот қўшилган группалар чиқади.","SETGROUP_BTN_PICK":"👥 Группани танлаш","SETGROUP_LINKED":"Тайёр: «{title}» менежерлар группаси бўлди. Энди буюртма ва саволлар ўша ерга келади.\nГруппа ID: <code>{chat_id}</code>","SETGROUP_CANT_POST":"«{title}» группасига ёза олмадим. Ботни шу группага қўшинг ва яна /setgroup КОД деб ёзинг.","SETGROUP_AGAIN":"Группани улаш учун аввал /setgroup КОД деб ёзинг.","SETGROUP_LIMIT":"Код кўп марта нотўғри ёзилди. Бир соатдан кейин қайта уриниб кўринг.","STATS_TOTAL":"<b>Ботга кирганлар: {users} киши</b>\nБугун: {today} · Охирги 7 кунда: {week}\n«Рўйхатдан ўтдим» деганлар: {registered} · Буюртма: {orders} · Бизнес: {business} · Савол: {questions}","STATS_SINCE":"<i>Ҳисоб {since} дан бери юритиляпти.</i>","STATS_TITLE":"Манба бўйича (қаердан келгани)","STATS_PRIVATE_HINT":"Статистика менежерлар группасида: /stats деб ёзинг.\nШу ерда кўриш учун: /stats КОД (КОД — группани улашда ёзилган рақам).","STATS_LINE":"{source} — {users} киши: {registered} рўйхат, {orders} буюртма, {business} бизнес, {questions} савол","STATS_EMPTY":"Ҳали ҳеч ким келмаган.","REMINDERS_SENT":"Эслатма юборилди: {sent} та ({total} тадан).","PRODUCTS_RELOADED":"Маҳсулотлар янгиланди: {count} та.","PRODUCTS_ERROR":"products.json да хато бор, эски рўйхат қолди: {error}"},"RU":{"BTN_PRODUCTS":"Продукция","BTN_CATALOG":"Каталог","BTN_DISCOUNT":"Покупка с кэшбэком","BTN_ORDER":"Оформить заказ","BTN_DELIVERY":"Доставка","BTN_BUSINESS":"Бизнес-возможность","BTN_CONSULTANT":"Консультант","BTN_LANG":"🌐 Язык · Til","BTN_SEND_PHONE":"Отправить мой номер","BTN_SKIP":"Пропустить","BTN_YES":"Да","BTN_NO":"Нет","CMD_START":"Главное меню","CMD_LANG":"Сменить язык","LANG_SAVED":"Готово, теперь общаемся на русском.","CATEGORIES":{"health":"Здоровье","beauty":"Красота","parfum":"Парфюмерия","sport":"Спорт","other":"Другое"},"WELCOME":"Здравствуйте! Я {name} — независимый консультант Siberian Wellness.\nПомогу выбрать продукцию и покажу, как покупать с кэшбэком. С чего начнём?","WELCOME_ANON":"Здравствуйте! Я независимый консультант по продукции Siberian Wellness.\nПомогу выбрать продукцию и покажу, как покупать с кэшбэком. С чего начнём?","CHOOSE_CATEGORY":"Какой раздел вас интересует?","HEALTH_NOTE":"Эта продукция не является лекарством. Если у вас есть заболевание, посоветуйтесь с врачом.","CATEGORY_EMPTY":"Товары в этот раздел скоро добавим. Если есть вопрос, нажмите «Консультант».","PRODUCT_CARD":"<b>{name}</b>\n{description}\n\nЦена: {price}\nБаллы: {points}","CATEGORY_MORE":"В этом разделе есть ещё товары: {count}.","CATEGORY_MORE_APP":"В этом разделе есть ещё товары: {count}. Все они — в кнопке «Каталог» внизу.","BTN_MORE":"Показать ещё {count}","BTN_BUY_WITH_DISCOUNT":"Купить с кэшбэком","BTN_HELP_CHOOSE":"Подберите мне","CURRENCY":"сум","HOURS":"с {start} до {end}","HOURS_ANY":"в рабочее время","DISCOUNT_INFO":"Регистрация бесплатная. Если покупки за месяц превысят 30 баллов, вы получаете кэшбэк 5%, от 50 баллов — 10%, от 100 баллов — 15%.","DISCOUNT_STEPS":"1) Нажмите «Зарегистрироваться» и заполните данные.\n2) Затем нажмите «Я зарегистрировался».","REF_LINK_MISSING":"Ссылку для регистрации ещё не добавили. Нажмите «Консультант» и напишите — поможем.","BTN_REGISTER":"Зарегистрироваться","BTN_REGISTERED":"Я зарегистрировался","REGISTERED":"Поздравляю! Теперь скачайте приложение Buy Siberian и войдите с этим логином. Оно есть в App Store и Google Play по запросу «Buy Siberian».\nС первым заказом поможем.","ASK_PHONE":"Отправьте номер телефона, чтобы консультант мог с вами связаться (кнопка внизу).","ASK_PHONE_AGAIN":"Нажмите кнопку «Отправить мой номер» внизу или напишите номер в формате +998...","THANKS_MENU":"Спасибо! Главное меню — внизу.","ASK_REMINDERS":"Напоминать раз в месяц о покупке?","REMINDERS_ON":"Хорошо, буду напоминать раз в месяц.","REMINDERS_OFF":"Хорошо, напоминаний не будет.","DELIVERY":"<b>Доставка</b>\nТашкент: бесплатно от 300 000 сум, при меньшей сумме — 20 000 сум.\nРегионы: бесплатно от 700 000 сум, при меньшей сумме — 30 000 сум.","BUSINESS":"Бизнес-партнёр получает кэшбэк со своих покупок и с покупок своих клиентов, а когда команда растёт — ещё и групповой бонус.\nДоход зависит от объёма продаж и не гарантируется.","BTN_BIZ_TALK":"Подробная беседа","BTN_BIZ_JOIN":"Стать партнёром","BIZ_TALK_ASK":"Напишите ваше имя и удобное время — подробно расскажу о маркетинг-плане.","BIZ_TALK_DONE":"Спасибо! Скоро свяжусь с вами.","BIZ_JOIN":"Чтобы зарегистрироваться бизнес-партнёром, нажмите кнопку. После регистрации пришлю стартовое руководство.","BIZ_JOIN_NO_LINK":"Ссылку скоро добавим — консультант свяжется с вами сам.","BTN_BIZ_REGISTER":"Зарегистрироваться партнёром","CONSULTANT_ASK":"Напишите ваш вопрос, ответим {hours}.","ASK_ABOUT_PRODUCT":"Напишите ваш вопрос о «{product}», ответим {hours}.","QUESTION_SENT":"Ваш вопрос отправлен консультанту. Ответ придёт сюда.","TEXT_PLEASE":"Пожалуйста, напишите текстом.","ORDER_ASK_ITEMS":"Какие товары и сколько нужно? Напишите.","ORDER_ASK_PHONE":"Отправьте номер телефона (кнопка внизу).","ORDER_ASK_ADDRESS":"Напишите адрес доставки: город или район, улица, дом.","ORDER_ASK_PAYMENT":"Как будете оплачивать?","PAYMENTS":{"click":"Click","payme":"Payme","cash":"Наличными"},"REGIONS":{"tashkent":"Ташкент","region":"регион"},"APP_ORDER_SUMMARY":"<b>Ваш заказ:</b>\n{lines}\n\nТовары: {total} сум, баллы: {points}\nДоставка ({region}): {delivery}\n<b>Итого: {grand} сум</b>","APP_ORDER_LINE":"{name} × {qty} — {sum} сум","APP_DELIVERY_FREE":"бесплатно","APP_ORDER_EMPTY":"Корзина пуста. Выберите товары в каталоге.","ORDER_DONE":"Ваш заказ принят. Менеджер скоро свяжется с вами, чтобы подтвердить цену и доставку.","REMINDER":"Здравствуйте! Вы уже сделали покупку в этом месяце? Покупки месяц за месяцем приносят подарки. Если нужна помощь, нажмите кнопку ниже."}};
-const VERSION = "202612061850";
+const VERSION = "202612061909";
 
 const EXTRA_OZ = {
   REMINDERS_SENT_MORE: "Ҳаммасига бирданига юбориб бўлмайди: давом эттириш учун яна /eslatma деб ёзинг.",
@@ -55,6 +55,10 @@ const EXTRA_OZ = {
   MENU_UNLOCKED: "🔓 Пастдаги менюда янги тугмалар очилди: {buttons}.",
   // биринчи экран: харид ёки бизнес
   FORK_ASK: "<b>Сизни нима қизиқтиради?</b>",
+  FORK_HELLO: "Ассалому алайкум! Мен {name} — Siberian Wellness'нинг мустақил консультантиман 🌿",
+  FORK_HELLO_ANON: "Ассалому алайкум! Мен Siberian Wellness маҳсулотлари бўйича мустақил консультантман 🌿",
+  BUY_START: "🛍 Яхши! Пастдаги «{catalog}» тугмасида барча маҳсулотлар ва нархлар. Савол бўлса, шу ерга ёзинг.",
+  BTN_BACK: "⬅️ Орқага",
   BTN_PATH_BUY: "🛍 Маҳсулот харид қилиш",
   BTN_PATH_BIZ: "💼 Бизнес ва ҳамкорлик",
   BIZ_Q_INTRO: "💼 <b>Siberian Wellness билан ҳамкорлик</b>\n{about}\n\nСизга мос йўлни топиш учун 3 та қисқа савол.",
@@ -169,7 +173,7 @@ const EXTRA_OZ = {
   HOOK_PROMO: "🔥 <b>Ҳозир акция:</b> {promo}",
   HOOK_WHO: "<b>{need}</b> — кимга танлаймиз?",
   NUDGE: "Ассалому алайкум! Яқинда ботимизга кирган эдингиз. Сизга мос маҳсулотни топишга ёрдам берайми?\n\n🎯 <b>Нима кераклигини танланг:</b>",
-  GROUP_TEST_RESET: "🔄 Энди ботни янги мижоз каби кўрасиз: аввал тил, кейин фақат «Каталог» ва «Консультант». Савол берсангиз ёки буюртма қилсангиз, тугмалар очилади. Яна бошидан кўриш: /yangi",
+  GROUP_TEST_RESET: "🔄 Энди ботни янги мижоз каби кўрасиз: аввал тил, кейин «Харид ёки бизнес?» танлови, кейин танланган йўлнинг қадамлари. Яна бошидан кўриш: /yangi",
   STATS_NUDGE: "👋 «Ёрдам берайми?» хабари (кириб, ҳеч нарса қилмаганларга): {sent} та юборилди, {back} киши кейин савол берди ёки буюртма қилди.",
   REFILL_1: "Ассалому алайкум! {when} шуларни олган эдингиз:\n{items}\n\nТез орада тугаб қолиши мумкин. Яна керак бўлса, уйингизгача етказиб берамиз. Буюртма учун пастдаги тугмани босинг.",
   REFILL_2: "Ассалому алайкум! {when} шуларни олган эдингиз:\n{items}\n\nҲозир тугагандир. Яна керак бўлса, битта тугма билан буюртма беринг, уйингизгача етказиб берамиз.",
@@ -259,6 +263,10 @@ const EXTRA_RU = {
   MENU_START_HINT: "👇 «{catalog}» — вся продукция и цены. Есть вопрос? Напишите сюда.",
   MENU_UNLOCKED: "🔓 В меню внизу появились новые кнопки: {buttons}.",
   FORK_ASK: "<b>Что вас интересует?</b>",
+  FORK_HELLO: "Здравствуйте! Я {name}, независимый консультант Siberian Wellness 🌿",
+  FORK_HELLO_ANON: "Здравствуйте! Я независимый консультант по продукции Siberian Wellness 🌿",
+  BUY_START: "🛍 Отлично! В кнопке «{catalog}» внизу — вся продукция и цены. Есть вопрос — пишите сюда.",
+  BTN_BACK: "⬅️ Назад",
   BTN_PATH_BUY: "🛍 Купить продукцию",
   BTN_PATH_BIZ: "💼 Бизнес и партнёрство",
   BIZ_Q_INTRO: "💼 <b>Партнёрство с Siberian Wellness</b>\n{about}\n\nЧтобы подобрать подходящий формат, 3 коротких вопроса.",
@@ -314,7 +322,7 @@ const EXTRA_RU = {
   BDAY_GIFT: "🎁 Ваш подарок: {gift}. Чтобы получить, напишите консультанту.",
   BTN_NEWS_OFF: "🔕 Не присылать такие сообщения",
   NEWS_OFF_DONE: "Хорошо, такие сообщения больше не придут.",
-  HOOK_ASK: "🎯 <b>Что вас интересует?</b>\nВыберите — покажу подходящие товары с фото и ценами.",
+  HOOK_ASK: "🎯 <b>Что вам нужно?</b>\nВыберите — покажу подходящие товары с фото и ценами.",
   HOOK_PROMO: "🔥 <b>Сейчас акция:</b> {promo}",
   HOOK_WHO: "<b>{need}</b> — для кого подбираем?",
   NUDGE: "Здравствуйте! Недавно вы заходили в наш бот. Помочь подобрать подходящий товар?\n\n🎯 <b>Выберите, что нужно:</b>",
@@ -1219,29 +1227,38 @@ const NUDGE_BATCH = 10;
 const NUDGE_AFTER_HOURS = 20;   // кириб, ҳеч нарса қилмаса — шунча соатдан кейин
 const NUDGE_WITHIN_HOURS = 72;  // эскироқ мижозларга юборилмайди
 
-function hookMessage(b, intro, promo, promoOn) {  // «Сизга нима керак?» + эҳтиёжлар тугмалари (акция бўлса — тепасида)
+function hookMessage(b, intro, promo, promoOn, back = false) {  // «Сизга нима керак?» + эҳтиёжлар (акция бўлса — тепасида)
   const rows = HOOK_ROWS.map((row) => row.map((need) => ({ text: b.T(QUIZ_NEEDS[need].key), callback_data: `hk:${need}` })));
   let text = b.T(intro);
   const head = String(promo || "").split("\n").map((line) => line.trim()).find(Boolean);
   if (head) text = `${b.T("HOOK_PROMO", { promo: esc(clip(head, 160)) })}\n\n${text}`;
   if (promoOn) rows.push([{ text: b.T("BTN_PROMO"), callback_data: "promo" }]);
+  if (back) rows.push([{ text: b.T("BTN_BACK"), callback_data: "path:back" }]);
   return { text, markup: { inline_keyboard: rows } };
 }
 
-async function maybeHook(b, chatId, force = false) {  // фақат ҳали ҳеч нарса қилмаган мижозга
-  if (!force && (b.level || 1) > 1) return;
-  if (b.path === "biz") {
-    await bizStart(b, chatId);
-    return;
-  }
-  if (b.path !== "buy") {  // биринчи экран: харид ёки бизнес
-    await b.send(chatId, b.T("FORK_ASK"), { reply_markup: { inline_keyboard: [
-      [{ text: b.T("BTN_PATH_BUY"), callback_data: "path:buy" }], [{ text: b.T("BTN_PATH_BIZ"), callback_data: "path:biz" }]] } });
-    return;
-  }
+// Янги одам учун: тил → «Сизни нима қизиқтиради?» (менюсиз) → танланган йўлнинг биринчи қадами
+function forkHello(b) {
+  return b.cfg.consultantName ? b.T("FORK_HELLO", { name: esc(b.cfg.consultantName) }) : b.T("FORK_HELLO_ANON");
+}
+
+async function sendFork(b, chatId, query = null) {
+  await editOrSend(b, chatId, query, `${forkHello(b)}\n\n${b.T("FORK_ASK")}`, { inline_keyboard: [
+    [{ text: b.T("BTN_PATH_BUY"), callback_data: "path:buy" }], [{ text: b.T("BTN_PATH_BIZ"), callback_data: "path:biz" }]] });
+}
+
+async function buyStart(b, chatId, query = null) {  // харид: пастда меню (Каталог, Консультант) ва «Сизга нима керак?»
+  if (query) await editOrSend(b, chatId, query, `${forkHello(b)}\n\n✅ ${b.T("BTN_PATH_BUY")}`, { inline_keyboard: [] });
+  await b.send(chatId, b.T("BUY_START", { catalog: b.T("BTN_CATALOG") }), { reply_markup: b.mainMenu() });
   const promo = b.promoOn ? await b.meta("promo_text") : "";
-  const hook = hookMessage(b, "HOOK_ASK", promo, b.promoOn);
+  const hook = hookMessage(b, "HOOK_ASK", promo, b.promoOn, true);
   await b.send(chatId, hook.text, { reply_markup: hook.markup });
+}
+
+async function startPath(b, chatId, query = null) {  // ҳали ҳеч нарса қилмаган одамнинг биринчи қадами
+  if (b.path === "biz") await bizStart(b, chatId, query);
+  else if (b.path === "buy") await buyStart(b, chatId, query);
+  else await sendFork(b, chatId, query);
 }
 
 async function hookWho(b, query, need) {
@@ -1290,7 +1307,7 @@ async function bizStart(b, chatId, query = null) {  // бизнес йўли: қ
   const text = `${b.T("BIZ_Q_INTRO", { about: b.T("BUSINESS") })}\n\n${b.T("BIZ_Q1")}`;
   await editOrSend(b, chatId, query, text, { inline_keyboard: [
     [{ text: b.T("BIZ_EXP_YES"), callback_data: "bz1:y" }, { text: b.T("BIZ_EXP_NO"), callback_data: "bz1:n" }],
-    ...(await bizMaterialRows(b))] });
+    ...(await bizMaterialRows(b)), [{ text: b.T("BTN_BACK"), callback_data: "path:back" }]] });
 }
 
 async function bizStep(b, query, data) {  // bz1:<тажриба> → bz2:<…>:<вақт> → bz3:<…>:<…>:<мақсад>
@@ -3085,11 +3102,11 @@ async function onMessage(b, message) {
   if (isPrivate && cmd === "yangi" && await isTeamMember(b, user.id)) {  // жамоа учун: ботни янги мижоз кўзи билан
     await b.clearState(chat.id);
     await b.touchUser(user);
-    await b.run("UPDATE users SET level = 1, nudged = NULL WHERE user_id = ?", user.id);
+    await b.run("UPDATE users SET level = 1, nudged = NULL, path = NULL WHERE user_id = ?", user.id);
     b.level = 1;
-    await b.send(chat.id, b.UZ("GROUP_TEST_RESET"));
+    b.path = null;
+    await b.send(chat.id, b.UZ("GROUP_TEST_RESET"), { reply_markup: { remove_keyboard: true } });
     await b.send(chat.id, LANG_PICK, { reply_markup: langKeyboard() });
-    await b.send(chat.id, b.welcomeText(), { reply_markup: b.mainMenu() });
     return;
   }
   if (isPrivate && cmd === "start") {
@@ -3098,18 +3115,26 @@ async function onMessage(b, message) {
     const invited = /^r(\d{1,15})$/.exec(command.args || "");  // дўст таклифи ҳаволаси: ?start=r<ID>
     const source = invited ? "ref" : command.args && SOURCE_RE.test(command.args) ? command.args : null;
     await b.touchUser(user, source);
-    const startPath = /^biz/i.test(command.args || "") ? "biz" : /^(buy|shop)/i.test(command.args || "") ? "buy" : null;
-    if (startPath) await setPath(b, user.id, startPath);
+    const linkPath = /^biz/i.test(command.args || "") ? "biz" : /^(buy|shop)/i.test(command.args || "") ? "buy" : null;
+    if (linkPath) await setPath(b, user.id, linkPath);
     if (firstTime && invited && Number(invited[1]) !== user.id) {
       await b.run(`UPDATE users SET ref_by = ? WHERE user_id = ? AND ref_by IS NULL
         AND EXISTS (SELECT 1 FROM users r WHERE r.user_id = ?)`, Number(invited[1]), user.id, Number(invited[1]));
     }
-    if (firstTime) {  // аввал тил танлаш, остида Telegram тилидаги салом
+    if (firstTime) {  // биринчи марта — фақат тил танлаш (қолгани тилдан кейин)
       await b.setLang(user.id, b.lang);
       await b.send(chat.id, LANG_PICK, { reply_markup: langKeyboard() });
+      return;
+    }
+    if (linkPath === "biz") {  // эски мижоз ҳам бизнес ҳаволасини босса — бизнес йўли
+      await bizStart(b, chat.id);
+      return;
+    }
+    if ((b.level || 1) <= 1) {  // ҳали ҳеч нарса қилмаган — танлов ёки ўз йўлининг биринчи қадами
+      await startPath(b, chat.id);
+      return;
     }
     await b.send(chat.id, b.welcomeText(), { reply_markup: b.mainMenu() });
-    if (!firstTime) await maybeHook(b, chat.id, startPath === "biz");  // биринчи марта — тил танлангандан кейин
     return;
   }
   if (isPrivate && (cmd === "lang" || variants("BTN_LANG").has(message.text))) {
@@ -3519,8 +3544,11 @@ async function onCallback(b, query) {
     await b.setLang(user.id, lang);
     b.lang = lang;  // шу жавобнинг ўзи ҳам янги тилда
     await b.dropButtons(query);
+    if ((b.level || 1) <= 1) {  // янги одам: тилдан кейин — «Сизни нима қизиқтиради?» (менюсиз)
+      await startPath(b, user.id);
+      return;
+    }
     await b.send(user.id, `${b.T("LANG_SAVED")}\n\n${b.welcomeText()}`, { reply_markup: b.mainMenu() });
-    await maybeHook(b, user.id);
     return;
   }
   if (data.startsWith("hk:")) {  // «Сизга нима керак?» → «кимга?» → натижа (тестнинг 3-қадами, бюджет — фарқи йўқ)
@@ -3710,17 +3738,11 @@ async function onCallback(b, query) {
     await showPromo(b, user.id);
     return;
   }
-  if (data === "path:buy" || data === "path:biz") {  // биринчи экран: харид ёки бизнес
+  if (data === "path:buy" || data === "path:biz" || data === "path:back") {  // биринчи экран: харид ёки бизнес
     await answer();
     await b.touchUser(user);
-    await setPath(b, user.id, data.slice(5));
-    if (b.path === "biz") {
-      await bizStart(b, user.id, query);
-    } else {
-      const promo = b.promoOn ? await b.meta("promo_text") : "";
-      const hook = hookMessage(b, "HOOK_ASK", promo, b.promoOn);
-      await editOrSend(b, user.id, query, hook.text, hook.markup);
-    }
+    await setPath(b, user.id, data === "path:back" ? null : data.slice(5));
+    await startPath(b, user.id, query);
     return;
   }
   if (/^bz[123]:/.test(data)) {
