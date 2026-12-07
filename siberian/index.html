@@ -443,9 +443,9 @@ function haptic(kind) { try { tg && tg.HapticFeedback && tg.HapticFeedback.impac
 function save() { try { localStorage.setItem("sw_cart_v1", JSON.stringify(cart)); } catch (e) {} }
 function toast(msg) { const el = $("#toast"); el.textContent = msg; el.classList.add("on"); clearTimeout(toast.timer); toast.timer = setTimeout(() => el.classList.remove("on"), 2600); }
 function openRef() { haptic("light"); if (inTg) tg.openLink(REF); else window.open(REF, "_blank", "noopener"); }
-const img = (src, big) => {
+const img = (src, big) => {  // ҳамма жойда 600×600 (тиниқроқ); топилмаса — 300×300
   if (!src) return "";
-  const large = big ? src.replace("_fit_300_300.", "_fit_600_600.") : src;
+  const large = src.replace("_fit_300_300.", "_fit_600_600.");
   const back = large !== src ? ` data-fallback="${esc(src)}"` : "";
   return `<img src="${esc(large)}"${back} alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
 };
