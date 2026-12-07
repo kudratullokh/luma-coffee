@@ -12,6 +12,7 @@
   {
    "id": "500572",
    "name": "3D Bone Vegan Cube",
+   "name_oz": "3D Bone Vegan Cube",
    "price": 504000,
    "points": 63,
    "category": "health",
@@ -21,6 +22,7 @@
   {
    "id": "500570",
    "name": "3D Flex Cube",
+   "name_oz": "3D Flex Cube",
    "price": 780000,
    "points": 92,
    "category": "health",
@@ -30,6 +32,7 @@
   {
    "id": "500581",
    "name": "Фиточай из диких трав № 1 (Очищение и дренаж)",
+   "name_oz": "Ёввойи ўтлардан фиточой № 1 (Тозалаш ва дренаж)",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -39,6 +42,7 @@
   {
    "id": "500582",
    "name": "Фиточай из диких трав № 2 (Женская гармония)",
+   "name_oz": "Ёввойи ўтлардан фиточой № 2 (Аёллар саломатлиги)",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -48,6 +52,7 @@
   {
    "id": "500583",
    "name": "Фиточай из диких трав № 3 (Природный антистресс)",
+   "name_oz": "Ёввойи ўтлардан фиточой № 3 (Табиий антистресс)",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -57,6 +62,7 @@
   {
    "id": "500584",
    "name": "Фиточай из диких трав № 4 (Легкое дыхание)",
+   "name_oz": "Ёввойи ўтлардан фиточой № 4 (Енгил нафас)",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -66,6 +72,7 @@
   {
    "id": "500585",
    "name": "Фиточай из диких трав № 5 (Комфортное пищеварение)",
+   "name_oz": "Ёввойи ўтлардан фиточой № 5 (Яхши ҳазм)",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -75,6 +82,7 @@
   {
    "id": "500586",
    "name": "Фиточай из диких трав № 6 (Защита печени)",
+   "name_oz": "Ёввойи ўтлардан фиточой № 6 (Жигар ҳимояси)",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -84,6 +92,7 @@
   {
    "id": "500587",
    "name": "Фиточай из диких трав № 7 (Легкость движений)",
+   "name_oz": "Ёввойи ўтлардан фиточой № 7 (Енгил ҳаракат)",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -93,6 +102,7 @@
   {
    "id": "500588",
    "name": "Фиточай из диких трав № 8 (Сердечный комфорт)",
+   "name_oz": "Ёввойи ўтлардан фиточой № 8 (Юрак саломатлиги)",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -102,6 +112,7 @@
   {
    "id": "500589",
    "name": "Фиточай из диких трав № 9 (Углеводный контроль)",
+   "name_oz": "Ёввойи ўтлардан фиточой № 9 (Углевод назорати)",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -111,6 +122,7 @@
   {
    "id": "500327",
    "name": "Универсальный иммунобустер",
+   "name_oz": "Универсал иммунобустер",
    "price": 169000,
    "points": 21,
    "category": "health",
@@ -120,6 +132,7 @@
   {
    "id": "500172",
    "name": "Beauty Box / Красота и сияние",
+   "name_oz": "Beauty Box / Гўзаллик ва ёрқинлик",
    "price": 214000,
    "points": 25,
    "category": "health",
@@ -129,6 +142,7 @@
   {
    "id": "500952",
    "name": "GLUCO Box / Контроль уровня сахара",
+   "name_oz": "GLUCO Box / Қанд миқдори назорати",
    "price": 502000,
    "points": 63,
    "category": "health",
@@ -138,6 +152,7 @@
   {
    "id": "500175",
    "name": "IQ Box / Интеллект",
+   "name_oz": "IQ Box / Ақл-заковат",
    "price": 191000,
    "points": 23,
    "category": "health",
@@ -147,6 +162,7 @@
   {
    "id": "500526",
    "name": "Immuno Box / Иммуно бокс",
+   "name_oz": "Immuno Box / Иммунитет",
    "price": 294000,
    "points": 35.5,
    "category": "health",
@@ -156,6 +172,7 @@
   {
    "id": "500467",
    "name": "Lite Step Box / Легкая походка",
+   "name_oz": "Lite Step Box / Енгил қадам",
    "price": 346000,
    "points": 42,
    "category": "health",
@@ -165,6 +182,7 @@
   {
    "id": "500443",
    "name": "Pulse Box / Пульс бокс",
+   "name_oz": "Pulse Box / Юрак ва қон томирлар",
    "price": 295000,
    "points": 35,
    "category": "health",
@@ -174,6 +192,7 @@
   {
    "id": "500931",
    "name": "RELAX Box / Защита от стресса",
+   "name_oz": "RELAX Box / Стрессдан ҳимоя",
    "price": 330000,
    "points": 41.5,
    "category": "health",
@@ -183,6 +202,7 @@
   {
    "id": "500361",
    "name": "Vision Box / Острое зрение",
+   "name_oz": "Vision Box / Ўткир кўриш",
    "price": 417000,
    "points": 50,
    "category": "health",
@@ -192,6 +212,7 @@
   {
    "id": "501237",
    "name": "Глицин",
+   "name_oz": "Глицин",
    "price": 92000,
    "points": 11.5,
    "category": "health",
@@ -201,6 +222,7 @@
   {
    "id": "500653",
    "name": "Арония и лютеин",
+   "name_oz": "Арония ва лютеин",
    "price": 96000,
    "points": 11.5,
    "category": "health",
@@ -210,6 +232,7 @@
   {
    "id": "501141",
    "name": "Биодоступный куркумин",
+   "name_oz": "Осон ўзлаштириладиган куркумин",
    "price": 130000,
    "points": 15.6,
    "category": "health",
@@ -219,6 +242,7 @@
   {
    "id": "500657",
    "name": "Валериана и мелисса",
+   "name_oz": "Валериана ва мелисса",
    "price": 113000,
    "points": 13.5,
    "category": "health",
@@ -228,6 +252,7 @@
   {
    "id": "500654",
    "name": "Гинкго билоба и байкальский шлемник",
+   "name_oz": "Гинкго билоба ва Байкал шлемниги",
    "price": 85000,
    "points": 10.6,
    "category": "health",
@@ -237,6 +262,7 @@
   {
    "id": "500655",
    "name": "Йохимбе и сибирский женьшень",
+   "name_oz": "Йохимбе ва Сибирь женьшени",
    "price": 85000,
    "points": 10.2,
    "category": "health",
@@ -246,6 +272,7 @@
   {
    "id": "501306",
    "name": "Перуанская мака",
+   "name_oz": "Перу макаси",
    "price": 226000,
    "points": 27,
    "category": "health",
@@ -255,6 +282,7 @@
   {
    "id": "500049",
    "name": "Бораго и амарант",
+   "name_oz": "Бораго ва амарант",
    "price": 209000,
    "points": 24,
    "category": "health",
@@ -264,6 +292,7 @@
   {
    "id": "5FP183",
    "name": "Ликопин и Омега-3",
+   "name_oz": "Ликопин ва Омега-3",
    "price": 148000,
    "points": 17.7,
    "category": "health",
@@ -273,6 +302,7 @@
   {
    "id": "500102",
    "name": "Лютеин и Зеаксантин. Суперконцентрат",
+   "name_oz": "Лютеин ва зеаксантин. Суперконцентрат",
    "price": 137000,
    "points": 16.5,
    "category": "health",
@@ -282,6 +312,7 @@
   {
    "id": "500060",
    "name": "Натуральный бета-каротин и облепиха",
+   "name_oz": "Табиий бета-каротин ва чаканда",
    "price": 113000,
    "points": 13.5,
    "category": "health",
@@ -291,6 +322,7 @@
   {
    "id": "500062",
    "name": "Сибирский лен и омега-3",
+   "name_oz": "Сибирь зиғири ва омега-3",
    "price": 113000,
    "points": 13.5,
    "category": "health",
@@ -300,6 +332,7 @@
   {
    "id": "500954",
    "name": "Органический германий",
+   "name_oz": "Органик германий",
    "price": 209000,
    "points": 26.5,
    "category": "health",
@@ -309,6 +342,7 @@
   {
    "id": "500914",
    "name": "Органический кальций",
+   "name_oz": "Органик кальций",
    "price": 120000,
    "points": 15,
    "category": "health",
@@ -318,6 +352,7 @@
   {
    "id": "500630",
    "name": "Органический селен",
+   "name_oz": "Органик селен",
    "price": 156000,
    "points": 18,
    "category": "health",
@@ -327,6 +362,7 @@
   {
    "id": "500663",
    "name": "Эльбифид",
+   "name_oz": "Эльбифид",
    "price": 191000,
    "points": 22,
    "category": "health",
@@ -336,6 +372,7 @@
   {
    "id": "500633",
    "name": "Суставной фитосорбент Joint Comfort",
+   "name_oz": "Бўғимлар учун фитосорбент Joint Comfort",
    "price": 78000,
    "points": 9.2,
    "category": "health",
@@ -345,6 +382,7 @@
   {
    "id": "500634",
    "name": "Кишечный фитосорбент Intestinal Defense",
+   "name_oz": "Ичак учун фитосорбент Intestinal Defense",
    "price": 78000,
    "points": 9.2,
    "category": "health",
@@ -354,6 +392,7 @@
   {
    "id": "500632",
    "name": "Очищающий фитосорбент Pure Life",
+   "name_oz": "Тозаловчи фитосорбент Pure Life",
    "price": 96000,
    "points": 11.2,
    "category": "health",
@@ -363,6 +402,7 @@
   {
    "id": "400237",
    "name": "Природный инулиновый концентрат (ПИК)",
+   "name_oz": "Табиий инулин концентрати (ПИК)",
    "price": 68000,
    "points": 7.9,
    "category": "health",
@@ -372,6 +412,7 @@
   {
    "id": "501236",
    "name": "Альфа-липоевая кислота",
+   "name_oz": "Альфа-липой кислотаси",
    "price": 85000,
    "points": 10.6,
    "category": "health",
@@ -381,6 +422,7 @@
   {
    "id": "500625",
    "name": "Бетаин и В-витамины",
+   "name_oz": "Бетаин ва B гуруҳи витаминлари",
    "price": 85000,
    "points": 10.6,
    "category": "health",
@@ -390,6 +432,7 @@
   {
    "id": "501234",
    "name": "Витамин К2",
+   "name_oz": "Витамин K2",
    "price": 200000,
    "points": 23.5,
    "category": "health",
@@ -399,6 +442,7 @@
   {
    "id": "501233",
    "name": "Витамин С и рутин",
+   "name_oz": "Витамин C ва рутин",
    "price": 96000,
    "points": 11.5,
    "category": "health",
@@ -408,6 +452,7 @@
   {
    "id": "501429",
    "name": "Натуральный витамин E",
+   "name_oz": "Табиий витамин E",
    "price": 156000,
    "points": 18,
    "category": "health",
@@ -417,6 +462,7 @@
   {
    "id": "500577",
    "name": "Северная клюква и В-витамины",
+   "name_oz": "Шимолий клюква ва B гуруҳи витаминлари",
    "price": 156000,
    "points": 18.4,
    "category": "health",
@@ -426,6 +472,7 @@
   {
    "id": "500967",
    "name": "Сывороточный протеин Fitness Catalyst (ванильное мороженое)",
+   "name_oz": "Зардоб протеини Fitness Catalyst (ванилли музқаймоқ)",
    "price": 540000,
    "points": 29,
    "category": "sport",
@@ -435,6 +482,7 @@
   {
    "id": "501092",
    "name": "L-аргинин",
+   "name_oz": "L-аргинин",
    "price": 217000,
    "points": 27,
    "category": "sport",
@@ -444,6 +492,7 @@
   {
    "id": "500276",
    "name": "Глюкозамин и хондроитин",
+   "name_oz": "Глюкозамин ва хондроитин",
    "price": 330000,
    "points": 41.5,
    "category": "sport",
@@ -453,6 +502,7 @@
   {
    "id": "500277",
    "name": "Комплекс аминокислот BCAA",
+   "name_oz": "BCAA аминокислоталар комплекси",
    "price": 269000,
    "points": 32,
    "category": "sport",
@@ -462,6 +512,7 @@
   {
    "id": "501031",
    "name": "Метилсульфонилметан",
+   "name_oz": "Метилсульфонилметан",
    "price": 143000,
    "points": 17.8,
    "category": "sport",
@@ -471,6 +522,7 @@
   {
    "id": "500484",
    "name": "Омега-3 Ультра",
+   "name_oz": "Омега-3 Ультра",
    "price": 435000,
    "points": 53,
    "category": "sport",
@@ -480,6 +532,7 @@
   {
    "id": "501181",
    "name": "Пептиды морского коллагена Fitness Catalyst (ваниль-черника)",
+   "name_oz": "Денгиз коллагени пептидлари Fitness Catalyst (ваниль ва черника)",
    "price": 635000,
    "points": 56,
    "category": "sport",
@@ -489,6 +542,7 @@
   {
    "id": "501152",
    "name": "Пептиды морского коллагена Fitness Catalyst (оригинал)",
+   "name_oz": "Денгиз коллагени пептидлари Fitness Catalyst (оригинал)",
    "price": 600000,
    "points": 53,
    "category": "sport",
@@ -498,6 +552,7 @@
   {
    "id": "500964",
    "name": "Сывороточный протеин Fitness Catalyst (черничный чизкейк)",
+   "name_oz": "Зардоб протеини Fitness Catalyst (черникали чизкейк)",
    "price": 540000,
    "points": 29,
    "category": "sport",
@@ -507,6 +562,7 @@
   {
    "id": "500968",
    "name": "Сывороточный протеин Fitness Catalyst (шоколадное печенье)",
+   "name_oz": "Зардоб протеини Fitness Catalyst (шоколадли печенье)",
    "price": 540000,
    "points": 29,
    "category": "sport",
@@ -516,6 +572,7 @@
   {
    "id": "501217",
    "name": "Таурин",
+   "name_oz": "Таурин",
    "price": 103000,
    "points": 13.4,
    "category": "sport",
@@ -525,6 +582,7 @@
   {
    "id": "500874",
    "name": "Хромлипаза",
+   "name_oz": "Хромлипаза",
    "price": 137000,
    "points": 17.6,
    "category": "sport",
@@ -534,6 +592,7 @@
   {
    "id": "501493",
    "name": "Чистый рыбный коллаген (клубника-лайм) Fitness Catalyst",
+   "name_oz": "Соф балиқ коллагени Fitness Catalyst (қулупнай ва лайм)",
    "price": 635000,
    "points": 56,
    "category": "sport",
@@ -543,6 +602,7 @@
   {
    "id": "501188",
    "name": "Detox Pro.Active",
+   "name_oz": "Detox Pro.Active",
    "price": 970000,
    "points": 124,
    "category": "health",
@@ -552,6 +612,7 @@
   {
    "id": "501185",
    "name": "Neurovision",
+   "name_oz": "Neurovision",
    "price": 970000,
    "points": 124,
    "category": "health",
@@ -561,6 +622,7 @@
   {
    "id": "501186",
    "name": "Stress Re.Live",
+   "name_oz": "Stress Re.Live",
    "price": 1008000,
    "points": 125,
    "category": "health",
@@ -570,6 +632,7 @@
   {
    "id": "501187",
    "name": "BeautySense",
+   "name_oz": "BeautySense",
    "price": 1008000,
    "points": 125,
    "category": "health",
@@ -579,6 +642,7 @@
   {
    "id": "501184",
    "name": "Natural Vitamins",
+   "name_oz": "Natural Vitamins",
    "price": 860000,
    "points": 107,
    "category": "health",
@@ -588,6 +652,7 @@
   {
    "id": "501251",
    "name": "Age Therapy Antioxidants",
+   "name_oz": "Age Therapy Antioxidants",
    "price": 346000,
    "points": 42,
    "category": "health",
@@ -597,6 +662,7 @@
   {
    "id": "501200",
    "name": "D-манноза & Северная клюква",
+   "name_oz": "D-манноза ва шимолий клюква",
    "price": 311000,
    "points": 38,
    "category": "health",
@@ -606,6 +672,7 @@
   {
    "id": "501325",
    "name": "Метилфолат",
+   "name_oz": "Метилфолат",
    "price": 311000,
    "points": 38,
    "category": "health",
@@ -615,6 +682,7 @@
   {
    "id": "501290",
    "name": "Хелат железа",
+   "name_oz": "Темир хелати",
    "price": 207000,
    "points": 26,
    "category": "health",
@@ -624,6 +692,7 @@
   {
    "id": "500644",
    "name": "Antistress-батончик (карамель и фундук)",
+   "name_oz": "Antistress батончиги (карамель ва ўрмон ёнғоғи)",
    "price": 27000,
    "points": 2.1,
    "category": "sport",
@@ -633,6 +702,7 @@
   {
    "id": "500713",
    "name": "Напиток Weight Control (малина-гранат)",
+   "name_oz": "Weight Control ичимлиги (малина ва анор)",
    "price": 172000,
    "points": 18,
    "category": "sport",
@@ -642,6 +712,7 @@
   {
    "id": "500543",
    "name": "Напиток Weight Control (яблоко-лимон)",
+   "name_oz": "Weight Control ичимлиги (олма ва лимон)",
    "price": 165000,
    "points": 16.5,
    "category": "sport",
@@ -651,6 +722,7 @@
   {
    "id": "501143",
    "name": "Dino Lactino, пектиновый сорбент",
+   "name_oz": "Dino Lactino, пектинли сорбент",
    "price": 172000,
    "points": 20.5,
    "category": "health",
@@ -660,6 +732,7 @@
   {
    "id": "501182",
    "name": "Dino Vision, жевательные таблетки с черникой",
+   "name_oz": "Dino Vision, черникали чайналадиган таблеткалар",
    "price": 160000,
    "points": 18.5,
    "category": "health",
@@ -669,6 +742,7 @@
   {
    "id": "501394",
    "name": "Immunotops, капсулы с витамином D3",
+   "name_oz": "Immunotops, D3 витаминли капсулалар",
    "price": 113000,
    "points": 14,
    "category": "health",
@@ -678,6 +752,7 @@
   {
    "id": "501072",
    "name": "Immunotops, фруктовые жевательные таблетки с витаминами A, C и D",
+   "name_oz": "Immunotops, A, C ва D витаминли мевали чайналадиган таблеткалар",
    "price": 160000,
    "points": 18.5,
    "category": "health",
@@ -687,6 +762,7 @@
   {
    "id": "501329",
    "name": "Immunotops, хрустящие шарики с инулином (вишня)",
+   "name_oz": "Immunotops, инулинли қарсилдоқ шарчалар (олча)",
    "price": 85000,
    "points": 7,
    "category": "health",
@@ -696,6 +772,7 @@
   {
    "id": "501367",
    "name": "OMEGAlodon (классик), комплекс омега-3 кислот",
+   "name_oz": "OMEGAlodon (классик), омега-3 кислоталари комплекси",
    "price": 155000,
    "points": 18.5,
    "category": "health",
@@ -705,6 +782,7 @@
   {
    "id": "500714",
    "name": "OMEGAlodon (мультифрукт), комплекс омега-3 кислот",
+   "name_oz": "OMEGAlodon (мультифрукт), омега-3 кислоталари комплекси",
    "price": 155000,
    "points": 18.5,
    "category": "health",
@@ -714,24 +792,29 @@
   {
    "id": "500213",
    "name": "Renaissance Triple Set",
+   "name_oz": "Renaissance Triple Set",
    "price": 478000,
    "points": 63,
    "category": "health",
    "series": "Истоки чистоты",
+   "series_oz": "Тозалик манбалари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/500213_2023_33050b61_fit_300_300.jpg"
   },
   {
    "id": "500048",
    "name": "Витаминно-минеральный комплекс",
+   "name_oz": "Витамин-минерал комплекси",
    "price": 242000,
    "points": 28,
    "category": "health",
    "series": "Ритмы здоровья",
+   "series_oz": "Саломатлик ритмлари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/500048_2023_8c5b3864_fit_300_300.jpg"
   },
   {
    "id": "500071",
    "name": "Хронобиологическая защита клеток мозга, Синхровитал II",
+   "name_oz": "Мия ҳужайраларининг хронобиологик ҳимояси, Синхровитал II",
    "price": 259000,
    "points": 32.5,
    "category": "health",
@@ -741,6 +824,7 @@
   {
    "id": "500130",
    "name": "Хронобиологическая защита печени, Синхровитал IV",
+   "name_oz": "Жигарнинг хронобиологик ҳимояси, Синхровитал IV",
    "price": 120000,
    "points": 15,
    "category": "health",
@@ -750,6 +834,7 @@
   {
    "id": "500072",
    "name": "Хронобиологическая защита сердца, Синхровитал III",
+   "name_oz": "Юракнинг хронобиологик ҳимояси, Синхровитал III",
    "price": 311000,
    "points": 39,
    "category": "health",
@@ -759,6 +844,7 @@
   {
    "id": "500065",
    "name": "Хронобиологическая защита суставов, Синхровитал VI",
+   "name_oz": "Бўғимларнинг хронобиологик ҳимояси, Синхровитал VI",
    "price": 172000,
    "points": 21.5,
    "category": "health",
@@ -768,6 +854,7 @@
   {
    "id": "500116",
    "name": "Антипаразитарная защита",
+   "name_oz": "Паразитлардан ҳимоя",
    "price": 276000,
    "points": 31,
    "category": "health",
@@ -777,6 +864,7 @@
   {
    "id": "400264",
    "name": "ЭПАМ 1000",
+   "name_oz": "ЭПАМ 1000",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -786,6 +874,7 @@
   {
    "id": "400265",
    "name": "ЭПАМ 11",
+   "name_oz": "ЭПАМ 11",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -795,6 +884,7 @@
   {
    "id": "400266",
    "name": "ЭПАМ 24",
+   "name_oz": "ЭПАМ 24",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -804,6 +894,7 @@
   {
    "id": "400267",
    "name": "ЭПАМ 31",
+   "name_oz": "ЭПАМ 31",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -813,6 +904,7 @@
   {
    "id": "400268",
    "name": "ЭПАМ 4",
+   "name_oz": "ЭПАМ 4",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -822,6 +914,7 @@
   {
    "id": "400270",
    "name": "ЭПАМ 44",
+   "name_oz": "ЭПАМ 44",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -831,6 +924,7 @@
   {
    "id": "400271",
    "name": "ЭПАМ 7",
+   "name_oz": "ЭПАМ 7",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -840,6 +934,7 @@
   {
    "id": "400273",
    "name": "ЭПАМ 900",
+   "name_oz": "ЭПАМ 900",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -849,6 +944,7 @@
   {
    "id": "400274",
    "name": "ЭПАМ 96",
+   "name_oz": "ЭПАМ 96",
    "price": 52000,
    "points": 5.5,
    "category": "health",
@@ -858,42 +954,51 @@
   {
    "id": "501441",
    "name": "Bones & Joints-батончик (кокос)",
+   "name_oz": "Bones & Joints батончиги (кокос)",
    "price": 34000,
    "points": 2.7,
    "category": "health",
    "series": "Батончиклар ва ичимликлар",
+   "series_ru": "Батончики и напитки",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501441_6dfd3100_fit_300_300.jpg"
   },
   {
    "id": "501452",
    "name": "Immuno-батончик (вишня-банан)",
+   "name_oz": "Immuno батончиги (олча ва банан)",
    "price": 34000,
    "points": 2.7,
    "category": "health",
    "series": "Батончиклар ва ичимликлар",
+   "series_ru": "Батончики и напитки",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501452_7a430cf2_fit_300_300.jpg"
   },
   {
    "id": "501501",
    "name": "Turbo Tea (Очищающий турбочай)",
+   "name_oz": "Turbo Tea (Тозаловчи турбочой)",
    "price": 56000,
    "points": 6.4,
    "category": "health",
    "series": "Батончиклар ва ичимликлар",
+   "series_ru": "Батончики и напитки",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501501_box_180176c0_fit_300_300.jpg"
   },
   {
    "id": "501434",
    "name": "Напиток Beauty-микс (лесные ягоды) с коллагеном и гиалуроновой кислотой",
+   "name_oz": "Beauty-микс ичимлиги, коллаген ва гиалурон кислотаси билан (ўрмон мевалари)",
    "price": 172000,
    "points": 18,
    "category": "health",
    "series": "Батончиклар ва ичимликлар",
+   "series_ru": "Батончики и напитки",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501434_58009bed_fit_300_300.jpg"
   },
   {
    "id": "501674",
    "name": "Dino Mino, напиток с лактатом магния",
+   "name_oz": "Dino Mino, магний лактатли ичимлик",
    "price": 137000,
    "points": 11.3,
    "category": "health",
@@ -903,6 +1008,7 @@
   {
    "id": "501604",
    "name": "Лецитин из подсолнечника Vitamama Family (сироп)",
+   "name_oz": "Кунгабоқар лецитини Vitamama Family (сироп)",
    "price": 172000,
    "points": 20.5,
    "category": "health",
@@ -912,6 +1018,7 @@
   {
    "id": "501830",
    "name": "Набор «Чебурашка: геройское комбо!»",
+   "name_oz": "«Чебурашка: қаҳрамонлар комбоси!» тўплами",
    "price": 350000,
    "points": 40,
    "category": "health",
@@ -921,6 +1028,7 @@
   {
    "id": "501776",
    "name": "Омега-3 (апельсин)",
+   "name_oz": "Омега-3 (апельсин)",
    "price": 155000,
    "points": 18.5,
    "category": "health",
@@ -930,6 +1038,7 @@
   {
    "id": "501741",
    "name": "Омега-3 ДГК",
+   "name_oz": "Омега-3 ДГК",
    "price": 304000,
    "points": 35,
    "category": "health",
@@ -939,6 +1048,7 @@
   {
    "id": "501680",
    "name": "Растительный детокс Vitamama Family",
+   "name_oz": "Ўсимлик детокси Vitamama Family",
    "price": 217000,
    "points": 25.5,
    "category": "health",
@@ -948,6 +1058,7 @@
   {
    "id": "501675",
    "name": "Сорбент из цитрусового пектина Vitamama Family",
+   "name_oz": "Цитрус пектинидан сорбент Vitamama Family",
    "price": 217000,
    "points": 25.5,
    "category": "health",
@@ -957,6 +1068,7 @@
   {
    "id": "501664",
    "name": "Фитосироп для легкого дыхания Vitamama Family",
+   "name_oz": "Енгил нафас учун фитосироп Vitamama Family",
    "price": 103000,
    "points": 11.8,
    "category": "health",
@@ -966,6 +1078,7 @@
   {
    "id": "501566",
    "name": "Хрустящие шарики Immunotops «Шоколадное печенье» с витамином С",
+   "name_oz": "Immunotops қарсилдоқ шарчалари «Шоколадли печенье», C витамини билан",
    "price": 85000,
    "points": 7,
    "category": "health",
@@ -975,6 +1088,7 @@
   {
    "id": "501654",
    "name": "L-карнитин",
+   "name_oz": "L-карнитин",
    "price": 346000,
    "points": 42,
    "category": "sport",
@@ -984,6 +1098,7 @@
   {
    "id": "501567",
    "name": "Быстрорастворимый комплекс веганских BCAA (апельсин-манго)",
+   "name_oz": "Тез эрийдиган веган BCAA комплекси (апельсин ва манго)",
    "price": 120000,
    "points": 9.2,
    "category": "sport",
@@ -993,6 +1108,7 @@
   {
    "id": "501642",
    "name": "Бьюти-комплекс «Трипептиды коллагена & Кофакторы»",
+   "name_oz": "«Коллаген трипептидлари ва кофакторлар» бьюти-комплекси",
    "price": 398000,
    "points": 47,
    "category": "sport",
@@ -1002,6 +1118,7 @@
   {
    "id": "501605",
    "name": "Омега-3 XXL",
+   "name_oz": "Омега-3 XXL",
    "price": 487000,
    "points": 60,
    "category": "sport",
@@ -1011,6 +1128,7 @@
   {
    "id": "501390",
    "name": "Протеиновый коктейль WHEY PLUS 80 «Клубника», 480 г",
+   "name_oz": "WHEY PLUS 80 протеин коктейли «Қулупнай», 480 г",
    "price": 678000,
    "points": 49,
    "category": "sport",
@@ -1020,6 +1138,7 @@
   {
    "id": "501742",
    "name": "L-теанин + ГАМК",
+   "name_oz": "L-теанин + ГАМК",
    "price": 137000,
    "points": 17.2,
    "category": "health",
@@ -1029,6 +1148,7 @@
   {
    "id": "501681",
    "name": "MAMA Box Беременность",
+   "name_oz": "MAMA Box Ҳомиладорлик",
    "price": 395000,
    "points": 50,
    "category": "health",
@@ -1038,6 +1158,7 @@
   {
    "id": "501682",
    "name": "MAMA Box Грудное вскармливание",
+   "name_oz": "MAMA Box Эмизиш даври",
    "price": 395000,
    "points": 50,
    "category": "health",
@@ -1047,6 +1168,7 @@
   {
    "id": "501637",
    "name": "MEN'S BOX / Мужская сила",
+   "name_oz": "MEN'S BOX / Эркаклар кучи",
    "price": 468000,
    "points": 59,
    "category": "health",
@@ -1056,204 +1178,249 @@
   {
    "id": "501641",
    "name": "N-ацетил-L-цистеин",
+   "name_oz": "N-ацетил-L-цистеин",
    "price": 172000,
    "points": 21,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501641_cee56b1d_fit_300_300.jpg"
   },
   {
    "id": "501418",
    "name": "S-ацетил-L-глутатион",
+   "name_oz": "S-ацетил-L-глутатион",
    "price": 520000,
    "points": 65,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501418_pet_0d08cca2_fit_300_300.jpg"
   },
   {
    "id": "501896",
    "name": "Антиоксидантный комплекс НовоМин",
+   "name_oz": "НовоМин антиоксидант комплекси",
    "price": 172000,
    "points": 23,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501896_9375df6f_fit_300_300.jpg"
   },
   {
    "id": "501671",
    "name": "Берберин & Кофакторы",
+   "name_oz": "Берберин ва кофакторлар",
    "price": 339000,
    "points": 42,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501671_a9585c8d_fit_300_300.jpg"
   },
   {
    "id": "501541",
    "name": "Витамины с кальцием",
+   "name_oz": "Кальцийли витаминлар",
    "price": 96000,
    "points": 11.5,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501541_1d8e54ce_fit_300_300.jpg"
   },
   {
    "id": "501539",
    "name": "Глюкозамин и хондроитин",
+   "name_oz": "Глюкозамин ва хондроитин",
    "price": 120000,
    "points": 15,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501539_e4f938d4_fit_300_300.jpg"
   },
   {
    "id": "501878",
    "name": "Лактоферрин Ультра",
+   "name_oz": "Лактоферрин Ультра",
    "price": 337000,
    "points": 46,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501878_f837d94e_fit_300_300.jpg"
   },
   {
    "id": "501540",
    "name": "Медвежьи ушки и брусника",
+   "name_oz": "Айиқ қулоғи ва брусника",
    "price": 162000,
    "points": 19.5,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501540_baf8c898_fit_300_300.jpg"
   },
   {
    "id": "501810",
    "name": "Набор «Чебурашка: секреты настоящих героев!»",
+   "name_oz": "«Чебурашка: ҳақиқий қаҳрамонлар сирлари!» тўплами",
    "price": 311000,
    "points": 24,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501810_box_f167e3fb_fit_300_300.jpg"
   },
   {
    "id": "501616",
    "name": "Новомин-L",
+   "name_oz": "Новомин-L",
    "price": 226000,
    "points": 30,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501616_b06a1975_fit_300_300.jpg"
   },
   {
    "id": "501538",
    "name": "Органический йод",
+   "name_oz": "Органик йод",
    "price": 120000,
    "points": 15,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501538_7a5c75e2_fit_300_300.jpg"
   },
   {
    "id": "501537",
    "name": "Органический магний",
+   "name_oz": "Органик магний",
    "price": 120000,
    "points": 15,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501537_c09ad9af_fit_300_300.jpg"
   },
   {
    "id": "501534",
    "name": "Органический цинк",
+   "name_oz": "Органик рух (цинк)",
    "price": 148000,
    "points": 17.7,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501534_23bdbfac_fit_300_300.jpg"
   },
   {
    "id": "501535",
    "name": "Органическое железо",
+   "name_oz": "Органик темир",
    "price": 120000,
    "points": 15,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501535_34f145c1_fit_300_300.jpg"
   },
   {
    "id": "501466",
    "name": "Пробиотик Nutrition Comfort для комфортного пищеварения (3+)",
+   "name_oz": "Nutrition Comfort пробиотиги, яхши ҳазм учун (3+)",
    "price": 209000,
    "points": 26.5,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501466_6e68d2df_fit_300_300.jpg"
   },
   {
    "id": "501615",
    "name": "Пробиотик Oral Health для баланса микрофлоры полости рта",
+   "name_oz": "Oral Health пробиотиги, оғиз бўшлиғи микрофлораси мувозанати учун",
    "price": 224000,
    "points": 27.5,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501615_33f426e1_fit_300_300.jpg"
   },
   {
    "id": "501462",
    "name": "Пробиотик Senior для поддержания иммунитета и защиты от вирусов",
+   "name_oz": "Senior пробиотиги, иммунитетни қўллаб-қувватлаш ва вируслардан ҳимоя учун",
    "price": 243000,
    "points": 30,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501462_78a16376_fit_300_300.jpg"
   },
   {
    "id": "501464",
    "name": "Пробиотик Women's Balance для баланса женской интимной микрофлоры",
+   "name_oz": "Women's Balance пробиотиги, аёллар интим микрофлораси мувозанати учун",
    "price": 191000,
    "points": 24.5,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501464_7d8f7830_fit_300_300.jpg"
   },
   {
    "id": "501802",
    "name": "Растительный мелатонин",
+   "name_oz": "Ўсимлик мелатонини",
    "price": 90000,
    "points": 11,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501802_5a74a360_fit_300_300.jpg"
   },
   {
    "id": "501571",
    "name": "Розмариновая кислота",
+   "name_oz": "Розмарин кислотаси",
    "price": 172000,
    "points": 21,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501571_808ce0e5_fit_300_300.jpg"
   },
   {
    "id": "501542",
    "name": "Система комплексного очищения организма на клеточном уровне Истоки чистоты",
+   "name_oz": "Организмни ҳужайра даражасида комплекс тозалаш тизими «Тозалик манбалари»",
    "price": 304000,
    "points": 35.5,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501542_c987a48a_fit_300_300.jpg"
   },
   {
    "id": "501907",
    "name": "Функциональный коктейль Ketology / Кетолоджи (шоколад)",
+   "name_oz": "Ketology функционал коктейли (шоколад)",
    "price": 609000,
    "points": 34,
    "category": "health",
    "series": "Махсус комплекслар",
+   "series_ru": "Специальные комплексы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501907_409204a9_fit_300_300.jpg"
   },
   {
    "id": "501644",
    "name": "Витамин D3 MAX",
+   "name_oz": "Витамин D3 MAX",
    "price": 137000,
    "points": 16.5,
    "category": "health",
@@ -1263,6 +1430,7 @@
   {
    "id": "501638",
    "name": "Ежовик гребенчатый и кордицепс для улучшения когнитивных функций",
+   "name_oz": "Ежовик ва кордицепс, ақлий фаолиятни яхшилаш учун",
    "price": 252000,
    "points": 30,
    "category": "health",
@@ -1272,6 +1440,7 @@
   {
    "id": "501640",
    "name": "Комплекс древесных грибов для поддержки иммунитета и антиоксидантной защиты",
+   "name_oz": "Дарахт қўзиқоринлари комплекси, иммунитет ва антиоксидант ҳимоя учун",
    "price": 155000,
    "points": 18.5,
    "category": "health",
@@ -1281,6 +1450,7 @@
   {
    "id": "501672",
    "name": "Комплекс растительных горечей",
+   "name_oz": "Ўсимлик аччиқ моддалари комплекси",
    "price": 113000,
    "points": 13.5,
    "category": "health",
@@ -1290,6 +1460,7 @@
   {
    "id": "501569",
    "name": "Органический кремний",
+   "name_oz": "Органик кремний",
    "price": 261000,
    "points": 31,
    "category": "health",
@@ -1299,6 +1470,7 @@
   {
    "id": "500864",
    "name": "Ортилия и Зимолюбка",
+   "name_oz": "Ортилия ва зимолюбка",
    "price": 252000,
    "points": 30,
    "category": "health",
@@ -1308,6 +1480,7 @@
   {
    "id": "501431",
    "name": "Пустырник и мята",
+   "name_oz": "Арслонқуйруқ ва ялпиз",
    "price": 148000,
    "points": 17,
    "category": "health",
@@ -1317,6 +1490,7 @@
   {
    "id": "501405",
    "name": "Дикий ямс & Изофлавоны сои",
+   "name_oz": "Ёввойи ямс ва соя изофлавонлари",
    "price": 311000,
    "points": 38,
    "category": "health",
@@ -1326,6 +1500,7 @@
   {
    "id": "501407",
    "name": "Мио-инозитол & D-хиро-инозитол",
+   "name_oz": "Мио-инозитол ва D-хиро-инозитол",
    "price": 328000,
    "points": 41,
    "category": "health",
@@ -1335,6 +1510,7 @@
   {
    "id": "501330",
    "name": "Хронолонг",
+   "name_oz": "Хронолонг",
    "price": 311000,
    "points": 38,
    "category": "health",
@@ -1344,15 +1520,18 @@
   {
    "id": "501864",
    "name": "Набор «Стройность и детокс»",
+   "name_oz": "«Нозик қомат ва детокс» тўплами",
    "price": 520000,
    "points": 63,
    "category": "health",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/50/_resize/501864_0b27e434_fit_300_300.jpg"
   },
   {
    "id": "501544",
    "name": "Фермент «Лактаза» для усвоения лактозы и комфортного пищеварения",
+   "name_oz": "«Лактаза» ферменти, лактозани ўзлаштириш ва яхши ҳазм учун",
    "price": 214000,
    "points": 25,
    "category": "health",
@@ -1362,6 +1541,7 @@
   {
    "id": "501698",
    "name": "Чайханский чай. Зеленый с травами",
+   "name_oz": "Чойхона чойи. Ўтлар қўшилган кўк чой",
    "price": 69000,
    "points": 8,
    "category": "health",
@@ -1371,6 +1551,7 @@
   {
    "id": "501699",
    "name": "Чайханский чай. Черный с травами",
+   "name_oz": "Чойхона чойи. Ўтлар қўшилган қора чой",
    "price": 69000,
    "points": 8,
    "category": "health",
@@ -1380,6 +1561,7 @@
   {
    "id": "417417",
    "name": "Dark Vanilla & Cherry Blossom, парфюмерная вода",
+   "name_oz": "Dark Vanilla & Cherry Blossom, парфюмерия суви",
    "price": 398000,
    "points": 51,
    "category": "parfum",
@@ -1389,6 +1571,7 @@
   {
    "id": "423510",
    "name": "Dark Vanilla & Cherry Blossom, парфюмерная вода, 20 мл",
+   "name_oz": "Dark Vanilla & Cherry Blossom, парфюмерия суви, 20 мл",
    "price": 235000,
    "points": 28,
    "category": "parfum",
@@ -1398,6 +1581,7 @@
   {
    "id": "417419",
    "name": "Fresh Fig & Sparkling Tangerine, парфюмерная вода",
+   "name_oz": "Fresh Fig & Sparkling Tangerine, парфюмерия суви",
    "price": 398000,
    "points": 51,
    "category": "parfum",
@@ -1407,6 +1591,7 @@
   {
    "id": "417418",
    "name": "Golden Amber & Midnight Saffron, парфюмерная вода",
+   "name_oz": "Golden Amber & Midnight Saffron, парфюмерия суви",
    "price": 398000,
    "points": 51,
    "category": "parfum",
@@ -1416,6 +1601,7 @@
   {
    "id": "424937",
    "name": "Golden Violet & Amber Absolu, парфюмерная вода",
+   "name_oz": "Golden Violet & Amber Absolu, парфюмерия суви",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1425,6 +1611,7 @@
   {
    "id": "424149",
    "name": "Orange Rose & Vanilla, парфюмерная вода, 20 мл",
+   "name_oz": "Orange Rose & Vanilla, парфюмерия суви, 20 мл",
    "price": 252000,
    "points": 31,
    "category": "parfum",
@@ -1434,6 +1621,7 @@
   {
    "id": "424147",
    "name": "Pink Rose & Sea Salt, парфюмерная вода, 20 мл",
+   "name_oz": "Pink Rose & Sea Salt, парфюмерия суви, 20 мл",
    "price": 252000,
    "points": 31,
    "category": "parfum",
@@ -1443,6 +1631,7 @@
   {
    "id": "424146",
    "name": "Pink Rose & Sea Salt, парфюмерная вода, 50 мл",
+   "name_oz": "Pink Rose & Sea Salt, парфюмерия суви, 50 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1452,6 +1641,7 @@
   {
    "id": "424941",
    "name": "Silver Wood & Oakmoss, парфюмерная вода",
+   "name_oz": "Silver Wood & Oakmoss, парфюмерия суви",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1461,6 +1651,7 @@
   {
    "id": "424145",
    "name": "White Rose & Musk, парфюмерная вода, 20 мл",
+   "name_oz": "White Rose & Musk, парфюмерия суви, 20 мл",
    "price": 252000,
    "points": 31,
    "category": "parfum",
@@ -1470,6 +1661,7 @@
   {
    "id": "424143",
    "name": "White Rose & Musk, парфюмерная вода, 50 мл",
+   "name_oz": "White Rose & Musk, парфюмерия суви, 50 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1479,6 +1671,7 @@
   {
    "id": "422771",
    "name": "Demi-Lune № 04, парфюмерная вода для мужчин",
+   "name_oz": "Demi-Lune № 04, эркаклар учун парфюмерия суви",
    "price": 572000,
    "points": 69,
    "category": "parfum",
@@ -1488,6 +1681,7 @@
   {
    "id": "425403",
    "name": "Nuage, парфюмерная вода",
+   "name_oz": "Nuage, парфюмерия суви",
    "price": 641000,
    "points": 80,
    "category": "parfum",
@@ -1497,6 +1691,7 @@
   {
    "id": "430414",
    "name": "Nuage, парфюмерная вода, 20 мл",
+   "name_oz": "Nuage, парфюмерия суви, 20 мл",
    "price": 346000,
    "points": 43,
    "category": "parfum",
@@ -1506,6 +1701,7 @@
   {
    "id": "423516",
    "name": "Парфюмерная вода Arc-en-Ciel, 20 мл",
+   "name_oz": "Arc-en-Ciel парфюмерия суви, 20 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1515,6 +1711,7 @@
   {
    "id": "423514",
    "name": "Arc-en-ciel Bloom, парфюмерная вода, 20 мл",
+   "name_oz": "Arc-en-ciel Bloom, парфюмерия суви, 20 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1524,6 +1721,7 @@
   {
    "id": "425267",
    "name": "Demi-Lune Aqua, парфюмерная вода для мужчин",
+   "name_oz": "Demi-Lune Aqua, эркаклар учун парфюмерия суви",
    "price": 572000,
    "points": 69,
    "category": "parfum",
@@ -1533,6 +1731,7 @@
   {
    "id": "425265",
    "name": "Demi-Lune Ignis, парфюмерная вода для мужчин",
+   "name_oz": "Demi-Lune Ignis, эркаклар учун парфюмерия суви",
    "price": 572000,
    "points": 69,
    "category": "parfum",
@@ -1542,6 +1741,7 @@
   {
    "id": "425263",
    "name": "Demi-Lune Terra, парфюмерная вода для мужчин",
+   "name_oz": "Demi-Lune Terra, эркаклар учун парфюмерия суви",
    "price": 572000,
    "points": 69,
    "category": "parfum",
@@ -1551,6 +1751,7 @@
   {
    "id": "426148",
    "name": "Demon du Ciel, парфюмерная вода, 20 мл",
+   "name_oz": "Demon du Ciel, парфюмерия суви, 20 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1560,6 +1761,7 @@
   {
    "id": "424198",
    "name": "FLUIDES Like God, парфюмерная вода, 20 мл",
+   "name_oz": "FLUIDES Like God, парфюмерия суви, 20 мл",
    "price": 252000,
    "points": 34,
    "category": "parfum",
@@ -1569,6 +1771,7 @@
   {
    "id": "425177",
    "name": "Nuage Freesia, парфюмерная вода",
+   "name_oz": "Nuage Freesia, парфюмерия суви",
    "price": 641000,
    "points": 80,
    "category": "parfum",
@@ -1578,6 +1781,7 @@
   {
    "id": "425181",
    "name": "Nuage Osmanthus, парфюмерная вода",
+   "name_oz": "Nuage Osmanthus, парфюмерия суви",
    "price": 641000,
    "points": 80,
    "category": "parfum",
@@ -1587,6 +1791,7 @@
   {
    "id": "423515",
    "name": "Парфюмерная вода Arc-en-Ciel Ice Dance, 20 мл",
+   "name_oz": "Arc-en-Ciel Ice Dance парфюмерия суви, 20 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1596,6 +1801,7 @@
   {
    "id": "431802",
    "name": "Crystal Pear (Хрустальная груша), парфюмерная вода, 20 мл",
+   "name_oz": "Crystal Pear (Биллур нок), парфюмерия суви, 20 мл",
    "price": 269000,
    "points": 33,
    "category": "parfum",
@@ -1605,6 +1811,7 @@
   {
    "id": "430154",
    "name": "Crystal Pear, парфюмерная вода",
+   "name_oz": "Crystal Pear, парфюмерия суви",
    "price": 505000,
    "points": 62,
    "category": "parfum",
@@ -1614,6 +1821,7 @@
   {
    "id": "431800",
    "name": "Frozen Lily (Морозная лилия), парфюмерная вода, 20 мл",
+   "name_oz": "Frozen Lily (Аёзли лилия), парфюмерия суви, 20 мл",
    "price": 269000,
    "points": 33,
    "category": "parfum",
@@ -1623,6 +1831,7 @@
   {
    "id": "430153",
    "name": "Frozen Lily, парфюмерная вода",
+   "name_oz": "Frozen Lily, парфюмерия суви",
    "price": 505000,
    "points": 62,
    "category": "parfum",
@@ -1632,6 +1841,7 @@
   {
    "id": "431801",
    "name": "Icy Vanilla (Ледяная ваниль), парфюмерная вода, 20 мл",
+   "name_oz": "Icy Vanilla (Музли ваниль), парфюмерия суви, 20 мл",
    "price": 269000,
    "points": 33,
    "category": "parfum",
@@ -1641,6 +1851,7 @@
   {
    "id": "430152",
    "name": "Icy Vanilla, парфюмерная вода",
+   "name_oz": "Icy Vanilla, парфюмерия суви",
    "price": 505000,
    "points": 62,
    "category": "parfum",
@@ -1650,6 +1861,7 @@
   {
    "id": "427652",
    "name": "Blue Matcha & Vetiver (Голубая матча и Ветивер), парфюмерная вода, 50 мл",
+   "name_oz": "Blue Matcha & Vetiver (Ҳаворанг матча ва ветивер), парфюмерия суви, 50 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1659,6 +1871,7 @@
   {
    "id": "427653",
    "name": "Masala tea & Tobacco (Чай масала и Табак), парфюмерная вода, 50 мл",
+   "name_oz": "Masala tea & Tobacco (Масала чойи ва тамаки), парфюмерия суви, 50 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1668,6 +1881,7 @@
   {
    "id": "427651",
    "name": "Neroli Tea & Bergamot (Чай нероли и Бергамот), парфюмерная вода, 50 мл",
+   "name_oz": "Neroli Tea & Bergamot (Нероли чойи ва бергамот), парфюмерия суви, 50 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1677,6 +1891,7 @@
   {
    "id": "427650",
    "name": "Tea Blossom & Candy (Цветущий чай и леденцы), парфюмерная вода, 50 мл",
+   "name_oz": "Tea Blossom & Candy (Гуллаган чой ва конфет), парфюмерия суви, 50 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1686,6 +1901,7 @@
   {
    "id": "427649",
    "name": "White Tea & Mimosa (Белый чай и Мимоза), парфюмерная вода, 50 мл",
+   "name_oz": "White Tea & Mimosa (Оқ чой ва мимоза), парфюмерия суви, 50 мл",
    "price": 415000,
    "points": 52,
    "category": "parfum",
@@ -1695,276 +1911,337 @@
   {
    "id": "432665",
    "name": "Neroli Tea & Bergamot (Нероли и бергамот), парфюмированный набор",
+   "name_oz": "Neroli Tea & Bergamot (Нероли ва бергамот), хушбўй тўплам",
    "price": 308000,
    "points": 37,
    "category": "parfum",
    "series": "Парфюм тўпламлари",
+   "series_ru": "Парфюмерные наборы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432665_box_43d83a02_fit_300_300.jpg"
   },
   {
    "id": "432664",
    "name": "Tonka Beans & Tobacco (Бобы тонка и табак), парфюмированный набор",
+   "name_oz": "Tonka Beans & Tobacco (Тонка дуккаклари ва тамаки), хушбўй тўплам",
    "price": 308000,
    "points": 37,
    "category": "parfum",
    "series": "Парфюм тўпламлари",
+   "series_ru": "Парфюмерные наборы",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432664_box_f1bce61a_fit_300_300.jpg"
   },
   {
    "id": "108170",
    "name": "1 Primum, духи-концентрат, 1,5 мл",
+   "name_oz": "1 Primum, концентрланган атир, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108170_97524cb3_fit_300_300.jpg"
   },
   {
    "id": "108172",
    "name": "9 Nonum, духи-концентрат, 1,5 мл",
+   "name_oz": "9 Nonum, концентрланган атир, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108172_b2985098_fit_300_300.jpg"
   },
   {
    "id": "108375",
    "name": "Crystal Pear, парфюмерная вода, 1,5 мл",
+   "name_oz": "Crystal Pear, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108375_2f1a1414_fit_300_300.jpg"
   },
   {
    "id": "108175",
    "name": "Dark Vanilla & Cherry Blossom, парфюмерная вода, 1,5 мл",
+   "name_oz": "Dark Vanilla & Cherry Blossom, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108175_05a441a6_fit_300_300.jpg"
   },
   {
    "id": "108176",
    "name": "Fresh Fig & Sparkling Tangerine, парфюмерная вода, 1,5 мл",
+   "name_oz": "Fresh Fig & Sparkling Tangerine, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108176_3d40a10f_fit_300_300.jpg"
   },
   {
    "id": "108376",
    "name": "Frozen Lily, парфюмерная вода, 1,5 мл",
+   "name_oz": "Frozen Lily, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108376_1c737f56_fit_300_300.jpg"
   },
   {
    "id": "108177",
    "name": "Golden Amber & Midnight Saffron, парфюмерная вода, 1,5 мл",
+   "name_oz": "Golden Amber & Midnight Saffron, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108177_40ae882b_fit_300_300.jpg"
   },
   {
    "id": "108163",
    "name": "Golden Violet & Amber Absolu, парфюмерная вода, 1,5 мл",
+   "name_oz": "Golden Violet & Amber Absolu, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108163_ef2c2cfd_fit_300_300.jpg"
   },
   {
    "id": "108374",
    "name": "Icy Vanilla, парфюмерная вода, 1,5 мл",
+   "name_oz": "Icy Vanilla, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108374_2d7a4339_fit_300_300.jpg"
   },
   {
    "id": "108182",
    "name": "Neon Rose & Davana, парфюмерная вода, 1,5 мл",
+   "name_oz": "Neon Rose & Davana, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108182_4ffbf1f5_fit_300_300.jpg"
   },
   {
    "id": "108180",
    "name": "Orange Rose & Vanilla, парфюмерная вода, 1,5 мл",
+   "name_oz": "Orange Rose & Vanilla, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108180_db6bcca9_fit_300_300.jpg"
   },
   {
    "id": "108179",
    "name": "Pink Rose & Sea Salt, парфюмерная вода, 1,5 мл",
+   "name_oz": "Pink Rose & Sea Salt, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108179_f0b7184a_fit_300_300.jpg"
   },
   {
    "id": "108181",
    "name": "Red Rose & Oud, парфюмерная вода, 1,5 мл",
+   "name_oz": "Red Rose & Oud, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108181_1ba36298_fit_300_300.jpg"
   },
   {
    "id": "108164",
    "name": "Silver Wood & Oakmoss, парфюмерная вода, 1,5 мл",
+   "name_oz": "Silver Wood & Oakmoss, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108164_fed2185c_fit_300_300.jpg"
   },
   {
    "id": "108178",
    "name": "White Rose & Musk, парфюмерная вода, 1,5 мл",
+   "name_oz": "White Rose & Musk, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108178_14575d48_fit_300_300.jpg"
   },
   {
    "id": "108236",
    "name": "Blue Matcha & Vetiver (Голубая матча и Ветивер), парфюмерная вода, 1,5 мл",
+   "name_oz": "Blue Matcha & Vetiver (Ҳаворанг матча ва ветивер), парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108236_96cbd95c_fit_300_300.jpg"
   },
   {
    "id": "108237",
    "name": "Masala tea & Tobacco (Чай масала и Табак), парфюмерная вода, 1,5 мл",
+   "name_oz": "Masala tea & Tobacco (Масала чойи ва тамаки), парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108237_6d2cd9be_fit_300_300.jpg"
   },
   {
    "id": "108235",
    "name": "Neroli Tea & Bergamot (Чай нероли и Бергамот), парфюмерная вода, 1,5 мл",
+   "name_oz": "Neroli Tea & Bergamot (Нероли чойи ва бергамот), парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108235_9127fa37_fit_300_300.jpg"
   },
   {
    "id": "108234",
    "name": "Tea Blossom & Candy (Цветущий чай и леденцы), парфюмерная вода, 1,5 мл",
+   "name_oz": "Tea Blossom & Candy (Гуллаган чой ва конфет), парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108234_206d8fed_fit_300_300.jpg"
   },
   {
    "id": "108233",
    "name": "White Tea & Mimosa (Белый чай и Мимоза), парфюмерная вода, 1,5 мл",
+   "name_oz": "White Tea & Mimosa (Оқ чой ва мимоза), парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108233_d651cfde_fit_300_300.jpg"
   },
   {
    "id": "108212",
    "name": "Arc-en-ciel Bloom, парфюмерная вода, 1,5 мл",
+   "name_oz": "Arc-en-ciel Bloom, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108212_8ea70225_fit_300_300.jpg"
   },
   {
    "id": "108205",
    "name": "Demi-Lune Aqua, парфюмерная вода для мужчин, 1,5 мл",
+   "name_oz": "Demi-Lune Aqua, эркаклар учун парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108205_ab3c7a5e_fit_300_300.jpg"
   },
   {
    "id": "108204",
    "name": "Demi-Lune Ignis, парфюмерная вода для мужчин, 1,5 мл",
+   "name_oz": "Demi-Lune Ignis, эркаклар учун парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108204_1f6a2db6_fit_300_300.jpg"
   },
   {
    "id": "108203",
    "name": "Demi-Lune Terra, парфюмерная вода для мужчин, 1,5 мл",
+   "name_oz": "Demi-Lune Terra, эркаклар учун парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108203_e5369368_fit_300_300.jpg"
   },
   {
    "id": "108185",
    "name": "Demi-Lune № 04, парфюмерная вода для мужчин, 1,5 мл",
+   "name_oz": "Demi-Lune № 04, эркаклар учун парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108185_2ffc53a7_fit_300_300.jpg"
   },
   {
    "id": "108183",
    "name": "Demon du Ciel, парфюмерная вода, 1,5 мл",
+   "name_oz": "Demon du Ciel, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108183_4651378d_fit_300_300.jpg"
   },
   {
    "id": "108184",
    "name": "Nuage, парфюмерная вода, 1,5 мл",
+   "name_oz": "Nuage, парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108184_46c6069f_fit_300_300.jpg"
   },
   {
    "id": "108214",
    "name": "Парфюмерная вода Arc-en-Ciel, 1,5 мл",
+   "name_oz": "Arc-en-Ciel парфюмерия суви, 1,5 мл",
    "price": 16500,
    "points": 0,
    "category": "parfum",
    "series": "Пробниклар 1,5 мл",
+   "series_ru": "Пробники 1,5 мл",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108214_86e5e80f_fit_300_300.jpg"
   },
   {
    "id": "420833",
    "name": "Балансирующая мицеллярная вода",
+   "name_oz": "Мувозанатловчи мицелляр сув",
    "price": 172000,
    "points": 21,
    "category": "beauty",
@@ -1974,6 +2251,7 @@
   {
    "id": "420834",
    "name": "Балансирующий тоник для лица",
+   "name_oz": "Юз учун мувозанатловчи тоник",
    "price": 172000,
    "points": 21,
    "category": "beauty",
@@ -1983,6 +2261,7 @@
   {
    "id": "422670",
    "name": "Восстанавливающий дневной крем для лица SPF 15 / PA +++",
+   "name_oz": "Юз учун тикловчи кундузги крем SPF 15 / PA +++",
    "price": 415000,
    "points": 51,
    "category": "beauty",
@@ -1992,6 +2271,7 @@
   {
    "id": "420832",
    "name": "Нежная очищающая эмульсия для лица",
+   "name_oz": "Юз учун юмшоқ тозаловчи эмульсия",
    "price": 165000,
    "points": 21,
    "category": "beauty",
@@ -2001,6 +2281,7 @@
   {
    "id": "424750",
    "name": "Сыворотка с витамином С для снятия стресса кожи",
+   "name_oz": "C витаминли зардоб, тери стрессини кетказиш учун",
    "price": 165000,
    "points": 20,
    "category": "beauty",
@@ -2010,6 +2291,7 @@
   {
    "id": "420841",
    "name": "Сыворотка с гиалуроновой кислотой",
+   "name_oz": "Гиалурон кислотали зардоб",
    "price": 165000,
    "points": 20,
    "category": "beauty",
@@ -2019,6 +2301,7 @@
   {
    "id": "420840",
    "name": "Успокаивающая сыворотка против несовершенств кожи",
+   "name_oz": "Тери нуқсонларига қарши тинчлантирувчи зардоб",
    "price": 182000,
    "points": 22.5,
    "category": "beauty",
@@ -2028,6 +2311,7 @@
   {
    "id": "425441",
    "name": "BB-крем для лица «Баланс микробиома» SPF 20 / PA+++ (01 светлый)",
+   "name_oz": "Юз учун «Микробиом мувозанати» BB-креми SPF 20 / PA+++ (01 оч тус)",
    "price": 217000,
    "points": 26,
    "category": "beauty",
@@ -2037,6 +2321,7 @@
   {
    "id": "427050",
    "name": "BB-крем для лица «Баланс микробиома» SPF 20 / PA+++ (02 бежевый)",
+   "name_oz": "Юз учун «Микробиом мувозанати» BB-креми SPF 20 / PA+++ (02 беж)",
    "price": 217000,
    "points": 26,
    "category": "beauty",
@@ -2046,6 +2331,7 @@
   {
    "id": "420839",
    "name": "Восстанавливающая ночная крем-маска с пре- и пробиотиками",
+   "name_oz": "Пре- ва пробиотикли тикловчи тунги крем-маска",
    "price": 415000,
    "points": 51,
    "category": "beauty",
@@ -2055,6 +2341,7 @@
   {
    "id": "422671",
    "name": "Крем для кожи вокруг глаз",
+   "name_oz": "Кўз атрофи териси учун крем",
    "price": 118000,
    "points": 14.4,
    "category": "beauty",
@@ -2064,6 +2351,7 @@
   {
    "id": "425442",
    "name": "Крем-корректор для кожи вокруг глаз «Баланс микробиома»",
+   "name_oz": "Кўз атрофи териси учун «Микробиом мувозанати» крем-корректори",
    "price": 118000,
    "points": 14.4,
    "category": "beauty",
@@ -2073,6 +2361,7 @@
   {
    "id": "416108",
    "name": "Ампульный концентрат с бакучиолом",
+   "name_oz": "Бакучиолли ампула концентрати",
    "price": 172000,
    "points": 22,
    "category": "beauty",
@@ -2082,6 +2371,7 @@
   {
    "id": "418451",
    "name": "Восстанавливающая эссенция с ниацинамидом 10%",
+   "name_oz": "10% ниацинамидли тикловчи эссенция",
    "price": 235000,
    "points": 30,
    "category": "beauty",
@@ -2091,6 +2381,7 @@
   {
    "id": "428210",
    "name": "Крем-лифтинг для кожи вокруг глаз",
+   "name_oz": "Кўз атрофи териси учун лифтинг-крем",
    "price": 155000,
    "points": 19,
    "category": "beauty",
@@ -2100,6 +2391,7 @@
   {
    "id": "418449",
    "name": "Криолифтинговая маска для лица",
+   "name_oz": "Юз учун криолифтинг маскаси",
    "price": 156000,
    "points": 19,
    "category": "beauty",
@@ -2109,6 +2401,7 @@
   {
    "id": "418441",
    "name": "Мицеллярная вода для снятия макияжа",
+   "name_oz": "Пардозни кетказиш учун мицелляр сув",
    "price": 190000,
    "points": 24,
    "category": "beauty",
@@ -2118,6 +2411,7 @@
   {
    "id": "418443",
    "name": "Мягкий гель для умывания с пробиотиками",
+   "name_oz": "Пробиотикли юмшоқ ювиниш гели",
    "price": 156000,
    "points": 19,
    "category": "beauty",
@@ -2127,6 +2421,7 @@
   {
    "id": "414339",
    "name": "Обновляющий и выравнивающий пилинг для лица",
+   "name_oz": "Юз учун янгиловчи ва текисловчи пилинг",
    "price": 191000,
    "points": 24,
    "category": "beauty",
@@ -2136,6 +2431,7 @@
   {
    "id": "418442",
    "name": "Очищающее масло для умывания",
+   "name_oz": "Ювиниш учун тозаловчи мой",
    "price": 260000,
    "points": 32,
    "category": "beauty",
@@ -2145,6 +2441,7 @@
   {
    "id": "425760",
    "name": "Ампульный концентрат «Возрождение»",
+   "name_oz": "«Қайта тикланиш» ампула концентрати",
    "price": 172000,
    "points": 22,
    "category": "beauty",
@@ -2154,6 +2451,7 @@
   {
    "id": "425762",
    "name": "Ампульный концентрат «Лифтинг и упругость» для зрелой кожи",
+   "name_oz": "«Лифтинг ва таранглик» ампула концентрати, етук тери учун",
    "price": 172000,
    "points": 22,
    "category": "beauty",
@@ -2163,6 +2461,7 @@
   {
    "id": "425761",
    "name": "Ампульный концентрат «Увлажнение и сияние» для сухой и обезвоженной кожи",
+   "name_oz": "«Намлаш ва ёрқинлик» ампула концентрати, қуруқ ва сувсизланган тери учун",
    "price": 172000,
    "points": 22,
    "category": "beauty",
@@ -2172,6 +2471,7 @@
   {
    "id": "418452",
    "name": "Интеллектуальная сыворотка для лица с растительными пептидами",
+   "name_oz": "Ўсимлик пептидли интеллектуал юз зардоби",
    "price": 460000,
    "points": 59,
    "category": "beauty",
@@ -2181,6 +2481,7 @@
   {
    "id": "428820",
    "name": "Омолаживающий тоник-софтнер",
+   "name_oz": "Ёшартирувчи тоник-софтнер",
    "price": 190000,
    "points": 24,
    "category": "beauty",
@@ -2190,6 +2491,7 @@
   {
    "id": "424751",
    "name": "Гель интимный на водной основе (без запаха)",
+   "name_oz": "Сув асосидаги интим гель (ҳидсиз)",
    "price": 78000,
    "points": 9.7,
    "category": "beauty",
@@ -2199,6 +2501,7 @@
   {
    "id": "424752",
    "name": "Гель интимный на водной основе (клубника)",
+   "name_oz": "Сув асосидаги интим гель (қулупнай)",
    "price": 78000,
    "points": 9.7,
    "category": "beauty",
@@ -2208,6 +2511,7 @@
   {
    "id": "422290",
    "name": "Гель для душа с конопляным маслом Siberian Herbs",
+   "name_oz": "Каноп мойли душ гели Siberian Herbs",
    "price": 61000,
    "points": 7.3,
    "category": "beauty",
@@ -2217,6 +2521,7 @@
   {
    "id": "425701",
    "name": "Гель для душа с экстрактом подорожника Siberian Herbs",
+   "name_oz": "Зубтурум экстрактли душ гели Siberian Herbs",
    "price": 61000,
    "points": 7.3,
    "category": "beauty",
@@ -2226,6 +2531,7 @@
   {
    "id": "424440",
    "name": "Кондиционер для волос восстанавливающий (церамиды и протеины)",
+   "name_oz": "Соч учун тикловчи кондиционер (церамидлар ва протеинлар)",
    "price": 85000,
    "points": 10.2,
    "category": "beauty",
@@ -2235,6 +2541,7 @@
   {
    "id": "424435",
    "name": "Кондиционер для волос увлажняющий с гиалуроновой кислотой",
+   "name_oz": "Гиалурон кислотали намловчи соч кондиционери",
    "price": 85000,
    "points": 10.2,
    "category": "beauty",
@@ -2244,6 +2551,7 @@
   {
    "id": "424438",
    "name": "Кондиционер для объема волос (янтарная кислота и фитокератин)",
+   "name_oz": "Соч ҳажми учун кондиционер (янтар кислотаси ва фитокератин)",
    "price": 85000,
    "points": 10.2,
    "category": "beauty",
@@ -2253,6 +2561,7 @@
   {
    "id": "425702",
    "name": "Крем для тела с экстрактом подорожника Siberian Herbs",
+   "name_oz": "Зубтурум экстрактли тана креми Siberian Herbs",
    "price": 82000,
    "points": 9.4,
    "category": "beauty",
@@ -2262,6 +2571,7 @@
   {
    "id": "427529",
    "name": "Скраб для тела с кедром с ягодами Siberian Herbs",
+   "name_oz": "Кедр ва резавор мевали тана скраби Siberian Herbs",
    "price": 116000,
    "points": 12.6,
    "category": "beauty",
@@ -2271,6 +2581,7 @@
   {
    "id": "424439",
    "name": "Шампунь восстанавливающий (церамиды и протеины)",
+   "name_oz": "Тикловчи шампунь (церамидлар ва протеинлар)",
    "price": 78000,
    "points": 9.6,
    "category": "beauty",
@@ -2280,6 +2591,7 @@
   {
    "id": "424437",
    "name": "Шампунь для объема волос (янтарная кислота и фитокератин)",
+   "name_oz": "Соч ҳажми учун шампунь (янтар кислотаси ва фитокератин)",
    "price": 78000,
    "points": 9.6,
    "category": "beauty",
@@ -2289,6 +2601,7 @@
   {
    "id": "424442",
    "name": "Шампунь для роста волос с ниацинамидом и перцем",
+   "name_oz": "Сочни ўстирувчи шампунь (ниацинамид ва қалампир)",
    "price": 78000,
    "points": 9.6,
    "category": "beauty",
@@ -2298,6 +2611,7 @@
   {
    "id": "424434",
    "name": "Шампунь увлажняющий с гиалуроновой кислотой",
+   "name_oz": "Гиалурон кислотали намловчи шампунь",
    "price": 78000,
    "points": 9.6,
    "category": "beauty",
@@ -2307,6 +2621,7 @@
   {
    "id": "427532",
    "name": "GREEN-мыло для кухни Siberian Herbs",
+   "name_oz": "Ошхона учун GREEN-совун Siberian Herbs",
    "price": 104000,
    "points": 12,
    "category": "beauty",
@@ -2316,6 +2631,7 @@
   {
    "id": "430735",
    "name": "«Хусэн Газар» (Сила земли), маска для лица очищающая",
+   "name_oz": "«Хусэн Газар» (Ер кучи), юз учун тозаловчи маска",
    "price": 90000,
    "points": 10.5,
    "category": "beauty",
@@ -2325,6 +2641,7 @@
   {
    "id": "430736",
    "name": "«Хусэн Эдир» (Сила молодости), маска для лица лимфодренажная",
+   "name_oz": "«Хусэн Эдир» (Ёшлик кучи), юз учун лимфодренаж маскаси",
    "price": 90000,
    "points": 10.5,
    "category": "beauty",
@@ -2334,6 +2651,7 @@
   {
    "id": "432393",
    "name": "Бальзам для губ с церамидами",
+   "name_oz": "Церамидли лаб бальзами",
    "price": 66000,
    "points": 7.5,
    "category": "beauty",
@@ -2343,6 +2661,7 @@
   {
    "id": "427519",
    "name": "Дезодорант для тела",
+   "name_oz": "Тана учун дезодорант",
    "price": 92000,
    "points": 11,
    "category": "beauty",
@@ -2352,6 +2671,7 @@
   {
    "id": "427521",
    "name": "Дезодорант для тела женский",
+   "name_oz": "Аёллар учун тана дезодоранти",
    "price": 92000,
    "points": 11,
    "category": "beauty",
@@ -2361,6 +2681,7 @@
   {
    "id": "427520",
    "name": "Дезодорант для тела мужской",
+   "name_oz": "Эркаклар учун тана дезодоранти",
    "price": 92000,
    "points": 11,
    "category": "beauty",
@@ -2370,6 +2691,7 @@
   {
    "id": "422291",
    "name": "Крем для тела с конопляным маслом",
+   "name_oz": "Каноп мойли тана креми",
    "price": 82000,
    "points": 9.4,
    "category": "beauty",
@@ -2379,6 +2701,7 @@
   {
    "id": "427531",
    "name": "Маска для волос восстанавливающая Siberian Herbs",
+   "name_oz": "Соч учун тикловчи маска Siberian Herbs",
    "price": 139000,
    "points": 17.4,
    "category": "beauty",
@@ -2388,6 +2711,7 @@
   {
    "id": "427525",
    "name": "Масло массажное расслабляющее Siberian Herbs",
+   "name_oz": "Бўшаштирувчи массаж мойи Siberian Herbs",
    "price": 87000,
    "points": 9.9,
    "category": "beauty",
@@ -2397,6 +2721,7 @@
   {
    "id": "427523",
    "name": "Пилинг для кожи головы",
+   "name_oz": "Бош териси учун пилинг",
    "price": 116000,
    "points": 14.9,
    "category": "beauty",
@@ -2406,6 +2731,7 @@
   {
    "id": "427522",
    "name": "Сыворотка для роста волос",
+   "name_oz": "Соч ўсиши учун зардоб",
    "price": 172000,
    "points": 21.5,
    "category": "beauty",
@@ -2415,6 +2741,7 @@
   {
    "id": "427524",
    "name": "Шампунь против перхоти с шалфеем и янтарной кислотой",
+   "name_oz": "Кепакка қарши шампунь (мармарак ва янтар кислотаси)",
    "price": 78000,
    "points": 9.6,
    "category": "beauty",
@@ -2424,6 +2751,7 @@
   {
    "id": "429439",
    "name": "Ягоды и Фрукты, скраб для тела",
+   "name_oz": "Резавор ва мевалар, тана скраби",
    "price": 96000,
    "points": 10,
    "category": "beauty",
@@ -2433,6 +2761,7 @@
   {
    "id": "429437",
    "name": "Ягоды и фрукты, гель для душа",
+   "name_oz": "Резавор ва мевалар, душ гели",
    "price": 87000,
    "points": 10.5,
    "category": "beauty",
@@ -2442,6 +2771,7 @@
   {
    "id": "429438",
    "name": "Ягоды и фрукты, крем для тела",
+   "name_oz": "Резавор ва мевалар, тана креми",
    "price": 96000,
    "points": 10,
    "category": "beauty",
@@ -2451,6 +2781,7 @@
   {
    "id": "429458",
    "name": "Гель для душа увлажняющий Travel, 50 мл",
+   "name_oz": "Намловчи душ гели Travel, 50 мл",
    "price": 29900,
    "points": 3.2,
    "category": "beauty",
@@ -2460,6 +2791,7 @@
   {
    "id": "429457",
    "name": "Кондиционер для волос увлажняющий Travel, 50 мл",
+   "name_oz": "Намловчи соч кондиционери Travel, 50 мл",
    "price": 29900,
    "points": 3.2,
    "category": "beauty",
@@ -2469,6 +2801,7 @@
   {
    "id": "429459",
    "name": "Крем для тела увлажняющий Travel, 50 мл",
+   "name_oz": "Намловчи тана креми Travel, 50 мл",
    "price": 29900,
    "points": 3.2,
    "category": "beauty",
@@ -2478,6 +2811,7 @@
   {
    "id": "424436",
    "name": "Сыворотка для кожи головы с гиалуроновой кислотой",
+   "name_oz": "Бош териси учун гиалурон кислотали зардоб",
    "price": 78000,
    "points": 9.6,
    "category": "beauty",
@@ -2487,6 +2821,7 @@
   {
    "id": "430721",
    "name": "Торгон (Шелк), маска для рук",
+   "name_oz": "Торгон (Ипак), қўл учун маска",
    "price": 90000,
    "points": 10.5,
    "category": "beauty",
@@ -2496,6 +2831,7 @@
   {
    "id": "430720",
    "name": "Торгон (Шелк), скраб для рук",
+   "name_oz": "Торгон (Ипак), қўл учун скраб",
    "price": 90000,
    "points": 10.5,
    "category": "beauty",
@@ -2505,6 +2841,7 @@
   {
    "id": "424441",
    "name": "Флюид-уход для волос с церамидами и протеинами",
+   "name_oz": "Соч парвариши учун флюид (церамидлар ва протеинлар)",
    "price": 87000,
    "points": 11.2,
    "category": "beauty",
@@ -2514,6 +2851,7 @@
   {
    "id": "429456",
    "name": "Шампунь увлажняющий Travel, 50 мл",
+   "name_oz": "Намловчи шампунь Travel, 50 мл",
    "price": 29900,
    "points": 3.2,
    "category": "beauty",
@@ -2523,6 +2861,7 @@
   {
    "id": "425687",
    "name": "Dino Skino, крем-баттер",
+   "name_oz": "Dino Skino, крем-баттер",
    "price": 139000,
    "points": 17.6,
    "category": "beauty",
@@ -2532,6 +2871,7 @@
   {
    "id": "426985",
    "name": "Детская зубная паста Dino Dent с ксилитолом «Карамель»",
+   "name_oz": "Ксилитолли болалар тиш пастаси Dino Dent «Карамель»",
    "price": 61000,
    "points": 6.6,
    "category": "beauty",
@@ -2541,6 +2881,7 @@
   {
    "id": "425758",
    "name": "Детская зубная паста Dino Dent с ксилитолом «Персик»",
+   "name_oz": "Ксилитолли болалар тиш пастаси Dino Dent «Шафтоли»",
    "price": 61000,
    "points": 6.6,
    "category": "beauty",
@@ -2550,60 +2891,73 @@
   {
    "id": "417379",
    "name": "CoreNRG, природная профилактическая зубная паста",
+   "name_oz": "CoreNRG, табиий профилактик тиш пастаси",
    "price": 50000,
    "points": 5.8,
    "category": "beauty",
    "series": "Зубные пасты",
+   "series_oz": "Тиш пасталари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/41/_resize/417379_70e2023e_fit_300_300.png"
   },
   {
    "id": "428801",
    "name": "Зубная паста Антибактериальная защита Горная лаванда",
+   "name_oz": "«Антибактериал ҳимоя. Тоғ лавандаси» тиш пастаси",
    "price": 50000,
    "points": 5.8,
    "category": "beauty",
    "series": "Зубные пасты",
+   "series_oz": "Тиш пасталари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/428801_6e07b616_fit_300_300.jpg"
   },
   {
    "id": "428800",
    "name": "Зубная паста Интенсивное укрепление эмали Морской кальций",
+   "name_oz": "«Эмални кучли мустаҳкамлаш. Денгиз кальцийи» тиш пастаси",
    "price": 50000,
    "points": 5.8,
    "category": "beauty",
    "series": "Зубные пасты",
+   "series_oz": "Тиш пасталари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/428800_ceed4b1f_fit_300_300.jpg"
   },
   {
    "id": "428802",
    "name": "Зубная паста для осветления эмали «Черника & Древесный уголь»",
+   "name_oz": "Эмални оқартирувчи тиш пастаси «Черника ва ёғоч кўмири»",
    "price": 61000,
    "points": 7,
    "category": "beauty",
    "series": "Зубные пасты",
+   "series_oz": "Тиш пасталари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/428802_9ed8f178_fit_300_300.jpg"
   },
   {
    "id": "428799",
    "name": "Природная профилактическая зубная паста «Сибирский прополис»",
+   "name_oz": "Табиий профилактик тиш пастаси «Сибирь прополиси»",
    "price": 61000,
    "points": 7,
    "category": "beauty",
    "series": "Зубные пасты",
+   "series_oz": "Тиш пасталари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/428799_cb34d69b_fit_300_300.jpg"
   },
   {
    "id": "425534",
    "name": "Сибирская чага, природная профилактическая зубная паста",
+   "name_oz": "Сибирь чагаси, табиий профилактик тиш пастаси",
    "price": 50000,
    "points": 5.8,
    "category": "beauty",
    "series": "Зубные пасты",
+   "series_oz": "Тиш пасталари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/425534_5af96299_fit_300_300.jpg"
   },
   {
    "id": "423110",
    "name": "Тоник для лица обновляющий",
+   "name_oz": "Юз учун янгиловчи тоник",
    "price": 92000,
    "points": 11,
    "category": "beauty",
@@ -2613,6 +2967,7 @@
   {
    "id": "427507",
    "name": "Бальзам-тоник после бритья",
+   "name_oz": "Соқол олгандан кейин бальзам-тоник",
    "price": 105000,
    "points": 13,
    "category": "beauty",
@@ -2622,6 +2977,7 @@
   {
    "id": "427511",
    "name": "Гель для умывания с омега-кислотами",
+   "name_oz": "Омега-кислотали ювиниш гели",
    "price": 76000,
    "points": 9.6,
    "category": "beauty",
@@ -2631,6 +2987,7 @@
   {
    "id": "427506",
    "name": "Крем для бритья, 100 мл",
+   "name_oz": "Соқол олиш креми, 100 мл",
    "price": 105000,
    "points": 13,
    "category": "beauty",
@@ -2640,6 +2997,7 @@
   {
    "id": "427535",
    "name": "Крем для век с омега-кислотами и бета-каротином",
+   "name_oz": "Кўз қовоқлари учун крем (омега-кислоталар ва бета-каротин)",
    "price": 82000,
    "points": 10.2,
    "category": "beauty",
@@ -2649,6 +3007,7 @@
   {
    "id": "427512",
    "name": "Крем для лица с омега-кислотами и бета-каротином",
+   "name_oz": "Юз учун крем (омега-кислоталар ва бета-каротин)",
    "price": 105000,
    "points": 13.5,
    "category": "beauty",
@@ -2658,6 +3017,7 @@
   {
    "id": "427516",
    "name": "Крем для проблемной кожи",
+   "name_oz": "Муаммоли тери учун крем",
    "price": 125000,
    "points": 16,
    "category": "beauty",
@@ -2667,6 +3027,7 @@
   {
    "id": "427514",
    "name": "Крем-комплекс для зрелой кожи",
+   "name_oz": "Етук тери учун крем-комплекс",
    "price": 125000,
    "points": 16,
    "category": "beauty",
@@ -2676,6 +3037,7 @@
   {
    "id": "427505",
    "name": "Шампунь для волос и тела мужской",
+   "name_oz": "Эркаклар учун соч ва тана шампуни",
    "price": 105000,
    "points": 12.5,
    "category": "beauty",
@@ -2685,6 +3047,7 @@
   {
    "id": "427557",
    "name": "Chronolong крем дневной с фитоэстрогенами",
+   "name_oz": "Chronolong фитоэстрогенли кундузги крем",
    "price": 226000,
    "points": 28,
    "category": "beauty",
@@ -2694,6 +3057,7 @@
   {
    "id": "427558",
    "name": "Chronolong крем ночной c фитоэстрогенами",
+   "name_oz": "Chronolong фитоэстрогенли тунги крем",
    "price": 226000,
    "points": 28,
    "category": "beauty",
@@ -2703,6 +3067,7 @@
   {
    "id": "427559",
    "name": "Chronolong молочко для шеи и декольте с фитоэстрогенами",
+   "name_oz": "Chronolong бўйин ва декольте учун фитоэстрогенли сутча",
    "price": 226000,
    "points": 28,
    "category": "beauty",
@@ -2712,6 +3077,7 @@
   {
    "id": "430579",
    "name": "Гель для деликатного ухода с фитоэстрогенами",
+   "name_oz": "Фитоэстрогенли нозик парвариш гели",
    "price": 87000,
    "points": 10.5,
    "category": "beauty",
@@ -2721,6 +3087,7 @@
   {
    "id": "430578",
    "name": "Део-гель для интимной гигиены с фитоэстрогенами",
+   "name_oz": "Фитоэстрогенли интим гигиена део-гели",
    "price": 103000,
    "points": 12,
    "category": "beauty",
@@ -2730,6 +3097,7 @@
   {
    "id": "430580",
    "name": "Крем для рук с фитоэстрогенами",
+   "name_oz": "Фитоэстрогенли қўл креми",
    "price": 78000,
    "points": 9,
    "category": "beauty",
@@ -2739,87 +3107,106 @@
   {
    "id": "432404",
    "name": "MAGIC MOMENTS Гель для душа с ароматом шоколада и кокоса",
+   "name_oz": "MAGIC MOMENTS шоколад ва кокос ифорли душ гели",
    "price": 92000,
    "points": 10.5,
    "category": "beauty",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432404_ed33f615_fit_300_300.jpg"
   },
   {
    "id": "432405",
    "name": "MAGIC MOMENTS Крем-баттер для тела с ароматом шоколада и кокоса",
+   "name_oz": "MAGIC MOMENTS шоколад ва кокос ифорли тана учун крем-баттер",
    "price": 101000,
    "points": 10,
    "category": "beauty",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432405_8045b74d_fit_300_300.jpg"
   },
   {
    "id": "432406",
    "name": "MAGIC MOMENTS Скраб для тела с ароматом шоколада и кокоса",
+   "name_oz": "MAGIC MOMENTS шоколад ва кокос ифорли тана скраби",
    "price": 101000,
    "points": 10,
    "category": "beauty",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432406_0b262785_fit_300_300.jpg"
   },
   {
    "id": "432407",
    "name": "Мужская территория, гель для душа",
+   "name_oz": "«Эркаклар ҳудуди», душ гели",
    "price": 92000,
    "points": 10.5,
    "category": "beauty",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432407_79a8af68_fit_300_300.jpg"
   },
   {
    "id": "432408",
    "name": "Мужская территория, крем универсальный",
+   "name_oz": "«Эркаклар ҳудуди», универсал крем",
    "price": 92000,
    "points": 10.5,
    "category": "beauty",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432408_3c2dab6a_fit_300_300.jpg"
   },
   {
    "id": "432553",
    "name": "Набор «Очищение и комфорт»",
+   "name_oz": "«Тозалаш ва қулайлик» тўплами",
    "price": 346000,
    "points": 42,
    "category": "beauty",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432553_8fc14952_fit_300_300.jpg"
   },
   {
    "id": "432414",
    "name": "Набор «Черника и древесный уголь»",
+   "name_oz": "«Черника ва ёғоч кўмири» тўплами",
    "price": 103000,
    "points": 8,
    "category": "beauty",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432414_102a5e2b_fit_300_300.jpg"
   },
   {
    "id": "429833",
    "name": "Набор для здоровой улыбки «Сибирский прополис»",
+   "name_oz": "Соғлом табассум учун «Сибирь прополиси» тўплами",
    "price": 99000,
    "points": 8,
    "category": "beauty",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/429833_ac9cea33_fit_300_300.jpg"
   },
   {
    "id": "432677",
    "name": "Набор «Молодость и сияние»",
+   "name_oz": "«Ёшлик ва ёрқинлик» тўплами",
    "price": 556000,
    "points": 68,
    "category": "beauty",
    "series": "Мавсумий таклиф",
+   "series_ru": "Сезонное предложение",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/43/_resize/432677_c1d7d7a6_fit_300_300.jpg"
   },
   {
    "id": "429632",
    "name": "Антибактериальная зубная паста с энзимами для комплексного ухода и защиты от кариеса",
+   "name_oz": "Энзимли антибактериал тиш пастаси, комплекс парвариш ва кариесдан ҳимоя учун",
    "price": 61000,
    "points": 7,
    "category": "beauty",
@@ -2829,6 +3216,7 @@
   {
    "id": "429634",
    "name": "Антибактериальный ополаскиватель для комплексного ухода и свежести дыхания",
+   "name_oz": "Антибактериал оғиз чайқаш воситаси, комплекс парвариш ва нафас тозалиги учун",
    "price": 85000,
    "points": 8.5,
    "category": "beauty",
@@ -2838,6 +3226,7 @@
   {
    "id": "429633",
    "name": "Очищающая пенка для экспресс-гигиены полости рта и свежести дыхания",
+   "name_oz": "Оғиз бўшлиғи учун тозаловчи кўпик, тез гигиена ва нафас тозалиги учун",
    "price": 66000,
    "points": 8,
    "category": "beauty",
@@ -2847,6 +3236,7 @@
   {
    "id": "429631",
    "name": "Противовоспалительная зубная паста с энзимами для профилактики заболеваний пародонта",
+   "name_oz": "Энзимли яллиғланишга қарши тиш пастаси, пародонт касалликларининг олдини олиш учун",
    "price": 61000,
    "points": 7,
    "category": "beauty",
@@ -2856,6 +3246,7 @@
   {
    "id": "430025",
    "name": "Фитомыло для интимной гигиены",
+   "name_oz": "Интим гигиена учун фитосовун",
    "price": 103000,
    "points": 11.5,
    "category": "beauty",
@@ -2865,6 +3256,7 @@
   {
    "id": "429626",
    "name": "Крем для лица дневной с антиоксидантами SPF 30",
+   "name_oz": "Антиоксидантли кундузги юз креми SPF 30",
    "price": 137000,
    "points": 16,
    "category": "beauty",
@@ -2874,6 +3266,7 @@
   {
    "id": "429630",
    "name": "Маска отбеливающая c антиоксидантами",
+   "name_oz": "Антиоксидантли оқартирувчи маска",
    "price": 139000,
    "points": 17.4,
    "category": "beauty",
@@ -2883,6 +3276,7 @@
   {
    "id": "429624",
    "name": "Мицеллярная вода с антиоксидантами",
+   "name_oz": "Антиоксидантли мицелляр сув",
    "price": 100000,
    "points": 12,
    "category": "beauty",
@@ -2892,6 +3286,7 @@
   {
    "id": "430584",
    "name": "Пенка для интимной гигиены",
+   "name_oz": "Интим гигиена учун кўпик",
    "price": 92000,
    "points": 11,
    "category": "beauty",
@@ -2901,6 +3296,7 @@
   {
    "id": "429623",
    "name": "Пенка для умывания c антиоксидантами",
+   "name_oz": "Антиоксидантли ювиниш кўпиги",
    "price": 103000,
    "points": 12,
    "category": "beauty",
@@ -2910,6 +3306,7 @@
   {
    "id": "430582",
    "name": "Солнцезащитное молочко для тела SPF 30",
+   "name_oz": "Тана учун қуёшдан ҳимояловчи сутча SPF 30",
    "price": 259000,
    "points": 29.3,
    "category": "beauty",
@@ -2919,6 +3316,7 @@
   {
    "id": "430581",
    "name": "Солнцезащитный крем для лица SPF 50",
+   "name_oz": "Юз учун қуёшдан ҳимояловчи крем SPF 50",
    "price": 172000,
    "points": 21,
    "category": "beauty",
@@ -2928,6 +3326,7 @@
   {
    "id": "429625",
    "name": "Тоник для лица с антиоксидантами",
+   "name_oz": "Антиоксидантли юз тоники",
    "price": 100000,
    "points": 12,
    "category": "beauty",
@@ -2937,78 +3336,95 @@
   {
    "id": "429794",
    "name": "Бобы тонка и табак, парфюмированный крем для рук",
+   "name_oz": "Тонка дуккаклари ва тамаки, хушбўй қўл креми",
    "price": 57000,
    "points": 6.7,
    "category": "beauty",
    "series": "Парфюмированный уход",
+   "series_oz": "Хушбўй парвариш",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/429794_e0e55375_fit_300_300.jpg"
   },
   {
    "id": "429791",
    "name": "Бобы тонка и табак, парфюмированный крем для тела",
+   "name_oz": "Тонка дуккаклари ва тамаки, хушбўй тана креми",
    "price": 120000,
    "points": 13,
    "category": "beauty",
    "series": "Парфюмированный уход",
+   "series_oz": "Хушбўй парвариш",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/429791_859225b0_fit_300_300.jpg"
   },
   {
    "id": "429788",
    "name": "Бобы тонка и табак, парфюмированный скраб для тела",
+   "name_oz": "Тонка дуккаклари ва тамаки, хушбўй тана скраби",
    "price": 138000,
    "points": 15.5,
    "category": "beauty",
    "series": "Парфюмированный уход",
+   "series_oz": "Хушбўй парвариш",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/429788_2fbb457a_fit_300_300.jpg"
   },
   {
    "id": "429793",
    "name": "Ветивер и мускус, парфюмированный крем для рук",
+   "name_oz": "Ветивер ва мушк, хушбўй қўл креми",
    "price": 57000,
    "points": 6.7,
    "category": "beauty",
    "series": "Парфюмированный уход",
+   "series_oz": "Хушбўй парвариш",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/429793_104b11fb_fit_300_300.jpg"
   },
   {
    "id": "429790",
    "name": "Ветивер и мускус, парфюмированный крем для тела",
+   "name_oz": "Ветивер ва мушк, хушбўй тана креми",
    "price": 120000,
    "points": 13,
    "category": "beauty",
    "series": "Парфюмированный уход",
+   "series_oz": "Хушбўй парвариш",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/429790_c5a58ee2_fit_300_300.jpg"
   },
   {
    "id": "429787",
    "name": "Ветивер и мускус, парфюмированный скраб для тела",
+   "name_oz": "Ветивер ва мушк, хушбўй тана скраби",
    "price": 138000,
    "points": 15.5,
    "category": "beauty",
    "series": "Парфюмированный уход",
+   "series_oz": "Хушбўй парвариш",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/429787_fd957626_fit_300_300.jpg"
   },
   {
    "id": "429789",
    "name": "Нероли и бергамот, парфюмированный крем для тела",
+   "name_oz": "Нероли ва бергамот, хушбўй тана креми",
    "price": 120000,
    "points": 13,
    "category": "beauty",
    "series": "Парфюмированный уход",
+   "series_oz": "Хушбўй парвариш",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/429789_30cbb8bc_fit_300_300.jpg"
   },
   {
    "id": "429786",
    "name": "Нероли и бергамот, парфюмированный скраб для тела",
+   "name_oz": "Нероли ва бергамот, хушбўй тана скраби",
    "price": 138000,
    "points": 15.5,
    "category": "beauty",
    "series": "Парфюмированный уход",
+   "series_oz": "Хушбўй парвариш",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/42/_resize/429786_8150c0fc_fit_300_300.jpg"
   },
   {
    "id": "424407",
    "name": "Гель для душа (интенсивное увлажнение)",
+   "name_oz": "Душ гели (кучли намлаш)",
    "price": 99000,
    "points": 11.8,
    "category": "beauty",
@@ -3018,6 +3434,7 @@
   {
    "id": "424403",
    "name": "Гель для умывания (тонус и увлажнение)",
+   "name_oz": "Ювиниш гели (тонус ва намлаш)",
    "price": 85000,
    "points": 10.2,
    "category": "beauty",
@@ -3027,6 +3444,7 @@
   {
    "id": "424412",
    "name": "Кондиционер для волос (увлажнение и блеск)",
+   "name_oz": "Соч кондиционери (намлаш ва ялтироқлик)",
    "price": 103000,
    "points": 12.3,
    "category": "beauty",
@@ -3036,6 +3454,7 @@
   {
    "id": "424405",
    "name": "Крем для лица (лифтинг и увлажнение)",
+   "name_oz": "Юз креми (лифтинг ва намлаш)",
    "price": 125000,
    "points": 15.7,
    "category": "beauty",
@@ -3045,6 +3464,7 @@
   {
    "id": "424408",
    "name": "Крем для тела (увлажнение и упругость)",
+   "name_oz": "Тана креми (намлаш ва таранглик)",
    "price": 108000,
    "points": 12.9,
    "category": "beauty",
@@ -3054,6 +3474,7 @@
   {
    "id": "424406",
    "name": "Маска для лица (увлажнение и ровный тон)",
+   "name_oz": "Юз маскаси (намлаш ва текис ранг)",
    "price": 125000,
    "points": 15.7,
    "category": "beauty",
@@ -3063,6 +3484,7 @@
   {
    "id": "430737",
    "name": "Пудра энзимная для умывания",
+   "name_oz": "Ювиниш учун энзимли пудра",
    "price": 108000,
    "points": 12.9,
    "category": "beauty",
@@ -3072,6 +3494,7 @@
   {
    "id": "424410",
    "name": "Шампунь (увлажнение и объем)",
+   "name_oz": "Шампунь (намлаш ва ҳажм)",
    "price": 103000,
    "points": 12.3,
    "category": "beauty",
@@ -3081,6 +3504,7 @@
   {
    "id": "427778",
    "name": "Пептидный гель для роста и фиксации бровей",
+   "name_oz": "Қошни ўстириш ва шакл бериш учун пептидли гель",
    "price": 85000,
    "points": 10,
    "category": "beauty",
@@ -3090,6 +3514,7 @@
   {
    "id": "410054",
    "name": "Спортивный восстанавливающий гель",
+   "name_oz": "Спорт учун тикловчи гель",
    "price": 163000,
    "points": 19.5,
    "category": "sport",
@@ -3099,100 +3524,122 @@
   {
    "id": "415535",
    "name": "«Живокост», восстанавливающий бальзам форте (без коробки)",
+   "name_oz": "«Живокост», тикловчи бальзам форте (қутисиз)",
    "price": 61000,
    "points": 7.3,
    "category": "health",
    "series": "Сибирские бальзамы",
+   "series_oz": "Сибирь бальзамлари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/41/_resize/415535_new_236f2fb0_fit_300_300.jpg"
   },
   {
    "id": "414328",
    "name": "«Уян Номо», бальзам для тела",
+   "name_oz": "«Уян Номо», тана бальзами",
    "price": 61000,
    "points": 7.3,
    "category": "health",
    "series": "Сибирские бальзамы",
+   "series_oz": "Сибирь бальзамлари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/41/_resize/414328_wb_6cb625de_fit_300_300.png"
   },
   {
    "id": "409066",
    "name": "Бальзам широкого спектра действия «Корень»",
+   "name_oz": "«Корень» (Илдиз), кенг таъсирли бальзам",
    "price": 95000,
    "points": 10.7,
    "category": "health",
    "series": "Сибирские бальзамы",
+   "series_oz": "Сибирь бальзамлари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/40/_resize/409066_0560d533_fit_300_300.png"
   },
   {
    "id": "409069",
    "name": "Бальзам-флорасептик «Эльбэшэн»",
+   "name_oz": "«Эльбэшэн» бальзам-флорасептик",
    "price": 76000,
    "points": 8.8,
    "category": "health",
    "series": "Сибирские бальзамы",
+   "series_oz": "Сибирь бальзамлари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/40/_resize/409096_cfec7cdb_fit_300_300.png"
   },
   {
    "id": "416558",
    "name": "Восстанавливающий бальзам",
+   "name_oz": "Тикловчи бальзам",
    "price": 61000,
    "points": 7.3,
    "category": "health",
    "series": "Сибирские бальзамы",
+   "series_oz": "Сибирь бальзамлари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/41/_resize/416558_6574c042_fit_300_300.png"
   },
   {
    "id": "417706",
    "name": "Восстанавливающий гель с пантенолом",
+   "name_oz": "Пантенолли тикловчи гель",
    "price": 76000,
    "points": 8.8,
    "category": "health",
    "series": "Сибирские бальзамы",
+   "series_oz": "Сибирь бальзамлари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/41/_resize/417706_a741e157_fit_300_300.png"
   },
   {
    "id": "402692",
    "name": "Живокост. Бальзам с экстрактом окопника, глюкозамином и хондроитином",
+   "name_oz": "Живокост. Окопник экстракти, глюкозамин ва хондроитинли бальзам",
    "price": 61000,
    "points": 7.3,
    "category": "health",
    "series": "Сибирские бальзамы",
+   "series_oz": "Сибирь бальзамлари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/40/_resize/402692_new_8eda4b9c_fit_300_300.jpg"
   },
   {
    "id": "416559",
    "name": "Тонизирующий крем для ног",
+   "name_oz": "Оёқлар учун тонусловчи крем",
    "price": 113000,
    "points": 13,
    "category": "health",
    "series": "Сибирские бальзамы",
+   "series_oz": "Сибирь бальзамлари",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/41/_resize/416559_6f8e1e79_fit_300_300.png"
   },
   {
    "id": "108438",
    "name": "Ланъярд для телефона",
+   "name_oz": "Телефон учун тасма",
    "price": 100000,
    "points": 0,
    "category": "other",
    "series": "Аксессуарлар",
+   "series_ru": "Аксессуары",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108438_d111277d_fit_300_300.jpg"
   },
   {
    "id": "108437",
    "name": "Таблетница, 8 отделений",
+   "name_oz": "Дори қутиси, 8 бўлимли",
    "price": 40000,
    "points": 0,
    "category": "other",
    "series": "Аксессуарлар",
+   "series_ru": "Аксессуары",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108437_b16e4cf4_fit_300_300.jpg"
   },
   {
    "id": "108439",
    "name": "Шейкер, 400 мл",
+   "name_oz": "Шейкер, 400 мл",
    "price": 60000,
    "points": 0,
    "category": "other",
    "series": "Аксессуарлар",
+   "series_ru": "Аксессуары",
    "photo": "https://static.siberianhealth.com/public/projects/shopen/images/10/_resize/108439_aae19267_fit_300_300.jpg"
   }
  ]

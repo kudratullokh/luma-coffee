@@ -198,8 +198,8 @@ html.dark .meter{background:rgba(126,208,216,.16)}
   <header class="band">
     <div class="in">
       <div class="titles">
-        <h1 data-t="title">Siberian каталог</h1>
-        <p id="sub">Маҳсулотлар юкланяпти…</p>
+        <h1 data-t="title">Siberian каталоги</h1>
+        <p id="sub">Маҳсулотлар юкланмоқда…</p>
       </div>
       <button class="langbtn" id="langBtn" data-t-aria="langAria" aria-label="Тил"><span id="langCode">Ўз</span></button>
       <button class="cartbtn" id="cartBtn" data-t-aria="cart" aria-label="Сават">
@@ -221,13 +221,13 @@ html.dark .meter{background:rgba(126,208,216,.16)}
     <div class="promos" id="promos">
       <button class="promo reg" id="promoReg">
         <b data-t="promoReg">15% гача кешбэк</b>
-        <span data-t="promoRegText">Бепул рўйхатдан ўтинг — ҳар харидда пул қайтади</span>
+        <span data-t="promoRegText">Бепул рўйхатдан ўтинг — ҳар бир хариддан пулнинг бир қисми қайтади</span>
         <em data-t="more">Батафсил</em>
         <svg class="art" viewBox="0 0 100 100" aria-hidden="true"><path d="M94 18C70 30 52 46 40 70" stroke="#1C1206" stroke-opacity=".25" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="#B84E00" fill-opacity=".5"><circle cx="78" cy="30" r="8"/><circle cx="64" cy="40" r="9"/><circle cx="82" cy="47" r="8.5"/><circle cx="56" cy="56" r="8"/><circle cx="70" cy="60" r="9.5"/><circle cx="48" cy="72" r="8"/><circle cx="62" cy="77" r="8.5"/><circle cx="86" cy="64" r="7.5"/></g><g fill="#fff" fill-opacity=".45"><circle cx="75" cy="27" r="2"/><circle cx="61" cy="37" r="2.2"/><circle cx="67" cy="57" r="2.3"/><circle cx="45" cy="69" r="2"/></g></svg>
       </button>
       <div class="promo ship">
-        <b data-t="promoShip">Бепул етказиш</b>
-        <span data-t="promoShipText">Тошкентда 300 000 сўмдан, вилоятларга 700 000 сўмдан</span>
+        <b data-t="promoShip">Бепул етказиб бериш</b>
+        <span data-t="promoShipText">Тошкентда 300 000 сўмлик, вилоятларда 700 000 сўмлик хариддан бошлаб</span>
         <svg class="art" viewBox="0 0 100 100" aria-hidden="true" fill="none" stroke="#14687A" stroke-opacity=".35" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 38h44v34H14z"/><path d="M58 50h16l12 12v10H58"/><circle cx="30" cy="76" r="7"/><circle cx="74" cy="76" r="7"/></svg>
       </div>
     </div>
@@ -265,7 +265,7 @@ html.dark .meter{background:rgba(126,208,216,.16)}
         <p data-t="regcta">Рўйхатдан ўтмаганмисиз? Бепул рўйхатдан ўтинг, кешбэк ҳисобингизга тушади.</p>
         <button id="regBtn" data-t="regBtn">Рўйхатдан ўтиш</button>
       </div>
-      <p class="note" style="margin:12px 18px 0" data-t="orderNote">Буюртмадан кейин консультант боғланиб, нарх ва етказишни тасдиқлайди.</p>
+      <p class="note" style="margin:12px 18px 0" data-t="orderNote">Буюртмадан кейин консультант сиз билан боғланиб, нарх ва етказиб беришни тасдиқлайди.</p>
     </div>
   </main>
 </section>
@@ -300,31 +300,31 @@ const LANGS = {uz: ["Oʻzbekcha", "Oʻz", "uz-Latn"], oz: ["Ўзбекча", "Ў
 const LANG_TITLE = "Tilni tanlang · Тилни танланг · Выберите язык";
 const STR = {
   oz: {
-    title: "Siberian каталог", loading: "Маҳсулотлар юкланяпти…", langAria: "Тил", cart: "Сават",
+    title: "Siberian каталоги", loading: "Маҳсулотлар юкланмоқда…", langAria: "Тил", cart: "Сават",
     search: "Қидириш", searchPh: "Маҳсулот номи ёки коди", clear: "Тозалаш", sections: "Бўлимлар", series: "Сериялар",
-    promoReg: "{max}% гача кешбэк", promoRegText: "Бепул рўйхатдан ўтинг — ҳар харидда пул қайтади", more: "Батафсил",
-    promoShip: "Бепул етказиш", promoShipText: "Тошкентда {t} сўмдан, вилоятларга {r} сўмдан",
+    promoReg: "{max}% гача кешбэк", promoRegText: "Бепул рўйхатдан ўтинг — ҳар бир хариддан пулнинг бир қисми қайтади", more: "Батафсил",
+    promoShip: "Бепул етказиб бериш", promoShipText: "Тошкентда {t} сўмлик, вилоятларда {r} сўмлик хариддан бошлаб",
     back: "Орқага", delivery: "Етказиб бериш", tashkent: "Тошкент", region: "Вилоят",
     regcta: "Рўйхатдан ўтмаганмисиз? Бепул рўйхатдан ўтинг, кешбэк ҳисобингизга тушади.", regBtn: "Рўйхатдан ўтиш",
-    orderNote: "Буюртмадан кейин консультант боғланиб, нарх ва етказишни тасдиқлайди.",
+    orderNote: "Буюртмадан кейин консультант сиз билан боғланиб, нарх ва етказиб беришни тасдиқлайди.",
     cur: "сўм", pts: "{n} балл", items: "{n} та маҳсулот", count: "{n} та",
-    sub: "{items} · нархлар {date} ҳолатига",
-    foot: "Мустақил консультант каталоги. Нархлар Siberian Wellness Ўзбекистон прайс-листидан олинган ({date}), ўзгариши мумкин. Расмлар — uz.siberianhealth.com сайтидан.",
+    sub: "{items} · нархлар {date} ҳолатига кўра",
+    foot: "Мустақил консультант каталоги. Нархлар Siberian Wellness Ўзбекистон нархлар рўйхатидан олинган ({date}) ва ўзгариши мумкин. Расмлар uz.siberianhealth.com сайтидан олинган.",
     loadFail: "Каталогни юклаб бўлмади", loadFailHint: "Интернетни текшириб, каталогни қайта очинг.",
-    all: "Ҳаммаси", allSeries: "Барчаси", allN: "Ҳаммаси {n}",
+    all: "Ҳаммаси", allSeries: "Ҳаммаси", allN: "Ҳаммаси ({n})",
     toCart: "Саватга", toCartBig: "Саватга қўшиш", dec: "Камайтириш", inc: "Кўпайтириш",
     searchTitle: "Қидирув", notFound: "«{q}» бўйича ҳеч нарса топилмади. Бошқа сўз ёки маҳсулот кодини ёзиб кўринг.",
     cartEmptySub: "Ҳали бўш", cartEmpty: "Сават бўш. Каталогдан маҳсулот танланг.",
-    toFree: "Бепул етказишгача яна {sum} сўмлик маҳсулот қўшинг.", freeShip: "Бу буюртма учун етказиш бепул.",
-    goods: "Маҳсулотлар, {n} та", shipping: "Етказиш", free: "бепул", total: "Жами",
-    cbThis: "Бу харид <b>{pts}</b>.", cbLevel: "Рўйхатдан ўтган мижоз бунинг учун <b>{p}% кешбэк</b> олади.",
-    cbNone: "Ойлик харид {min} баллдан ошса, рўйхатдан ўтган мижоз кешбэк олади.", cbNext: "{p}% учун яна {pts}.",
+    toFree: "Етказиб бериш бепул бўлиши учун яна {sum} сўмлик маҳсулот қўшинг.", freeShip: "Бу буюртмани етказиб бериш бепул.",
+    goods: "Маҳсулотлар, {n} та", shipping: "Етказиб бериш", free: "бепул", total: "Жами",
+    cbThis: "Бу харид учун <b>{pts}</b> берилади.", cbLevel: "Рўйхатдан ўтган мижоз бунинг учун <b>{p}% кешбэк</b> олади.",
+    cbNone: "Ойлик харид {min} баллдан ошса, рўйхатдан ўтган мижоз кешбэк олади.", cbNext: "{p}% кешбэк учун яна {pts} керак.",
     mainCart: "Сават · {n} та · {sum} сўм", mainOrder: "Буюртма бериш · {sum} сўм",
     openInBot: "Буюртма бериш учун каталогни ботдаги «Каталог» тугмасидан очинг.",
-    code: "код {id}", hint: "Рўйхатдан ўтган мижоз ойлик харидига {p}% гача кешбэк олади.", ask: "Консультантдан сўраш",
+    code: "код {id}", hint: "Рўйхатдан ўтган мижоз ойлик харидлари учун {p}% гача кешбэк олади.", ask: "Консультантдан сўраш",
     cbTitle: "Кешбэк қандай ишлайди", cbSub: "Рўйхатдан ўтиш бепул, ҳеч қандай мажбурият йўқ.",
     step1: "Шу ҳавола орқали бепул рўйхатдан ўтинг.",
-    step2: "Маҳсулотларни шу ерда ёки Buy Siberian иловасида буюртма қилинг.",
+    step2: "Маҳсулотларга шу ерда ёки Buy Siberian иловасида буюртма беринг.",
     step3: "Ой давомидаги харидларингиз баллари жамланади ва пулнинг бир қисми ҳисобингизга қайтади.",
     fromPts: "{n} баллдан", regFree: "Бепул рўйхатдан ўтиш"
   },
@@ -386,6 +386,8 @@ function toLatin(text) {
     if (low === "е") {
       const wordStart = !prev || !(isLetter(prev) || "ʼ'".includes(prev));
       lat = wordStart || "аеёиоуэюяўъь".includes(prev.toLowerCase()) ? "ye" : "e";
+    } else if (low === "ц") {
+      lat = prev && "аеёиоуэюяў".includes(prev.toLowerCase()) ? "ts" : "s";
     } else if (low in LAT) lat = LAT[low];
     else return ch;
     if (ch !== low && lat) {
@@ -419,6 +421,29 @@ function t(key, v) {
 function catName(c) {
   const name = (LANG === "ru" ? CAT_NAMES.ru : CAT_NAMES.oz)[c] || CATS[c] || c;
   return LANG === "uz" ? toLatin(name) : name;
+}
+/* Маҳсулот номи: ru — асл (русча), oz — name_oz, uz — name_oz лотинда. Серия номи ҳам шундай. */
+const LAT_CACHE = new Map();
+function lat(s) { s = String(s || ""); if (!LAT_CACHE.has(s)) LAT_CACHE.set(s, toLatin(s)); return LAT_CACHE.get(s); }
+function pname(p) {
+  if (LANG === "ru") return p.name;
+  const oz = p.name_oz || p.name;
+  return LANG === "uz" ? lat(oz) : oz;
+}
+let SERIES_TR = {};
+function seriesName(s) {
+  const tr = SERIES_TR[s] || {};
+  if (LANG === "ru") return tr.ru || s;
+  return LANG === "uz" ? lat(tr.oz || s) : (tr.oz || s);
+}
+const fold = s => String(s || "").toLowerCase().replace(/[ʻʼ'`‘’]/g, "").replace(/ё/g, "е");
+function haystack(p) {
+  if (!p._q) {
+    const tr = SERIES_TR[p.series] || {};
+    p._q = fold([p.id, p.name, p.name_oz, lat(p.name_oz || p.name), lat(p.name), p.series, tr.oz, tr.ru, lat(tr.oz || p.series)]
+      .filter(Boolean).join(" | "));
+  }
+  return p._q;
 }
 
 let DATA = null, CATS = {}, byId = {}, failed = false;
@@ -507,7 +532,10 @@ function init() {
   $("#content").innerHTML = `<div class="grid">${Array.from({length: 4}, () => '<div class="card skel"><div class="ph"></div><div class="sk"></div><div class="sk" style="width:60%"></div></div>').join("")}</div>`;
   fetch("products.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
     DATA = d; CATS = d.categories || {};
-    d.products.forEach(p => byId[p.id] = p);
+    d.products.forEach(p => {
+      byId[p.id] = p;
+      if (p.series && (p.series_oz || p.series_ru)) SERIES_TR[p.series] = {oz: p.series_oz, ru: p.series_ru};
+    });
     Object.keys(cart).forEach(id => { if (!byId[id]) delete cart[id]; });
     paintMeta(); renderCats(); render(); updateMain();
   }).catch(() => { failed = true; paintMeta(); render(); });
@@ -526,7 +554,7 @@ function renderCats() {
   const names = state.cat === "all" || state.q.trim() ? [] : [...new Set(inCat(state.cat).map(p => p.series).filter(Boolean))];
   box.hidden = names.length < 2;
   box.innerHTML = names.length < 2 ? "" : [`<button class="chip" data-series="" aria-pressed="${!state.series}">${esc(t("allSeries"))}</button>`]
-    .concat(names.map(s => `<button class="chip" data-series="${esc(s)}" aria-pressed="${state.series === s}">${esc(s)}</button>`)).join("");
+    .concat(names.map(s => `<button class="chip" data-series="${esc(s)}" aria-pressed="${state.series === s}">${esc(seriesName(s))}</button>`)).join("");
 }
 
 function control(p, big) {
@@ -537,16 +565,17 @@ function control(p, big) {
 
 function card(p) {
   return `<article class="card">
-    <button class="ph${p.photo ? "" : " noimg"}" data-open="${esc(p.id)}" aria-label="${esc(p.name)}">${img(p.photo)}<span class="pts">${esc(P(p.points))}</span></button>
+    <button class="ph${p.photo ? "" : " noimg"}" data-open="${esc(p.id)}" aria-label="${esc(pname(p))}">${img(p.photo)}<span class="pts">${esc(P(p.points))}</span></button>
     <div class="body">
       <div class="price">${money(p.price)} <small>${esc(t("cur"))}</small></div>
-      <button class="name" data-open="${esc(p.id)}">${esc(p.name)}</button>
+      <button class="name" data-open="${esc(p.id)}">${esc(pname(p))}</button>
       <div class="ctl" data-ctl="${esc(p.id)}">${control(p)}</div>
     </div></article>`;
 }
 
-function matches(p, q) {
-  return p.name.toLowerCase().includes(q) || String(p.id).toLowerCase().includes(q) || (p.series || "").toLowerCase().includes(q);
+function matches(p, q) {  // ҳар бир сўз номнинг бирор тилдаги ёзувида бўлсин
+  const h = haystack(p);
+  return fold(q).split(/\s+/).filter(Boolean).every(w => h.includes(w));
 }
 
 function render() {
@@ -568,7 +597,7 @@ function render() {
     }).join("");
   } else {
     const items = inCat(state.cat).filter(p => !state.series || p.series === state.series);
-    html = `<div class="sec"><h2>${esc(state.series || catName(state.cat))}<small>${esc(t("count", {n: items.length}))}</small></h2></div><div class="grid">${items.map(card).join("")}</div>`;
+    html = `<div class="sec"><h2>${esc(state.series ? seriesName(state.series) : catName(state.cat))}<small>${esc(t("count", {n: items.length}))}</small></h2></div><div class="grid">${items.map(card).join("")}</div>`;
   }
   $("#content").innerHTML = html;
   $("#promos").hidden = !!q || state.cat !== "all";
@@ -608,7 +637,7 @@ function renderCart() {
   }
   $("#lines").innerHTML = ids.map(id => { const p = byId[id];
     return `<div class="line"><span class="thumb${p.photo ? "" : " noimg"}">${img(p.photo)}</span>
-      <div class="info"><p>${esc(p.name)}</p><b>${esc(M(p.price * cart[id]))}</b><small>${esc(M(p.price))} · ${esc(P(p.points))}</small></div>
+      <div class="info"><p>${esc(pname(p))}</p><b>${esc(M(p.price * cart[id]))}</b><small>${esc(M(p.price))} · ${esc(P(p.points))}</small></div>
       <div data-ctl="${esc(id)}">${control(p)}</div></div>`; }).join("");
   $("#dnote").textContent = tt.delivery ? t("toFree", {sum: money(tt.toFree)}) : t("freeShip");
   $("#sum").innerHTML = `<div><span>${esc(t("goods", {n: tt.count}))}</span><span>${esc(M(tt.sum))}</span></div>
@@ -675,8 +704,8 @@ function openProduct(id) {
   const p = byId[id]; if (!p) return;
   const nextLevel = LEVELS[LEVELS.length - 1][1];
   openSheet(`<div class="hero${p.photo ? "" : " noimg"}">${img(p.photo, true)}</div>
-    <h3>${esc(p.name)}</h3>
-    <p class="meta">${p.series ? esc(p.series) + " · " : ""}${esc(t("code", {id: p.id}))}</p>
+    <h3>${esc(pname(p))}</h3>
+    <p class="meta">${p.series ? esc(seriesName(p.series)) + " · " : ""}${esc(t("code", {id: p.id}))}</p>
     <div class="prow"><div class="price">${money(p.price)} <small>${esc(t("cur"))}</small></div><span class="pts">${esc(P(p.points))}</span></div>
     <button class="hint" data-ref>${ICON.gift}<span>${esc(t("hint", {p: nextLevel}))} <u>${esc(t("regBtn"))}</u></span></button>
     <div class="btns"><div data-ctl="${esc(p.id)}" data-big="1">${control(p, true)}</div>${canSend ? `<button class="ghost" data-ask="${esc(p.id)}">${esc(t("ask"))}</button>` : ""}</div>`, id);
