@@ -256,6 +256,7 @@ html.dark .meter{background:rgba(126,208,216,.16)}
         <div class="seg" role="group" aria-label="Етказиб бериш" data-t-aria="delivery">
           <button id="rT" aria-pressed="true" data-t="tashkent">Тошкент</button>
           <button id="rR" aria-pressed="false" data-t="region">Вилоят</button>
+          <button id="rS" aria-pressed="false" data-t="store" hidden>Дўкондан</button>
         </div>
         <p class="note" id="dnote"></p>
       </div>
@@ -282,7 +283,8 @@ const params = new URLSearchParams(location.search);
 const DEFAULT_REF = "https://uz.siberianhealth.com/ru/shop/user/registration/PRIVILEGED_CLIENT/?referral=2626230330";
 const REF = safeRef(params.get("ref"));
 const CAT_ORDER = ["health", "beauty", "parfum", "sport", "other"];
-const DELIVERY = {tashkent: {free: 300000, fee: 20000}, region: {free: 700000, fee: 30000}};
+const DELIVERY = {tashkent: {free: 300000, fee: 20000}, region: {free: 700000, fee: 30000}, store: {free: 0, fee: 0}};
+const PICKUP = params.get("pickup") === "1";  // бот: дўкон манзили ёзилган — «Дўкондан олиш» ҳам бор
 const LEVELS = [[30, 5], [50, 10], [100, 15]];
 const HOME_PER_CAT = 6;
 const BAIKAL = "#0C4A57";
@@ -317,6 +319,7 @@ const STR = {
     cartEmptySub: "Ҳали бўш", cartEmpty: "Сават бўш. Каталогдан маҳсулот танланг.",
     toFree: "Етказиб бериш бепул бўлиши учун яна {sum} сўмлик маҳсулот қўшинг.", freeShip: "Бу буюртмани етказиб бериш бепул.",
     goods: "Маҳсулотлар, {n} та", shipping: "Етказиб бериш", free: "бепул", total: "Жами",
+    store: "Дўкондан", storeRow: "Дўкондан олиш", pickupNote: "Буюртмани дўкондан ўзингиз олиб кетасиз — етказиб бериш ҳақи олинмайди.",
     cbThis: "Бу харид учун <b>{pts}</b> берилади.", cbLevel: "Рўйхатдан ўтган мижоз бунинг учун <b>{p}% кешбэк</b> олади.",
     cbNone: "Ойлик харид {min} баллдан ошса, рўйхатдан ўтган мижоз кешбэк олади.", cbNext: "{p}% кешбэк учун яна {pts} керак.",
     mainCart: "Сават · {n} та · {sum} сўм", mainOrder: "Буюртма бериш · {sum} сўм",
@@ -347,6 +350,7 @@ const STR = {
     cartEmptySub: "Пока пусто", cartEmpty: "Корзина пуста. Выберите товары в каталоге.",
     toFree: "Добавьте товаров ещё на {sum} сум — и доставка будет бесплатной.", freeShip: "Доставка этого заказа бесплатная.",
     goods: "Товары, {n} шт.", shipping: "Доставка", free: "бесплатно", total: "Итого",
+    store: "Самовывоз", storeRow: "Самовывоз", pickupNote: "Заберёте заказ сами из магазина — доставку оплачивать не нужно.",
     cbThis: "Эта покупка — <b>{pts}</b>.", cbLevel: "Зарегистрированный клиент получит за неё <b>кэшбэк {p}%</b>.",
     cbNone: v => `Если покупки за месяц превысят ${v.min} ${ruPts(v.min)}, зарегистрированный клиент получит кэшбэк.`,
     cbNext: "До {p}% осталось {pts}.",
@@ -639,9 +643,10 @@ function renderCart() {
     return `<div class="line"><span class="thumb${p.photo ? "" : " noimg"}">${img(p.photo)}</span>
       <div class="info"><p>${esc(pname(p))}</p><b>${esc(M(p.price * cart[id]))}</b><small>${esc(M(p.price))} · ${esc(P(p.points))}</small></div>
       <div data-ctl="${esc(id)}">${control(p)}</div></div>`; }).join("");
-  $("#dnote").textContent = tt.delivery ? t("toFree", {sum: money(tt.toFree)}) : t("freeShip");
+  const store = state.region === "store";
+  $("#dnote").textContent = store ? t("pickupNote") : tt.delivery ? t("toFree", {sum: money(tt.toFree)}) : t("freeShip");
   $("#sum").innerHTML = `<div><span>${esc(t("goods", {n: tt.count}))}</span><span>${esc(M(tt.sum))}</span></div>
-    <div><span>${esc(t("shipping"))}</span><span>${esc(tt.delivery ? M(tt.delivery) : t("free"))}</span></div>
+    <div><span>${esc(t(store ? "storeRow" : "shipping"))}</span><span>${esc(tt.delivery ? M(tt.delivery) : t("free"))}</span></div>
     <div class="total"><span>${esc(t("total"))}</span><span>${esc(M(tt.total))}</span></div>`;
   const level = LEVELS.filter(([p]) => tt.points >= p).pop();
   const next = LEVELS.find(([p]) => tt.points < p);
@@ -686,7 +691,7 @@ function mainAction() {
   const items = Object.entries(cart).filter(([id]) => byId[id]).map(([id, n]) => [id, n]);
   if (!items.length) return;
   if (!canSend) { toast(t("openInBot")); return; }
-  const payload = JSON.stringify({t: "order", r: state.region, items});
+  const payload = JSON.stringify({t: "order", r: state.region, p: PICKUP ? 1 : 0, items});
   cart = {}; save();
   tg.sendData(payload);
 }
@@ -751,8 +756,16 @@ $("#backBtn").addEventListener("click", goBack);
 $("#promoReg").addEventListener("click", openCashback);
 $("#regBtn").addEventListener("click", openRef);
 $("#barBtn").addEventListener("click", mainAction);
-$("#rT").onclick = () => { state.region = "tashkent"; $("#rT").setAttribute("aria-pressed", "true"); $("#rR").setAttribute("aria-pressed", "false"); renderCart(); updateMain(); };
-$("#rR").onclick = () => { state.region = "region"; $("#rR").setAttribute("aria-pressed", "true"); $("#rT").setAttribute("aria-pressed", "false"); renderCart(); updateMain(); };
+const REGION_BUTTONS = {tashkent: "#rT", region: "#rR", store: "#rS"};
+function setRegion(region) {
+  state.region = region;
+  Object.entries(REGION_BUTTONS).forEach(([r, sel]) => $(sel).setAttribute("aria-pressed", String(r === region)));
+  renderCart(); updateMain();
+}
+$("#rT").onclick = () => setRegion("tashkent");
+$("#rR").onclick = () => setRegion("region");
+$("#rS").onclick = () => setRegion("store");
+$("#rS").hidden = !PICKUP;
 init();
 </script>
 </body>
