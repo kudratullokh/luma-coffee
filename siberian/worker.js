@@ -30,7 +30,7 @@
 //   Instagram ҳаволалари: ?start=biz_… — тўғри бизнесга, ?start=shop_… — тўғри харидга. Тақдимот: группада /biznes.
 
 const TEXTS = {"OZ":{"BTN_PRODUCTS":"Маҳсулотлар","BTN_CATALOG":"Каталог","BTN_DISCOUNT":"Кешбэк билан харид","BTN_ORDER":"Буюртма бериш","BTN_DELIVERY":"Етказиб бериш","BTN_BUSINESS":"Бизнес имконияти","BTN_CONSULTANT":"Консультант","BTN_LANG":"🌐 Тил","BTN_SEND_PHONE":"Рақамимни юбориш","BTN_SKIP":"Ўтказиб юбориш","BTN_YES":"Ҳа","BTN_NO":"Йўқ","CMD_START":"Бош меню","CMD_LANG":"Тилни ўзгартириш","LANG_SAVED":"Тайёр, энди ўзбекча гаплашамиз.","CATEGORIES":{"health":"Саломатлик","beauty":"Гўзаллик","parfum":"Парфюм","sport":"Спорт","other":"Бошқа"},"WELCOME":"Ассалому алайкум! Мен {name}, Siberian Wellness компаниясининг мустақил консультантиман.\nМаҳсулот танлашга ёрдам бераман ва кешбэк билан харид қилишни кўрсатаман. Нимадан бошлаймиз?","WELCOME_ANON":"Ассалому алайкум! Мен Siberian Wellness маҳсулотлари бўйича мустақил консультантман.\nМаҳсулот танлашга ёрдам бераман ва кешбэк билан харид қилишни кўрсатаман. Нимадан бошлаймиз?","CHOOSE_CATEGORY":"Қайси бўлим қизиқтиради?","HEALTH_NOTE":"Бу маҳсулотлар дори эмас. Касаллигингиз бўлса, шифокор билан маслаҳатлашинг.","CATEGORY_EMPTY":"Бу бўлимга маҳсулотлар тез орада қўшилади. Саволингиз бўлса, «Консультант» тугмасини босинг.","PRODUCT_CARD":"<b>{name}</b>\n{description}\n\nНарх: {price}\nБалл: {points}","CATEGORY_MORE":"Бу бўлимда яна {count} та маҳсулот бор.","CATEGORY_MORE_APP":"Бу бўлимда яна {count} та маҳсулот бор — ҳаммаси пастдаги «Каталог» тугмасида.","BTN_MORE":"Яна {count} тасини кўрсатиш","BTN_BUY_WITH_DISCOUNT":"Кешбэк билан олиш","BTN_HELP_CHOOSE":"Менга мосини танлаб беринг","CURRENCY":"сўм","HOURS":"соат {start}–{end} оралиғида","HOURS_ANY":"иш вақтида","DISCOUNT_INFO":"Рўйхатдан ўтиш бепул. Ойлик харидингиз 30 баллдан ошса — 5%, 50 баллдан ошса — 10%, 100 баллдан ошса — 15% кешбэк оласиз.","DISCOUNT_STEPS":"1) «Рўйхатдан ўтиш» тугмасини босиб, маълумотларингизни киритинг.\n2) Кейин «Рўйхатдан ўтдим» тугмасини босинг.","REF_LINK_MISSING":"Рўйхатдан ўтиш ҳаволаси ҳали қўшилмаган. «Консультант» тугмасини босиб ёзинг — ёрдам берамиз.","BTN_REGISTER":"Рўйхатдан ўтиш","BTN_REGISTERED":"Рўйхатдан ўтдим","REGISTERED":"Табриклайман! Энди Buy Siberian иловасини юклаб олинг ва шу логин билан киринг. Иловани App Store ёки Google Play дўконидан «Buy Siberian» деб қидириб топасиз.\nБиринчи буюртмангизда ёрдам берамиз.","ASK_PHONE":"Консультант сиз билан боғланиши учун телефон рақамингизни юборинг (пастдаги тугма).","ASK_PHONE_AGAIN":"Пастдаги «Рақамимни юбориш» тугмасини босинг ёки рақамни +998... шаклида ёзинг.","THANKS_MENU":"Раҳмат! Бош меню пастда.","ASK_REMINDERS":"Ойида бир марта харид ҳақида эслатиб турайми?","REMINDERS_ON":"Яхши, ойида бир марта эслатаман.","REMINDERS_OFF":"Хўп, эслатма юборилмайди.","DELIVERY":"<b>Етказиб бериш</b>\nОнлайн буюртмаларни Yandex курьери орқали етказиб берамиз.\nТошкент: 300 000 сўмлик хариддан бошлаб бепул, ундан кам бўлса — 20 000 сўм.\nВилоятлар: 700 000 сўмлик хариддан бошлаб бепул, ундан кам бўлса — 30 000 сўм.","BUSINESS":"Бизнес-ҳамкор ўз харидидан ва мижозларининг харидидан кешбэк олади, жамоаси ўсса — гуруҳ бонусини ҳам олади.\nДаромад сотув ҳажмига боғлиқ ва кафолатланмайди.","BTN_BIZ_TALK":"Батафсил суҳбат","BTN_BIZ_JOIN":"Ҳамкор бўламан","BIZ_TALK_ASK":"Исмингиз ва қулай вақтни ёзинг — маркетинг режасини батафсил тушунтираман.","BIZ_TALK_DONE":"Раҳмат! Тез орада боғланаман.","BIZ_JOIN":"Бизнес-ҳамкор сифатида рўйхатдан ўтиш учун тугмани босинг. Рўйхатдан ўтгач, бошланғич қўлланмани юбораман.","BIZ_JOIN_NO_LINK":"Ҳавола тез орада қўшилади — консультант сиз билан ўзи боғланади.","BTN_BIZ_REGISTER":"Ҳамкор сифатида рўйхатдан ўтиш","CONSULTANT_ASK":"Саволингизни ёзинг, {hours} жавоб берамиз.","ASK_ABOUT_PRODUCT":"«{product}» ҳақида саволингизни ёзинг, {hours} жавоб берамиз.","QUESTION_SENT":"Саволингиз консультантга юборилди. Жавоб шу ерга келади.","TEXT_PLEASE":"Илтимос, матн билан ёзинг.","ORDER_ASK_ITEMS":"Қайси маҳсулотлар ва нечтадан керак? Ёзиб юборинг.","ORDER_ASK_PHONE":"Телефон рақамингизни юборинг (пастдаги тугма).","ORDER_ASK_ADDRESS":"Етказиб бериш манзилини ёзинг: шаҳар ёки туман, кўча, уй.","ORDER_ASK_PAYMENT":"Қандай тўлайсиз?","PAYMENTS":{"click":"Click","payme":"Payme","cash":"Нақд пул"},"REGIONS":{"tashkent":"Тошкент","region":"вилоят"},"APP_ORDER_SUMMARY":"<b>Буюртмангиз:</b>\n{lines}\n\nМаҳсулотлар: {total} сўм, {points} балл\nЕтказиб бериш ({region}): {delivery}\n<b>Жами: {grand} сўм</b>","APP_ORDER_LINE":"{name} × {qty} — {sum} сўм","APP_DELIVERY_FREE":"бепул","APP_ORDER_EMPTY":"Сават бўш экан. Каталогдан маҳсулот танланг.","ORDER_DONE":"Буюртмангиз қабул қилинди. Консультант тез орада сиз билан боғланиб, нарх ва етказиб беришни тасдиқлайди.","REMINDER":"Ассалому алайкум! Бу ойдаги харидингизни қилдингизми? Ҳар ой харид қилиб борсангиз, совғалар оласиз. Ёрдам керак бўлса, пастдаги тугмани босинг.","SOURCE_DIRECT":"тўғридан-тўғри","USER_LINE":"<a href=\"tg://user?id={user_id}\">{name}</a> {username}\nТел: {phone} · Манба: {source}","GROUP_REGISTERED":"<b>Янги мижоз рўйхатдан ўтди</b>\n{user}","GROUP_BIZ_TALK":"<b>Бизнес бўйича суҳбат сўради</b>\n{user}\nХабари: {text}","GROUP_BIZ_JOIN":"<b>Ҳамкор бўлиш ҳаволасини олди</b>\n{user}","GROUP_QUESTION":"<b>Савол</b>\n{user}","GROUP_ABOUT_PRODUCT":"Маҳсулот: {product}","GROUP_ORDER":"<b>Янги буюртма</b>\n{user}\nМаҳсулотлар:\n{items}\nМанзил: {address}\nТўлов: {payment}","APP_GROUP_TOTAL":"Жами: {grand} сўм ({points} балл), етказиб бериш ({region}): {delivery}","GROUP_REPLY_HINT":"Жавоб бериш учун шу хабарга «Жавоб бериш» (Reply) орқали ёзинг.","GROUP_LATE":"<i>Гуруҳ уланмаган пайтда келган ({when}):</i>","GROUP_QUESTION_TEXT":"Саволи: {text}","SETGROUP_FLUSHED":"Гуруҳ уланмаган пайтда келган {count} та ариза шу ерга юборилди.","STATS_PENDING":"<b>Гуруҳга етказилмаган: {count} та</b> — гуруҳ уланганда юборилади.","GROUP_REPLY_SENT":"Юборилди.","GROUP_USER_BLOCKED":"Юборилмади: мижоз ботни блоклаган.","CHAT_ID":"Бу чатнинг ID рақами: <code>{chat_id}</code>\nМенежерлар гуруҳи бўлса, уни .env даги MANAGERS_CHAT_ID га ёзинг.","SETGROUP_DONE":"Шу гуруҳ менежерлар гуруҳи бўлди. Энди буюртма ва саволлар шу ерга келади.\nГуруҳ ID: <code>{chat_id}</code>","SETGROUP_WRONG":"Код нотўғри.","GROUP_HELLO":"Салом! Буюртма ва саволлар шу гуруҳга келиши учун бу ерга /setgroup КОД деб ёзинг.\nЁки менга шахсий чатда /setgroup КОД деб ёзиб, шу гуруҳни танланг — бу доим ишлайди.","GROUP_ADMIN_OK":"Раҳмат, энди мен админман. Бу гуруҳни менежерлар гуруҳи қилиш учун /setgroup КОД деб ёзинг.","SETGROUP_PRIVATE":"Гуруҳни улаш учун шу ерга /setgroup КОД деб ёзинг (КОД — созлашдаги SETUP_CODE).","SETGROUP_PICK":"Код тўғри. Энди пастдаги «👥 Гуруҳни танлаш» тугмасини босиб, буюртма ва саволлар келадиган гуруҳни танланг. Рўйхатда фақат бот қўшилган гуруҳлар чиқади.","SETGROUP_BTN_PICK":"👥 Гуруҳни танлаш","SETGROUP_LINKED":"Тайёр: «{title}» менежерлар гуруҳи бўлди. Энди буюртма ва саволлар ўша ерга келади.\nГуруҳ ID: <code>{chat_id}</code>","SETGROUP_CANT_POST":"«{title}» гуруҳига ёза олмадим. Ботни шу гуруҳга қўшинг ва яна /setgroup КОД деб ёзинг.","SETGROUP_AGAIN":"Гуруҳни улаш учун аввал /setgroup КОД деб ёзинг.","SETGROUP_LIMIT":"Код кўп марта нотўғри ёзилди. Бир соатдан кейин қайта уриниб кўринг.","STATS_TOTAL":"<b>Ботга кирганлар: {users} киши</b>\nБугун: {today} · Охирги 7 кунда: {week}\n«Рўйхатдан ўтдим» деганлар: {registered} · Буюртма: {orders} · Бизнес: {business} · Савол: {questions}","STATS_SINCE":"<i>Ҳисоб {since} дан бери юритиляпти.</i>","STATS_TITLE":"Манба бўйича (қаердан келгани)","STATS_PRIVATE_HINT":"Статистика менежерлар гуруҳида: /stats деб ёзинг.\nШу ерда кўриш учун: /stats КОД (КОД — гуруҳни улашда ёзилган рақам).","STATS_LINE":"{source} — {users} киши: {registered} рўйхат, {orders} буюртма, {business} бизнес, {questions} савол","STATS_EMPTY":"Ҳали ҳеч ким келмаган.","REMINDERS_SENT":"Эслатма юборилди: {sent} та ({total} тадан).","PRODUCTS_RELOADED":"Маҳсулотлар янгиланди: {count} та.","PRODUCTS_ERROR":"products.json да хато бор, эски рўйхат қолди: {error}"},"RU":{"BTN_PRODUCTS":"Продукция","BTN_CATALOG":"Каталог","BTN_DISCOUNT":"Покупка с кэшбэком","BTN_ORDER":"Оформить заказ","BTN_DELIVERY":"Доставка","BTN_BUSINESS":"Бизнес-возможность","BTN_CONSULTANT":"Консультант","BTN_LANG":"🌐 Язык","BTN_SEND_PHONE":"Отправить мой номер","BTN_SKIP":"Пропустить","BTN_YES":"Да","BTN_NO":"Нет","CMD_START":"Главное меню","CMD_LANG":"Сменить язык","LANG_SAVED":"Готово, теперь общаемся на русском.","CATEGORIES":{"health":"Здоровье","beauty":"Красота","parfum":"Парфюмерия","sport":"Спорт","other":"Другое"},"WELCOME":"Здравствуйте! Я {name} — независимый консультант Siberian Wellness.\nПомогу выбрать продукцию и покажу, как покупать с кэшбэком. С чего начнём?","WELCOME_ANON":"Здравствуйте! Я независимый консультант по продукции Siberian Wellness.\nПомогу выбрать продукцию и покажу, как покупать с кэшбэком. С чего начнём?","CHOOSE_CATEGORY":"Какой раздел вас интересует?","HEALTH_NOTE":"Эта продукция не является лекарством. Если у вас есть заболевание, посоветуйтесь с врачом.","CATEGORY_EMPTY":"Товары в этот раздел скоро добавим. Если есть вопрос, нажмите «Консультант».","PRODUCT_CARD":"<b>{name}</b>\n{description}\n\nЦена: {price}\nБаллы: {points}","CATEGORY_MORE":"В этом разделе есть ещё товары: {count}.","CATEGORY_MORE_APP":"В этом разделе есть ещё товары: {count}. Все они — в кнопке «Каталог» внизу.","BTN_MORE":"Показать ещё {count}","BTN_BUY_WITH_DISCOUNT":"Купить с кэшбэком","BTN_HELP_CHOOSE":"Подберите мне","CURRENCY":"сум","HOURS":"с {start} до {end}","HOURS_ANY":"в рабочее время","DISCOUNT_INFO":"Регистрация бесплатная. Если покупки за месяц превысят 30 баллов, вы получаете кэшбэк 5%, от 50 баллов — 10%, от 100 баллов — 15%.","DISCOUNT_STEPS":"1) Нажмите «Зарегистрироваться» и заполните данные.\n2) Затем нажмите «Я зарегистрировался».","REF_LINK_MISSING":"Ссылку для регистрации ещё не добавили. Нажмите «Консультант» и напишите — поможем.","BTN_REGISTER":"Зарегистрироваться","BTN_REGISTERED":"Я зарегистрировался","REGISTERED":"Поздравляю! Теперь скачайте приложение Buy Siberian и войдите с этим логином. Оно есть в App Store и Google Play по запросу «Buy Siberian».\nС первым заказом поможем.","ASK_PHONE":"Отправьте номер телефона, чтобы консультант мог с вами связаться (кнопка внизу).","ASK_PHONE_AGAIN":"Нажмите кнопку «Отправить мой номер» внизу или напишите номер в формате +998...","THANKS_MENU":"Спасибо! Главное меню — внизу.","ASK_REMINDERS":"Напоминать раз в месяц о покупке?","REMINDERS_ON":"Хорошо, буду напоминать раз в месяц.","REMINDERS_OFF":"Хорошо, напоминаний не будет.","DELIVERY":"<b>Доставка</b>\nОнлайн-заказы доставляем курьером Yandex.\nТашкент: бесплатно от 300 000 сум, при меньшей сумме — 20 000 сум.\nРегионы: бесплатно от 700 000 сум, при меньшей сумме — 30 000 сум.","BUSINESS":"Бизнес-партнёр получает кэшбэк со своих покупок и с покупок своих клиентов, а когда команда растёт — ещё и групповой бонус.\nДоход зависит от объёма продаж и не гарантируется.","BTN_BIZ_TALK":"Подробная беседа","BTN_BIZ_JOIN":"Стать партнёром","BIZ_TALK_ASK":"Напишите ваше имя и удобное время — подробно расскажу о маркетинг-плане.","BIZ_TALK_DONE":"Спасибо! Скоро свяжусь с вами.","BIZ_JOIN":"Чтобы зарегистрироваться бизнес-партнёром, нажмите кнопку. После регистрации пришлю стартовое руководство.","BIZ_JOIN_NO_LINK":"Ссылку скоро добавим — консультант свяжется с вами сам.","BTN_BIZ_REGISTER":"Зарегистрироваться партнёром","CONSULTANT_ASK":"Напишите ваш вопрос, ответим {hours}.","ASK_ABOUT_PRODUCT":"Напишите ваш вопрос о «{product}», ответим {hours}.","QUESTION_SENT":"Ваш вопрос отправлен консультанту. Ответ придёт сюда.","TEXT_PLEASE":"Пожалуйста, напишите текстом.","ORDER_ASK_ITEMS":"Какие товары и сколько нужно? Напишите.","ORDER_ASK_PHONE":"Отправьте номер телефона (кнопка внизу).","ORDER_ASK_ADDRESS":"Напишите адрес доставки: город или район, улица, дом.","ORDER_ASK_PAYMENT":"Как будете оплачивать?","PAYMENTS":{"click":"Click","payme":"Payme","cash":"Наличными"},"REGIONS":{"tashkent":"Ташкент","region":"регион"},"APP_ORDER_SUMMARY":"<b>Ваш заказ:</b>\n{lines}\n\nТовары: {total} сум, баллы: {points}\nДоставка ({region}): {delivery}\n<b>Итого: {grand} сум</b>","APP_ORDER_LINE":"{name} × {qty} — {sum} сум","APP_DELIVERY_FREE":"бесплатно","APP_ORDER_EMPTY":"Корзина пуста. Выберите товары в каталоге.","ORDER_DONE":"Ваш заказ принят. Менеджер скоро свяжется с вами, чтобы подтвердить цену и доставку.","REMINDER":"Здравствуйте! Вы уже сделали покупку в этом месяце? Покупки месяц за месяцем приносят подарки. Если нужна помощь, нажмите кнопку ниже."}};
-const VERSION = "202612081109";
+const VERSION = "202612081124";
 
 const EXTRA_OZ = {
   REMINDERS_SENT_MORE: "Ҳаммасига бирданига юбориб бўлмайди: давом эттириш учун яна /eslatma деб ёзинг.",
@@ -170,7 +170,7 @@ const EXTRA_OZ = {
   GROUP_BC_BUSY: "Олдинги хабар ҳали юборилмоқда ({done}/{total}). Тугагач, янгисини юборинг.",
   GROUP_BC_BUSY_SHORT: "Олдинги хабар ҳали юборилмоқда",
   GROUP_BC_STALE: "Бу хабар аллақачон юборилган ёки бекор қилинган",
-  GROUP_HELP: "🤖 <b>Гуруҳ буйруқлари</b>\n/stats — статистика\n/hafta — ҳафталик ҳисобот\n/aksiya матн — акция (ўчириш: /aksiya off)\n/xabar — мижозларга хабар юбориш\n/taklif матн — дўст таклифи учун совға\n/tugilgan матн — туғилган кун совғаси\n/biznes — бизнес тақдимоти (файлга жавоб қилиб)\n/dokon — дўкон манзили (мижоз «Дўкондан олиб кетаман» ни танлай олади)\n/navbat @ali @vali — тоқ/жуфт кунлар навбатчиси\n/trening 15.12 15:00 жой — бизнес тренинг куни\n/ofis — асосий офис манзили ва харитаси\n/kod 15 123456 — мижозга офисдан олиш учун чек рақами\n/muddat — қайта харид эслатмаси муддатлари\n/eslatma — рўйхатдан ўтиш эслатмаси\n/reload — каталогни янгилаш\nБот билан шахсий чатда: /yangi — ботни янги мижоз каби кўриш",
+  GROUP_HELP: "🤖 <b>Гуруҳ буйруқлари</b>\n/stats — статистика\n/hafta — ҳафталик ҳисобот\n/aksiya матн — акция (ўчириш: /aksiya off)\n/xabar — мижозларга хабар юбориш\n/taklif матн — дўст таклифи учун совға\n/tugilgan матн — туғилган кун совғаси\n/biznes — бизнес тақдимоти (файлга жавоб қилиб)\n/dokon — дўкон манзили (мижоз «Дўкондан олиб кетаман» ни танлай олади)\n/navbat @ali @vali — тоқ/жуфт кунлар навбатчиси\n/trening 15.12 15:00 жой — бизнес тренинг куни\n/admin — мижозларнинг шахсий маълумотини кўрадиган админлар\n/maxfiy — шахсий маълумотни гуруҳда яшириш (on/off)\n/ofis — асосий офис манзили ва харитаси\n/kod 15 123456 — мижозга офисдан олиш учун чек рақами\n/muddat — қайта харид эслатмаси муддатлари\n/eslatma — рўйхатдан ўтиш эслатмаси\n/reload — каталогни янгилаш\nБот билан шахсий чатда: /yangi — ботни янги мижоз каби кўриш",
   STATS_RATING: "⭐ Ўртача баҳо: {avg} ({n} та)",
   STATS_REFS: "🤝 Дўст таклифи: {joined} киши келди, {ordered} таси буюртма берди",
   STATS_CARTS: "🛒 Тугалланмаган буюртма эслатмаси: {sent} та, {back} таси давом эттирди",
@@ -324,6 +324,26 @@ const EXTRA_OZ = {
   GROUP_TR_BAD: "Сана ва вақтни шундай ёзинг: <code>/trening 15.12 15:00 жой</code>",
   GROUP_TR_OFF: "Тренинг ўчирилди.",
   GROUP_BC_BIZNES: "бизнесга қизиққанлар",
+  // Шахсий маълумот: гуруҳда яширилади, админлар «🔒» тугмаси орқали шахсий чатда олади (/maxfiy, /admin)
+  GROUP_USER_PRIVATE: "👤 {name} · Манба: {source}",
+  GROUP_HIDDEN: "🔒 (админлар кўради)",
+  GROUP_BTN_PRIVATE: "🔒 Шахсий маълумот (админларга)",
+  GROUP_PRIVATE_DENIED: "🔒 Мижознинг шахсий маълумотини фақат админлар кўра олади.",
+  GROUP_PRIVATE_SENT: "📩 Шахсий чатингизга юборилди.",
+  GROUP_PRIVATE_NO_DM: "Тўлиқ маълумот учун ботга шахсий чатда /start ёзинг.",
+  GROUP_PRIVATE_USER: "🔒 <b>Мижоз маълумоти</b>\n{link} {username}\n📞 {phone}\nМанба: {source}",
+  GROUP_PRIVATE_ORDER: "\n\n🧾 №{id} буюртма ({date})\n📍 {address}\n💳 Тўлов: {payment}",
+  GROUP_PRIVATE_TRAINING: "🔒 <b>Тренингга ёзилганлар</b> ({when}):{list}",
+  GROUP_PRIVATE_GONE: "Бу маълумот топилмади.",
+  GROUP_PRIVACY_ON: "🔒 Мижозларнинг шахсий маълумоти (телефон, манзил, Telegram профили) гуруҳда кўрсатилмайди. Админлар хабар остидаги «🔒 Шахсий маълумот» тугмасини босса, маълумот уларга шахсий чатда келади.\nЎчириш: <code>/maxfiy off</code>",
+  GROUP_PRIVACY_OFF: "🔓 Мижозларнинг шахсий маълумоти гуруҳда ҳаммага кўринади. Яшириш: <code>/maxfiy on</code>",
+  GROUP_ADMIN_ONLY: "Буни фақат админлар ўзгартира олади ({admins}).",
+  GROUP_ADMINS_TG: "гуруҳ эгаси ва Telegram'даги гуруҳ админлари",
+  GROUP_ADMINS_LIST: "гуруҳ эгаси ва {names}",
+  GROUP_ADMINS_SHOW: "🔐 <b>Админлар</b> — мижозларнинг шахсий маълумотини кўради: {admins}.\nЎзгартириш: <code>/admin @ali @vali</code> (гуруҳ эгаси доим админ). Telegram'даги гуруҳ админларига қайтариш: <code>/admin off</code>",
+  GROUP_ADMINS_SET: "✅ Админлар: {admins}.",
+  GROUP_ADMINS_OFF: "✅ Энди админлар — гуруҳ эгаси ва Telegram'даги гуруҳ админлари.",
+  GROUP_ADMINS_BAD: "Telegram username'ни @ билан ёзинг, масалан: <code>/admin @ali @vali</code>",
   GROUP_KOD_HELP: "Буюртма хабаридаги «🏢 Офисдан олади» тугмасини босинг ёки шундай ёзинг: <code>/kod 15 123456</code> (буюртма рақами ва чек рақами).",
   GROUP_KOD_NO_ORDER: "№{id} буюртма топилмади.",
   GROUP_ST_SENT: "Ҳолат сақланди, мижозга хабар юборилди",
@@ -1049,8 +1069,17 @@ class Bot {
     return (this.level || 1) <= 1 ? `${hello}\n\n${this.T("MENU_START_HINT", { catalog: this.T("BTN_CATALOG") })}` : hello;
   }
 
+  async privacyOn() {  // мижознинг шахсий маълумоти гуруҳда яшириладими (/maxfiy; бошида — ҳа)
+    if (this.privacyCache === undefined) this.privacyCache = (await this.meta("privacy")) !== "off";
+    return this.privacyCache;
+  }
+
   async describeUser(user) {
     const row = await this.getUser(user.id);
+    if (await this.privacyOn()) {  // гуруҳда фақат исм; телефон ва профиль — «🔒» тугмаси орқали админларга
+      return this.UZ("GROUP_USER_PRIVATE", { name: esc(user.first_name || (row && row.first_name) || "—"),
+        source: esc(row && row.source ? row.source : this.UZ("SOURCE_DIRECT")) });
+    }
     return this.UZ("USER_LINE", {
       user_id: user.id,
       name: esc(fullName(user)),
@@ -1074,6 +1103,9 @@ class Bot {
   }
 
   async notifyManagers(userId, body, queuedText = null, extra = {}) {
+    if (userId && !extra.reply_markup && (await this.privacyOn())) {  // админлар учун «🔒 Шахсий маълумот»
+      extra = { ...extra, reply_markup: { inline_keyboard: [[privateButton(this, `u${userId}`)]] } };
+    }
     if (!(await this.managers())) {
       await this.run("INSERT INTO outbox (user_id, text, created_at) VALUES (?, ?, ?)", userId, queuedText || body, nowIso());
       return false;
@@ -1230,10 +1262,11 @@ const ORDER_STATUSES = ["accepted", "shipped", "delivered", "cancelled", "office
 const hasText = (key) => Object.hasOwn(OZ, key);
 const pickupKey = (key, method) => (method === "pickup" && hasText(`${key}_PICKUP`) ? `${key}_PICKUP` : key);
 
-function orderStatusKeyboard(b, id, current = "new", method = "delivery") {
+function orderStatusKeyboard(b, id, current = "new", method = "delivery", hidden = false) {
   const button = (status) => ({ text: `${current === status ? "• " : ""}${b.UZ(pickupKey(`GROUP_ST_${status.toUpperCase()}`, method))}`,
     callback_data: `st:${id}:${status}` });
-  return { inline_keyboard: [[button("accepted"), button("shipped")], [button("delivered"), button("cancelled")], [button("office")]] };
+  return { inline_keyboard: [[button("accepted"), button("shipped")], [button("delivered"), button("cancelled")], [button("office")],
+    ...(hidden ? [[privateButton(b, `o${id}`)]] : [])] };
 }
 
 // --- Дўконда йўқ бўлса — асосий офисдан олиш: группадан чек рақами мижозга (манзил ва харита билан) -----------
@@ -1265,7 +1298,7 @@ async function sendPickupCode(b, message, id, code) {  // мижозга: чек
   await b.run("UPDATE orders SET status = 'office', pickup_code = ?, updated_at = ? WHERE id = ?", code, nowIso(), id);
   if (order.group_msg) {
     await b.api("editMessageReplyMarkup", { chat_id: message.chat.id, message_id: order.group_msg,
-      reply_markup: orderStatusKeyboard(b, id, "office", order.method) }).catch(() => {});
+      reply_markup: orderStatusKeyboard(b, id, "office", order.method, await b.privacyOn()) }).catch(() => {});
   }
   const office = await officeInfo(b);
   const customer = await b.getUser(order.user_id);
@@ -1333,6 +1366,120 @@ async function storeInfo(b) {  // дўкон: { text, lat, lon } — text бўл
 async function sendStoreLocation(b, chatId, store) {
   if (Number.isFinite(store.lat) && Number.isFinite(store.lon)) {
     await b.api("sendLocation", { chat_id: chatId, latitude: store.lat, longitude: store.lon }).catch(() => {});
+  }
+}
+
+// --- Шахсий маълумот: гуруҳда яширилади; админлар «🔒» тугмаси билан шахсий чатда олади -------------------------
+// Админ — гуруҳ эгаси (доим) ва /admin рўйхатидагилар; рўйхат бўлмаса — Telegram'даги гуруҳ админлари
+
+const privateButton = (b, what) => ({ text: b.UZ("GROUP_BTN_PRIVATE"), callback_data: `pi:${what}` });
+
+async function adminNames(b) {  // /admin @ali @vali → ["ali", "vali"] (кичик ҳарфда)
+  try {
+    const list = JSON.parse((await b.meta("admins")) || "[]");
+    return Array.isArray(list) ? list.map((name) => String(name).toLowerCase()).filter(Boolean) : [];
+  } catch {
+    return [];
+  }
+}
+
+async function isAdmin(b, from) {
+  const group = await b.managers();
+  if (!group || !from || !from.id) return false;
+  let status = "";
+  try {
+    status = String((await b.api("getChatMember", { chat_id: group, user_id: from.id })).status || "");
+  } catch { status = ""; }
+  if (status === "creator") return true;
+  const names = await adminNames(b);
+  if (names.length) return !!from.username && names.includes(String(from.username).toLowerCase()) && !["left", "kicked", ""].includes(status);
+  return status === "administrator";
+}
+
+async function adminsText(b) {
+  const names = await adminNames(b);
+  return names.length ? b.UZ("GROUP_ADMINS_LIST", { names: names.map((name) => `@${esc(name)}`).join(", ") }) : b.UZ("GROUP_ADMINS_TG");
+}
+
+async function adminCommand(b, message, args) {  // /admin — кўрсатиш; /admin @ali @vali; /admin off
+  const value = String(args || "").trim();
+  if (!value) {
+    await b.reply(message, b.UZ("GROUP_ADMINS_SHOW", { admins: await adminsText(b) }));
+    return;
+  }
+  if (!(await isAdmin(b, message.from))) {
+    await b.reply(message, b.UZ("GROUP_ADMIN_ONLY", { admins: await adminsText(b) }));
+    return;
+  }
+  if (PROMO_OFF_RE.test(value)) {
+    await b.delMeta("admins");
+    await b.reply(message, b.UZ("GROUP_ADMINS_OFF"));
+    return;
+  }
+  const found = value.split(/[\s,]+/).filter(Boolean).slice(0, 10).map((word) => DUTY_NAME_RE.exec(word));
+  if (!found.length || found.some((match) => !match)) {
+    await b.reply(message, b.UZ("GROUP_ADMINS_BAD"));
+    return;
+  }
+  await b.setMeta("admins", JSON.stringify([...new Set(found.map((match) => match[1].toLowerCase()))]));
+  await b.reply(message, b.UZ("GROUP_ADMINS_SET", { admins: await adminsText(b) }));
+}
+
+async function privacyCommand(b, message, args) {  // /maxfiy — ҳолати; /maxfiy on|off — фақат админлар
+  const value = normText(String(args || "")).trim();
+  if (value) {
+    if (!(await isAdmin(b, message.from))) {
+      await b.reply(message, b.UZ("GROUP_ADMIN_ONLY", { admins: await adminsText(b) }));
+      return;
+    }
+    if (PROMO_OFF_RE.test(value)) await b.setMeta("privacy", "off");
+    else await b.delMeta("privacy");
+    b.privacyCache = undefined;
+  }
+  await b.reply(message, b.UZ((await b.privacyOn()) ? "GROUP_PRIVACY_ON" : "GROUP_PRIVACY_OFF"));
+}
+
+function privateUserText(b, row, userId) {
+  return b.UZ("GROUP_PRIVATE_USER", { link: `<a href="tg://user?id=${Number(userId)}">${esc((row && row.first_name) || "—")}</a>`,
+    username: row && row.username ? `@${esc(row.username)}` : "", phone: esc((row && row.phone) || "—"),
+    source: esc(row && row.source ? row.source : b.UZ("SOURCE_DIRECT")) });
+}
+
+async function revealPrivate(b, query, what) {  // «🔒 Шахсий маълумот» — админга шахсий чатда
+  const toast = (text, alert = false) => b.api("answerCallbackQuery", { callback_query_id: query.id, text, show_alert: alert }).catch(() => {});
+  const chatId = query.message && query.message.chat ? query.message.chat.id : null;
+  if (!chatId || Number(chatId) !== Number(await b.managers())) return toast("");
+  if (!(await isAdmin(b, query.from))) return toast(b.UZ("GROUP_PRIVATE_DENIED"), true);
+  let full = "";
+  let short = "";
+  if (what === "tr") {
+    const tr = await trainingInfo(b);
+    const people = tr.id ? await b.all(`SELECT u.user_id, u.first_name, u.username, u.phone FROM training_signups s
+      LEFT JOIN users u ON u.user_id = s.user_id WHERE s.training_id = ? ORDER BY s.created_at LIMIT 60`, tr.id) : [];
+    const lines = people.map((row, i) => `\n${i + 1}. <a href="tg://user?id=${Number(row.user_id)}">${esc(row.first_name || "—")}</a>`
+      + `${row.username ? ` @${esc(row.username)}` : ""} · ${esc(row.phone || "—")}`);
+    full = b.UZ("GROUP_PRIVATE_TRAINING", { when: tr.at ? trainingParts({ T: (key, v) => b.UZ(key, v) }, tr.at).when : "—", list: lines.join("") });
+    short = people.map((row) => `${row.first_name || "—"} ${row.phone || ""}`.trim()).join("\n");
+  } else {
+    const order = what.startsWith("o") ? await b.one("SELECT * FROM orders WHERE id = ?", Number(what.slice(1)) || 0) : null;
+    const userId = order ? order.user_id : Number(what.slice(1)) || 0;
+    const row = userId ? await b.getUser(userId) : null;
+    if (!row) return toast(b.UZ("GROUP_PRIVATE_GONE"), true);
+    full = privateUserText(b, row, userId);
+    short = `${row.first_name || ""}${row.username ? ` @${row.username}` : ""}\n📞 ${row.phone || "—"}`;
+    if (order) {
+      const when = tashkentParts(order.created_at);
+      const where = order.method === "pickup" ? b.UZ("GROUP_PICKUP") : esc(order.address || "—");
+      full += b.UZ("GROUP_PRIVATE_ORDER", { id: order.id, date: `${when.day}.${when.month}.${when.year}`, address: where, payment: esc(order.payment || "—") });
+      short += `\n📍 ${order.method === "pickup" ? b.UZ("GROUP_PICKUP") : order.address || "—"}`;
+    }
+  }
+  try {
+    await b.send(query.from.id, full);
+    return toast(b.UZ("GROUP_PRIVATE_SENT"));
+  } catch {  // админ ботни шахсий чатда очмаган — қисқасини шу ерда (фақат унга кўринади)
+    const hint = b.UZ("GROUP_PRIVATE_NO_DM");
+    return toast(`${clip(short, 190 - hint.length)}\n\n${hint}`, true);
   }
 }
 
@@ -1446,10 +1593,12 @@ async function trainingCommand(b, message, args) {
   }
   const people = await b.all(`SELECT u.first_name, u.username, u.phone FROM training_signups s
     LEFT JOIN users u ON u.user_id = s.user_id WHERE s.training_id = ? ORDER BY s.created_at LIMIT 40`, tr.id);
-  const list = people.map((row, i) => `\n${i + 1}. ${esc(fullName(row) || "—")}${row.username ? ` @${esc(row.username)}` : ""}${row.phone ? ` · ${esc(row.phone)}` : ""}`).join("");
+  const hidden = await b.privacyOn();
+  const list = people.map((row, i) => `\n${i + 1}. ${esc(fullName(row) || "—")}${hidden ? ""
+    : `${row.username ? ` @${esc(row.username)}` : ""}${row.phone ? ` · ${esc(row.phone)}` : ""}`}`).join("");
   const total = await b.one("SELECT COUNT(*) AS n FROM training_signups WHERE training_id = ?", tr.id);
   await b.reply(message, b.UZ("GROUP_TR_SHOW", { when: trainingParts(uz, tr.at).when, place: trainingPlace(uz, tr),
-    n: total ? total.n : 0, list }));
+    n: total ? total.n : 0, list }), hidden && people.length ? { reply_markup: { inline_keyboard: [[privateButton(b, "tr")]] } } : {});
 }
 
 async function trainingOffer(b, chatId, query = null) {  // тренинг ҳақида ва «✅ Ёзиламан»
@@ -1542,7 +1691,7 @@ async function setOrderStatus(b, query, id, status) {  // группадаги �
   }
   try {
     await b.api("editMessageReplyMarkup", { chat_id: chatId, message_id: query.message.message_id,
-      reply_markup: orderStatusKeyboard(b, id, status, order.method) });
+      reply_markup: orderStatusKeyboard(b, id, status, order.method, await b.privacyOn()) });
   } catch { /* тугмалар ўзгармаса ҳам ҳолат сақланди */ }
   const customer = await b.getUser(order.user_id);
   const ownLang = b.lang;
@@ -3328,7 +3477,8 @@ async function sendBirthdays(b, room, anyHour) {
   await b.run(`UPDATE users SET bday_year = ? WHERE user_id IN (${marks(greeted)})`, year, ...greeted.map((row) => row.user_id));
   const sent = greeted.filter((row) => !row.failed);
   if (sent.length && await b.managers()) {
-    const names = sent.map((row) => `• ${esc(row.first_name || "")}${row.username ? ` @${row.username}` : ""} (ID ${row.user_id})`);
+    const hidden = await b.privacyOn();
+    const names = sent.map((row) => `• ${esc(row.first_name || "")}${hidden ? "" : `${row.username ? ` @${row.username}` : ""} (ID ${row.user_id})`}`);
     await b.send(await b.managers(), `${b.UZ("GROUP_BDAY")}\n${names.join("\n")}`
       + (gift ? `\n${b.UZ("GROUP_BDAY_GIFT_LINE", { gift: esc(gift) })}` : ""));
   }
@@ -3809,6 +3959,14 @@ async function onMessage(b, message) {
   }
   if (inManagers && cmd === "navbat") {
     await dutyCommand(b, message, command.args);
+    return;
+  }
+  if (inManagers && cmd === "admin") {
+    await adminCommand(b, message, command.args);
+    return;
+  }
+  if (inManagers && cmd === "maxfiy") {
+    await privacyCommand(b, message, command.args);
     return;
   }
   if (inManagers && cmd === "trening") {
@@ -4296,10 +4454,11 @@ async function onCallback(b, query) {
       await b.run("INSERT OR REPLACE INTO addresses (user_id, address, updated_at) VALUES (?, ?, ?)", user.id, address, created);
     }
     const itemsHtml = (pickup && saved.items_html_pickup) || saved.items_html || esc(items);
+    const hidden = await b.privacyOn();  // манзил — фақат админларга («🔒» тугмаси)
     const sent = await b.notifyManagers(user.id, (orderId ? `${b.UZ("GROUP_ORDER_NO", { id: orderId })}\n` : "") + b.UZ("GROUP_ORDER", {
       user: await b.describeUser(user), items: itemsHtml,
-      address: pickup ? b.UZ("GROUP_PICKUP") : esc(address), payment: esc(method) }) + await b.dutyLine(), null,
-      orderId ? { reply_markup: orderStatusKeyboard(b, orderId, "new", pickup ? "pickup" : "delivery") } : {});
+      address: pickup ? b.UZ("GROUP_PICKUP") : hidden ? b.UZ("GROUP_HIDDEN") : esc(address), payment: esc(method) }) + await b.dutyLine(), null,
+      orderId ? { reply_markup: orderStatusKeyboard(b, orderId, "new", pickup ? "pickup" : "delivery", hidden) } : {});
     if (orderId && sent && sent.message_id) await b.run("UPDATE orders SET group_msg = ? WHERE id = ?", sent.message_id, orderId);
     const count = await b.one("SELECT COUNT(*) AS n FROM leads WHERE user_id = ? AND kind = 'order'", user.id);
     const opened = await b.raiseLevel(user, count && count.n >= 2 ? 4 : 3);  // буюртмадан кейин янги тугмалар
@@ -4384,6 +4543,10 @@ async function onCallback(b, query) {
     await b.dropButtons(query);
     await b.setState(user.id, "order_payment", { ...saved, address: row.address });
     await b.send(user.id, `📍 ${esc(row.address)}\n\n${b.T("ORDER_ASK_PAYMENT")}`, { reply_markup: paymentKeyboard(b) });
+    return;
+  }
+  if (data.startsWith("pi:")) {  // «🔒 Шахсий маълумот» — фақат админларга
+    await revealPrivate(b, query, data.slice(3));
     return;
   }
   if (data.startsWith("st:")) {  // группада буюртма ҳолати
